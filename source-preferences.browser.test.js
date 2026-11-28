@@ -146,15 +146,16 @@ test('source switches filter feeds, synchronize views, and survive reload', {
         for (const selector of ['#settings-btn', '#intro-btn']) {
             const initial = await evaluate(`(() => {
                 const button = document.querySelector('${selector}');
-                const icon = button.querySelector('span, svg');
+                const icon = button.querySelector('svg');
                 const style = getComputedStyle(button);
                 const rect = button.getBoundingClientRect();
                 return { background: style.backgroundColor, color: style.color, width: rect.width, height: rect.height,
-                    iconSize: icon.tagName.toLowerCase() === 'svg' ? icon.getBoundingClientRect().width : parseFloat(getComputedStyle(icon).fontSize),
+                    iconSize: icon.getBoundingClientRect().width, iconStroke: getComputedStyle(icon).stroke,
                     x: rect.x + rect.width / 2, y: rect.y + rect.height / 2 };
             })()`);
             assert.equal(initial.background, 'rgba(0, 0, 0, 0)');
             assert.equal(initial.color, await evaluate("getComputedStyle(document.querySelector('#btn-az')).color"));
+            assert.equal(initial.iconStroke, initial.color);
             assert.equal(initial.width, 40);
             assert.equal(initial.height, 40);
             assert.ok(initial.iconSize >= 28);
@@ -167,6 +168,7 @@ test('source switches filter feeds, synchronize views, and survive reload', {
             assert.equal(await evaluate(`getComputedStyle(document.querySelector('${selector}')).backgroundColor`),
                 await evaluate("getComputedStyle(document.querySelector('#btn-categories')).backgroundColor"));
             assert.equal(await evaluate(`getComputedStyle(document.querySelector('${selector}')).color`), 'rgb(255, 255, 255)');
+            assert.equal(await evaluate(`getComputedStyle(document.querySelector('${selector} svg')).stroke`), 'rgb(255, 255, 255)');
             await send('Input.dispatchMouseEvent', { type: 'mouseReleased', x: initial.x, y: initial.y, button: 'left', clickCount: 1 });
             await evaluate('new Promise(resolve => setTimeout(resolve, 250))');
             assert.equal(await evaluate(`getComputedStyle(document.querySelector('${selector}')).backgroundColor`),
