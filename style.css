@@ -56,7 +56,7 @@ header.main-header {
 }
 
 /* UNIFIED BUTTONS (30px height) */
-.settings-btn,
+.header-icon-btn,
 .dark-select,
 .sidebar-view-toggle button {
     height: 30px;
@@ -72,29 +72,32 @@ header.main-header {
     outline: none;
 }
 
-.settings-btn,
+.header-icon-btn,
 .dark-select,
 .sidebar-view-toggle button.active {
     background-color: var(--text-dark);
     color: white;
 }
 
-.settings-btn {
+.header-icon-btn {
     display: inline-flex;
     align-items: center;
-    gap: 5px;
-    white-space: nowrap;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    font-size: 1.55rem;
+    line-height: 1;
+    letter-spacing: 0;
 }
 
-.settings-btn:hover { background-color: #333; }
-.settings-btn.active { background-color: var(--primary-color); }
-
-.settings-arrow {
-    display: inline-block;
-    transition: transform 0.25s ease;
-    font-size: 0.55rem;
+.header-icon-btn svg { width: 22px; height: 22px; }
+.header-icon-btn:hover { background-color: #333; }
+.header-icon-btn.active { background-color: var(--primary-color); }
+.header-icon-btn:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
 }
-.settings-btn.active .settings-arrow { transform: rotate(180deg); }
 
 .dark-select {
     appearance: none;
@@ -129,6 +132,7 @@ header.main-header {
 .settings-panel.open {
     max-height: min(80vh, 620px);
 }
+.settings-panel:not(.open) { pointer-events: none; }
 
 .settings-panel-body {
     padding: 16px 20px;
@@ -137,6 +141,13 @@ header.main-header {
     height: min(80vh, 620px);
     max-height: min(80vh, 620px);
 }
+
+.intro-panel { max-width: 520px; }
+.intro-panel.open { max-height: min(80vh, 620px); overflow-y: auto; }
+.intro-panel-body { padding: 16px 20px 20px; }
+.intro-panel p { margin: 0 0 1em; }
+.intro-panel p:last-child { margin-bottom: 0; }
+.intro-panel a { color: var(--primary-color); overflow-wrap: anywhere; text-decoration: underline !important; text-underline-offset: 2px; }
 
 .settings-panel-header-row {
     display: flex;

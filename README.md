@@ -1,6 +1,10 @@
 # Openmag
 Read the mag at https://okffi.github.io/Openmag/
 
+Use the gear icon to open settings and the information icon to read the
+introduction. Close either panel with its close button, Escape, or a click
+outside it; opening one also closes the other.
+
 ## Source selection
 
 Use the controls beside sources in the sidebar, on article cards, or on a

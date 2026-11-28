@@ -35,6 +35,7 @@ test('source switches filter feeds, synchronize views, and survive reload', {
         Gamma: { file: 'gamma.json', count: 1, category: 'Topic', lang: 'fi', scope: 'Finland' }
     };
     const originalHtml = await readFile(join(__dirname, 'index.html'), 'utf8');
+    const introTranslations = JSON.parse(await readFile(join(__dirname, 'translations.json'), 'utf8'));
     const html = originalHtml
         .replace(/<link href="https:\/\/fonts\.googleapis\.com[^>]+>\s*/g, '')
         .replace(/<script src="https:\/\/unpkg\.com\/[^"]+"><\/script>/g, '')
@@ -122,6 +123,53 @@ test('source switches filter feeds, synchronize views, and survive reload', {
         const latestDescription = 'A collection of the latest news from followed sources. Updated 1.1.2026 klo 10.00.00';
         await evaluate("document.querySelector('#uiLangFilter').value = 'en'; document.querySelector('#uiLangFilter').dispatchEvent(new Event('change'))");
         assert.equal(await evaluate("document.querySelector('#current-view-description').textContent"), latestDescription);
+        assert.equal(await evaluate("document.querySelector('#settings-btn').getAttribute('aria-label')"), 'Settings');
+        assert.equal(await evaluate("document.querySelector('#intro-content').textContent"), introTranslations.en['msg.openmag_intro']);
+        assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('#intro-content a'), a => a.getAttribute('href'))"),
+            ['https://okf.fi/openmag-add', 'mailto:openmag@okf.fi']);
+        await evaluate("document.querySelector('#intro-btn').click()");
+        assert.equal(await evaluate("document.querySelector('#intro-btn').getAttribute('aria-expanded')"), 'true');
+        assert.equal(await evaluate("document.querySelector('#intro-panel').classList.contains('open')"), true);
+        await evaluate("document.querySelector('#settings-btn').click()");
+        assert.equal(await evaluate("document.querySelector('#intro-btn').getAttribute('aria-expanded')"), 'false');
+        assert.equal(await evaluate("document.querySelector('#settings-btn').getAttribute('aria-expanded')"), 'true');
+        await evaluate("document.querySelector('#intro-btn').click()");
+        assert.equal(await evaluate("document.querySelector('#settings-btn').getAttribute('aria-expanded')"), 'false');
+        await evaluate("document.querySelector('#intro-content').click()");
+        assert.equal(await evaluate("document.querySelector('#intro-panel').classList.contains('open')"), true);
+        await evaluate("document.querySelector('h1').click()");
+        assert.equal(await evaluate("document.querySelector('#intro-panel').classList.contains('open')"), false);
+        await evaluate("document.querySelector('#intro-btn').click(); document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }))");
+        assert.equal(await evaluate("document.querySelector('#intro-btn').getAttribute('aria-expanded')"), 'false');
+        await evaluate("document.querySelector('#intro-btn').click(); document.querySelector('#intro-close-btn').click()");
+        assert.equal(await evaluate("document.querySelector('#intro-panel').classList.contains('open')"), false);
+        await evaluate("document.querySelector('#uiLangFilter').value = 'fi'; document.querySelector('#uiLangFilter').dispatchEvent(new Event('change'))");
+        assert.equal(await evaluate("document.querySelector('#intro-content').textContent"), introTranslations.fi['msg.openmag_intro']);
+        assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('#intro-content a'), a => a.getAttribute('href'))"),
+            ['https://okf.fi/openmag-add', 'mailto:openmag@okf.fi']);
+        await evaluate("document.querySelector('#uiLangFilter').value = 'en'; document.querySelector('#uiLangFilter').dispatchEvent(new Event('change'))");
+        await send('Emulation.setDeviceMetricsOverride', { width: 320, height: 380, deviceScaleFactor: 1, mobile: false });
+        await evaluate("document.querySelector('#intro-btn').click()");
+        await evaluate('new Promise(resolve => setTimeout(resolve, 400))');
+        const introLayout = await evaluate(`(() => {
+            const title = document.querySelector('h1').getBoundingClientRect();
+            const settings = document.querySelector('#settings-btn').getBoundingClientRect();
+            const intro = document.querySelector('#intro-btn').getBoundingClientRect();
+            const panel = document.querySelector('#intro-panel');
+            const rect = panel.getBoundingClientRect();
+            return { titleRight: title.right, settingsLeft: settings.left, settingsRight: settings.right,
+                introLeft: intro.left, introRight: intro.right, panelLeft: rect.left, panelRight: rect.right,
+                scrollable: panel.scrollHeight > panel.clientHeight, hidden: panel.hidden, open: panel.classList.contains('open'),
+                height: rect.height, scrollHeight: panel.scrollHeight, clientHeight: panel.clientHeight,
+                display: getComputedStyle(panel).display, parentDisplay: getComputedStyle(panel.parentElement).display };
+        })()`);
+        assert.ok(introLayout.titleRight <= introLayout.settingsLeft);
+        assert.ok(introLayout.settingsRight <= introLayout.introLeft);
+        assert.ok(introLayout.introRight <= 320);
+        assert.ok(introLayout.panelLeft >= 0 && introLayout.panelRight <= 320);
+        assert.equal(introLayout.scrollable, true, JSON.stringify(introLayout));
+        await evaluate("document.querySelector('#intro-close-btn').click()");
+        await send('Emulation.clearDeviceMetricsOverride');
         await evaluate("document.querySelector('#source-list > .source-item').click()");
         await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 50"), 'Latest news did not reload');
         assert.equal(await evaluate("document.querySelector('#current-view-description').textContent"), latestDescription);

@@ -575,29 +575,78 @@
         closeSettingsPanel();
     }
 
+    function openHeaderPanel(name) {
+        const panel = document.getElementById(`${name}-panel`);
+        const btn = document.getElementById(`${name}-btn`);
+        panel.hidden = false;
+        panel.inert = false;
+        void panel.offsetHeight;
+        panel.classList.add('open');
+        btn.classList.add('active');
+        btn.setAttribute('aria-expanded', 'true');
+    }
+
+    function closeHeaderPanel(name) {
+        const panel = document.getElementById(`${name}-panel`);
+        const btn = document.getElementById(`${name}-btn`);
+        if (!panel.classList.contains('open')) return;
+        panel.inert = true;
+        panel.classList.remove('open');
+        btn.classList.remove('active');
+        btn.setAttribute('aria-expanded', 'false');
+        panel.addEventListener('transitionend', function handler() {
+            panel.removeEventListener('transitionend', handler);
+            if (!panel.classList.contains('open')) panel.hidden = true;
+        });
+    }
+
     function toggleSettingsPanel() {
-        const panel = document.getElementById('settings-panel');
-        const btn = document.getElementById('settings-btn');
-        const isOpen = panel.classList.contains('open');
-        if (isOpen) {
+        if (document.getElementById('settings-panel').classList.contains('open')) {
             closeSettingsPanel();
         } else {
+            closeIntroPanel();
             syncSettingsPanelFromFilters();
-            panel.hidden = false;
-            void panel.offsetHeight;
-            panel.classList.add('open');
-            btn.classList.add('active');
+            openHeaderPanel('settings');
         }
     }
 
     function closeSettingsPanel() {
-        const panel = document.getElementById('settings-panel');
-        const btn = document.getElementById('settings-btn');
-        panel.classList.remove('open');
-        btn.classList.remove('active');
-        panel.addEventListener('transitionend', function handler() {
-            panel.removeEventListener('transitionend', handler);
-            if (!panel.classList.contains('open')) panel.hidden = true;
+        closeHeaderPanel('settings');
+    }
+
+    function toggleIntroPanel() {
+        if (document.getElementById('intro-panel').classList.contains('open')) {
+            closeIntroPanel();
+        } else {
+            closeSettingsPanel();
+            openHeaderPanel('intro');
+        }
+    }
+
+    function closeIntroPanel() {
+        closeHeaderPanel('intro');
+    }
+
+    function renderIntro() {
+        const container = document.getElementById('intro-content');
+        container.replaceChildren();
+        const intro = t('msg.openmag_intro', 'Introduction unavailable.');
+        intro.split(/\r?\n\s*\r?\n/).filter(paragraph => paragraph.trim()).forEach(paragraph => {
+            const p = document.createElement('p');
+            const links = /https?:\/\/[^\s<>"']+|[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi;
+            let lastIndex = 0;
+            for (const match of paragraph.matchAll(links)) {
+                let text = match[0];
+                if (/^https?:/i.test(text)) text = text.replace(/[.,;:!?)\]}]+$/, '');
+                p.append(document.createTextNode(paragraph.slice(lastIndex, match.index)));
+                const link = document.createElement('a');
+                link.textContent = text;
+                link.href = /^https?:/i.test(text) ? text : `mailto:${text}`;
+                p.append(link);
+                lastIndex = match.index + text.length;
+            }
+            p.append(document.createTextNode(paragraph.slice(lastIndex)));
+            container.append(p);
         });
     }
 
@@ -756,8 +805,13 @@
         document.getElementById('btn-categories').textContent = t('ui.categories');
         document.getElementById('btn-az').textContent = t('ui.az');
 
-        const settingsBtnLabel = document.getElementById('settings-btn-label');
-        if (settingsBtnLabel) settingsBtnLabel.textContent = t('ui.settings');
+        const settingsBtn = document.getElementById('settings-btn');
+        settingsBtn.setAttribute('aria-label', t('ui.settings'));
+        settingsBtn.title = t('ui.settings');
+        const introBtn = document.getElementById('intro-btn');
+        introBtn.setAttribute('aria-label', t('ui.about_openmag', 'About Openmag'));
+        introBtn.title = t('ui.about_openmag', 'About Openmag');
+        renderIntro();
         const uiLangTitle = document.getElementById('settings-ui-lang-title');
         if (uiLangTitle) uiLangTitle.textContent = t('ui.primary_language').toUpperCase();
         const uiLangSelect = document.getElementById('settings-ui-lang-select');
@@ -912,21 +966,19 @@
         }
 
         document.addEventListener('click', (e) => {
-            const panel = document.getElementById('settings-panel');
-            const btn = document.getElementById('settings-btn');
-            if (panel && panel.classList.contains('open')) {
-                if (!panel.contains(e.target) && !btn.contains(e.target)) {
-                    closeSettingsPanel();
+            for (const name of ['settings', 'intro']) {
+                const panel = document.getElementById(`${name}-panel`);
+                const btn = document.getElementById(`${name}-btn`);
+                if (panel.classList.contains('open') && !panel.contains(e.target) && !btn.contains(e.target)) {
+                    closeHeaderPanel(name);
                 }
             }
         });
 
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
-                const panel = document.getElementById('settings-panel');
-                if (panel && panel.classList.contains('open')) {
-                    closeSettingsPanel();
-                }
+                closeSettingsPanel();
+                closeIntroPanel();
             }
         });
 
@@ -2031,6 +2083,8 @@
     window.resetFilters = resetFilters;
     window.toggleSettingsPanel = toggleSettingsPanel;
     window.closeSettingsPanel = closeSettingsPanel;
+    window.toggleIntroPanel = toggleIntroPanel;
+    window.closeIntroPanel = closeIntroPanel;
     window.applySettingsPanel = applySettingsPanel;
     window.resetFiltersFromPanel = resetFiltersFromPanel;
     window.buildLocationTree = buildLocationTree;
