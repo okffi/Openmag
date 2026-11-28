@@ -6,6 +6,7 @@
     --sidebar-bg: #f8f9fa;
     --text-dark: #121212;
     --text-muted: #6c757d;
+    --switch-bg: #eee;
     --card-bg: #ffffff;
     --border-color: #eeeeee;
     --sidebar-width: 290px;
@@ -87,7 +88,6 @@ header.main-header {
     outline: none;
 }
 
-.header-icon-btn,
 .dark-select,
 .sidebar-view-toggle button.active {
     background-color: var(--text-dark);
@@ -101,14 +101,17 @@ header.main-header {
     width: 40px;
     height: 40px;
     padding: 0;
-    font-size: 1.55rem;
+    background-color: transparent;
+    color: var(--text-muted);
+    font-size: 1.8rem;
     line-height: 1;
     letter-spacing: 0;
 }
 
-.header-icon-btn svg { width: 22px; height: 22px; }
-.header-icon-btn:hover { background-color: #333; }
-.header-icon-btn.active { background-color: var(--primary-color); }
+.header-icon-btn svg { width: 30px; height: 30px; }
+.header-icon-btn:hover { background-color: var(--switch-bg); }
+.header-icon-btn:active,
+.header-icon-btn.active { background-color: var(--text-dark); color: white; }
 .header-icon-btn:focus-visible {
     outline: 2px solid var(--primary-color);
     outline-offset: 3px;
@@ -413,7 +416,7 @@ header.main-header {
 .sidebar-view-toggle {
     display: flex;
     padding: 4px;
-    background: #eee;
+    background: var(--switch-bg);
     margin: 14px 20px;
     border-radius: 25px;
     gap: 4px;

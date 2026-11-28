@@ -142,6 +142,40 @@ test('source switches filter feeds, synchronize views, and survive reload', {
             assert.ok(headerLayout.logoRight <= headerLayout.titleLeft && headerLayout.titleRight <= headerLayout.settingsLeft);
             if (width <= 650) assert.ok(headerLayout.sidebarRight <= headerLayout.logoLeft);
         }
+        await send('Emulation.setDeviceMetricsOverride', { width: 1200, height: 800, deviceScaleFactor: 1, mobile: false });
+        for (const selector of ['#settings-btn', '#intro-btn']) {
+            const initial = await evaluate(`(() => {
+                const button = document.querySelector('${selector}');
+                const icon = button.querySelector('span, svg');
+                const style = getComputedStyle(button);
+                const rect = button.getBoundingClientRect();
+                return { background: style.backgroundColor, color: style.color, width: rect.width, height: rect.height,
+                    iconSize: icon.tagName.toLowerCase() === 'svg' ? icon.getBoundingClientRect().width : parseFloat(getComputedStyle(icon).fontSize),
+                    x: rect.x + rect.width / 2, y: rect.y + rect.height / 2 };
+            })()`);
+            assert.equal(initial.background, 'rgba(0, 0, 0, 0)');
+            assert.equal(initial.color, await evaluate("getComputedStyle(document.querySelector('#btn-az')).color"));
+            assert.equal(initial.width, 40);
+            assert.equal(initial.height, 40);
+            assert.ok(initial.iconSize >= 28);
+            await send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: initial.x, y: initial.y });
+            await evaluate('new Promise(resolve => setTimeout(resolve, 250))');
+            assert.equal(await evaluate(`getComputedStyle(document.querySelector('${selector}')).backgroundColor`),
+                await evaluate("getComputedStyle(document.querySelector('.sidebar-view-toggle')).backgroundColor"));
+            await send('Input.dispatchMouseEvent', { type: 'mousePressed', x: initial.x, y: initial.y, button: 'left', clickCount: 1 });
+            await evaluate('new Promise(resolve => setTimeout(resolve, 250))');
+            assert.equal(await evaluate(`getComputedStyle(document.querySelector('${selector}')).backgroundColor`),
+                await evaluate("getComputedStyle(document.querySelector('#btn-categories')).backgroundColor"));
+            assert.equal(await evaluate(`getComputedStyle(document.querySelector('${selector}')).color`), 'rgb(255, 255, 255)');
+            await send('Input.dispatchMouseEvent', { type: 'mouseReleased', x: initial.x, y: initial.y, button: 'left', clickCount: 1 });
+            await evaluate('new Promise(resolve => setTimeout(resolve, 250))');
+            assert.equal(await evaluate(`getComputedStyle(document.querySelector('${selector}')).backgroundColor`),
+                await evaluate("getComputedStyle(document.querySelector('#btn-categories')).backgroundColor"));
+            assert.equal(await evaluate(`getComputedStyle(document.querySelector('${selector}')).color`), 'rgb(255, 255, 255)');
+            await evaluate(`document.querySelector('${selector}').click()`);
+            await send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: 0, y: 0 });
+            await evaluate('new Promise(resolve => setTimeout(resolve, 250))');
+        }
         await send('Emulation.clearDeviceMetricsOverride');
 
         const latestDescription = 'A collection of the latest news from followed sources. Updated 1.1.2026 klo 10.00.00';
