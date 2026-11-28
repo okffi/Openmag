@@ -145,6 +145,7 @@ header.main-header {
 .intro-panel { max-width: 520px; }
 .intro-panel.open { max-height: min(80vh, 620px); overflow-y: auto; }
 .intro-panel-body { padding: 16px 20px 20px; }
+.intro-panel h2 { margin: 0 0 0.75em; font-family: var(--font-serif); font-size: 1.3rem; line-height: 1.3; }
 .intro-panel p { margin: 0 0 1em; }
 .intro-panel p:last-child { margin-bottom: 0; }
 .intro-panel a { color: var(--primary-color); overflow-wrap: anywhere; text-decoration: underline !important; text-underline-offset: 2px; }

@@ -630,7 +630,8 @@
     function renderIntro() {
         const container = document.getElementById('intro-content');
         container.replaceChildren();
-        const intro = t('msg.openmag_intro', 'Introduction unavailable.');
+        document.getElementById('intro-welcome').textContent = t('ui.welcome', 'Welcome to Openmag');
+        const intro = t('ui.openmag_intro', 'Introduction unavailable.');
         intro.split(/\r?\n\s*\r?\n/).filter(paragraph => paragraph.trim()).forEach(paragraph => {
             const p = document.createElement('p');
             const links = /https?:\/\/[^\s<>"']+|[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi;

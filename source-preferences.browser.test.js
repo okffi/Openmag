@@ -124,7 +124,10 @@ test('source switches filter feeds, synchronize views, and survive reload', {
         await evaluate("document.querySelector('#uiLangFilter').value = 'en'; document.querySelector('#uiLangFilter').dispatchEvent(new Event('change'))");
         assert.equal(await evaluate("document.querySelector('#current-view-description').textContent"), latestDescription);
         assert.equal(await evaluate("document.querySelector('#settings-btn').getAttribute('aria-label')"), 'Settings');
-        assert.equal(await evaluate("document.querySelector('#intro-content').textContent"), introTranslations.en['msg.openmag_intro']);
+        assert.equal(await evaluate("document.querySelector('#intro-welcome').textContent"), introTranslations.en['ui.welcome']);
+        assert.equal(await evaluate("document.querySelectorAll('#intro-content p').length"), 2);
+        assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('#intro-content p'), p => p.textContent)"),
+            introTranslations.en['ui.openmag_intro'].split('\n\n'));
         assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('#intro-content a'), a => a.getAttribute('href'))"),
             ['https://okf.fi/openmag-add', 'mailto:openmag@okf.fi']);
         await evaluate("document.querySelector('#intro-btn').click()");
@@ -144,7 +147,10 @@ test('source switches filter feeds, synchronize views, and survive reload', {
         await evaluate("document.querySelector('#intro-btn').click(); document.querySelector('#intro-close-btn').click()");
         assert.equal(await evaluate("document.querySelector('#intro-panel').classList.contains('open')"), false);
         await evaluate("document.querySelector('#uiLangFilter').value = 'fi'; document.querySelector('#uiLangFilter').dispatchEvent(new Event('change'))");
-        assert.equal(await evaluate("document.querySelector('#intro-content').textContent"), introTranslations.fi['msg.openmag_intro']);
+        assert.equal(await evaluate("document.querySelector('#intro-welcome').textContent"), introTranslations.fi['ui.welcome']);
+        assert.equal(await evaluate("document.querySelectorAll('#intro-content p').length"), 2);
+        assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('#intro-content p'), p => p.textContent)"),
+            introTranslations.fi['ui.openmag_intro'].split('\n\n'));
         assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('#intro-content a'), a => a.getAttribute('href'))"),
             ['https://okf.fi/openmag-add', 'mailto:openmag@okf.fi']);
         await evaluate("document.querySelector('#uiLangFilter').value = 'en'; document.querySelector('#uiLangFilter').dispatchEvent(new Event('change'))");

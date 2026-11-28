@@ -2,6 +2,7 @@ const axios = require('axios');
 const fs = require('fs');
 const path = require('path');
 const Parser = require('rss-parser');
+const { parse: parseCsv } = require('csv-parse/sync');
 const cheerio = require('cheerio');
 const https = require('https');
 const http = require('http');
@@ -240,8 +241,25 @@ function createParser() {
 }
 
 const SHEET_TSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRUveH7tPtcCI0gLuCL7krtgpLPPo_nasbZqxioFhftwSrAykn3jOoJVwPzsJnnl5XzcO8HhP7jpk2_/pub?gid=0&single=true&output=tsv";
-const TRANSLATIONS_TSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRUveH7tPtcCI0gLuCL7krtgpLPPo_nasbZqxioFhftwSrAykn3jOoJVwPzsJnnl5XzcO8HhP7jpk2_/pub?gid=204734258&single=true&output=tsv";
+const TRANSLATIONS_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRUveH7tPtcCI0gLuCL7krtgpLPPo_nasbZqxioFhftwSrAykn3jOoJVwPzsJnnl5XzcO8HhP7jpk2_/pub?gid=204734258&single=true&output=csv";
 const GEOS_TSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRUveH7tPtcCI0gLuCL7krtgpLPPo_nasbZqxioFhftwSrAykn3jOoJVwPzsJnnl5XzcO8HhP7jpk2_/pub?gid=1455134188&single=true&output=tsv";
+
+function parseTranslations(csv) {
+    const rows = parseCsv(csv, { bom: true, skip_empty_lines: true });
+    if (!rows.length || rows[0][0] !== 'Group' || rows[0][1] !== 'Key' || rows[0].length < 3) {
+        throw new Error('Invalid translations sheet header');
+    }
+    const languages = rows[0].slice(2).map(language => language.trim());
+    const translations = {};
+    languages.forEach(language => { translations[language] = {}; });
+    rows.slice(1).forEach(row => {
+        const key = row[1].trim();
+        if (key) languages.forEach((language, index) => {
+            translations[language][key] = row[index + 2].trim();
+        });
+    });
+    return translations;
+}
 
 function parseFeedRows(rows) {
     return rows.map(row => {
@@ -428,25 +446,8 @@ async function run() {
         // --- 2. TRANSLATIONS FETCH (RE-INSTATED) ---
         console.log("Updating translations from Sheets...");
 
-        const transRes = await axios.get(TRANSLATIONS_TSV_URL + cacheBuster);
-        const transRows = transRes.data.split(/\r?\n/).filter(r => r.trim() !== '');
-
-        // 1. Parse header row for language columns
-        const header = transRows[0].split('\t').map(v => v.trim());
-        const langCols = header.slice(2); // skip Group and Key
-        const transObj = {};
-        langCols.forEach(lang => { transObj[lang] = {}; });
-
-        // 2. Parse translation rows
-        transRows.slice(1).forEach(row => {
-            const fields = row.split('\t').map(v => v ? v.trim() : '');
-            const group = fields[0], key = fields[1];
-            if (key) {
-                langCols.forEach((lang, idx) => {
-                    transObj[lang][key] = fields[idx + 2] || "";
-                });
-            }
-        });
+        const transRes = await axios.get(TRANSLATIONS_CSV_URL + cacheBuster);
+        const transObj = parseTranslations(transRes.data);
 
         fs.writeFileSync('translations.json', JSON.stringify(transObj, null, 2));
         console.log("translations.json updated.");
@@ -798,6 +799,7 @@ module.exports = {
     truncateTextAtBoundary,
     cleanupSnippet,
     cleanupSourceDescription,
+    parseTranslations,
     parseFeedRows,
     validateFeedBundles,
     attachFeedMetadata,

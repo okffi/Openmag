@@ -4,6 +4,8 @@ Read the mag at https://okffi.github.io/Openmag/
 Use the gear icon to open settings and the information icon to read the
 introduction. Close either panel with its close button, Escape, or a click
 outside it; opening one also closes the other.
+The introduction uses `ui.welcome` and `ui.openmag_intro` from the translation
+sheet. Separate paragraphs in the intro with a blank line.
 
 ## Source selection
 

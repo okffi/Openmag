@@ -5,9 +5,24 @@ const {
     extractArticleContent,
     cleanupSnippet,
     cleanupSourceDescription,
+    parseTranslations,
     parseFeedRows,
     validateFeedBundles
 } = require('./fetch_news');
+
+test('translation import preserves paragraphs and quoted punctuation', () => {
+    const csv = [
+        'Group,Key,en,fi',
+        'ui,ui.welcome,Welcome,Tervetuloa',
+        'ui,ui.openmag_intro,"First, ""quoted"" paragraph.\n\nSecond paragraph.","Ensin.\n\nSitten."',
+        'ui,ui.empty,,'
+    ].join('\r\n');
+    assert.deepEqual(parseTranslations(csv), {
+        en: { 'ui.welcome': 'Welcome', 'ui.openmag_intro': 'First, "quoted" paragraph.\n\nSecond paragraph.', 'ui.empty': '' },
+        fi: { 'ui.welcome': 'Tervetuloa', 'ui.openmag_intro': 'Ensin.\n\nSitten.', 'ui.empty': '' }
+    });
+    assert.throws(() => parseTranslations('<html>Not a sheet</html>'), /Invalid translations sheet header/);
+});
 
 test('sheet website URLs are not used to fetch articles and original IDs remain available', () => {
     const feeds = parseFeedRows([
