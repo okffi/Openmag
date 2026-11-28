@@ -6,7 +6,7 @@ const os = require('node:os');
 const path = require('node:path');
 const axios = require('axios');
 const Parser = require('rss-parser');
-const { USER_AGENT, fetchFeed, readCache, writeCache } = require('./feed-cache');
+const { fetchFeed, readCache, writeCache } = require('./feed-cache');
 
 const xml = `<?xml version="1.0"?>
 <rss version="2.0" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/">
@@ -44,7 +44,7 @@ test('conditional requests reuse persisted feed content on 304 after the update 
 
     const first = await fetchFeed({ url, entries, parser, axios, now: baseTime });
     assert.equal(first.items[0].title, 'Article');
-    assert.equal(requests[0]['user-agent'], USER_AGENT);
+    assert.equal(requests[0]['user-agent'], 'Openmag/1.0 (+https://okffi.github.io/Openmag/; contact: openmag@okf.fi)');
     writeCache(file, entries);
     const restored = readCache(file);
     const cached = await fetchFeed({ url, entries: restored, parser, axios, now: baseTime + 11 * 3600000 });

@@ -30,7 +30,7 @@ language. Content languages are checkboxes for filtering articles and sources;
 all are selected by default, and the primary language always stays selected.
 Selecting none is treated as selecting all. Choices are saved in this browser.
 
-For a source with multiple language versions, OpenMag shows available articles
+For a source with multiple language versions, Openmag shows available articles
 from the primary language, or falls back to English, the original language,
 then another selected language. A random final fallback stays the same while
 its eligible languages remain unchanged. Multiple feeds in the chosen language
@@ -58,7 +58,7 @@ including articles previously collected from websites.
 ### Feed requests and caching
 
 The updater identifies itself as
-`OpenMag/1.0 (+https://okffi.github.io/Openmag/; contact: openmag@okf.fi)`.
+`Openmag/1.0 (+https://okffi.github.io/Openmag/; contact: openmag@okf.fi)`.
 It saves feed responses and HTTP validators in a GitHub Actions cache, not in
 the repository. When an entry needs refreshing, it sends available ETag and
 Last-Modified validators and reuses the saved feed if the server responds

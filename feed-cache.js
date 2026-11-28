@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const USER_AGENT = 'OpenMag/1.0 (+https://okffi.github.io/Openmag/; contact: openmag@okf.fi)';
+const USER_AGENT = 'Openmag/1.0 (+https://okffi.github.io/Openmag/; contact: openmag@okf.fi)';
 const PERIODS = {
     hourly: 3600000,
     daily: 86400000,
