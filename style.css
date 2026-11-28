@@ -42,6 +42,20 @@ header.main-header {
     width: 100%;
 }
 
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header-logo {
+    display: block;
+    flex-shrink: 0;
+    height: 64px;
+    width: auto;
+    margin: -12px 0;
+}
+
 .header-left h1 {
     font-family: var(--font-serif);
     font-size: 1.4rem;
@@ -436,7 +450,8 @@ header.main-header {
 }
 
 @media (max-width: 650px) {
-    header.main-header { padding-left: 80px; }
+    header.main-header { padding-left: 50px; padding-right: 10px; }
+    #sidebar-toggle { left: 10px; padding: 0 12px; }
 }
 
 /* ACCORDION MENU */
@@ -847,7 +862,7 @@ main { flex-grow: 1; min-width: 0; display: flex; flex-direction: column; }
     .sidebar { position: fixed; transform: translateX(-100%); z-index: 3000; }
     .sidebar.open { transform: translateX(0); }
     .sidebar.closed { margin-left: 0; }
-    .header-left h1 { font-size: 1.1rem; }
+    .header-left h1 { font-size: 1rem; letter-spacing: 1px; }
     .dark-select { padding: 6px 10px; padding-right: 25px; font-size: 0.65rem; }
     .view-title { font-size: 1.8rem; }
 }

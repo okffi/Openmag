@@ -56,9 +56,9 @@ test('source switches filter feeds, synchronize views, and survive reload', {
                 path === '/data.json' ? articles : bundle
                     ? articles.filter(article => `bundle:${article.bundleId}` === bundle[0])
                     : articles.filter(article => article.sourceTitle.toLowerCase() === source)));
-        } else if (['/app.js', '/bookmarks.js', '/source-preferences.js', '/language-bundles.js', '/translations.json', '/location-hierarchy.json', '/style.css'].includes(path)) {
+        } else if (['/app.js', '/bookmarks.js', '/source-preferences.js', '/language-bundles.js', '/translations.json', '/location-hierarchy.json', '/style.css', '/images/o.svg'].includes(path)) {
             res.setHeader('content-type', path.endsWith('.js') ? 'text/javascript' :
-                path.endsWith('.json') ? 'application/json' : 'text/css');
+                path.endsWith('.json') ? 'application/json' : path.endsWith('.svg') ? 'image/svg+xml' : 'text/css');
             res.end(await readFile(join(__dirname, path.slice(1))));
         } else {
             res.writeHead(404).end();
@@ -119,6 +119,30 @@ test('source switches filter feeds, synchronize views, and survive reload', {
         await send('Page.navigate', { url: `http://127.0.0.1:${server.address().port}/` });
         await waitFor(() => evaluate("document.querySelectorAll('#source-list [data-preference-source]').length === 3"), 'Application did not load');
         assert.equal(await evaluate("document.querySelectorAll('.grid-item').length"), 50);
+        for (const width of [320, 500, 1200]) {
+            await send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 1, mobile: false });
+            await waitFor(() => evaluate("document.querySelector('.header-logo').complete"), 'Logo did not load');
+            const headerLayout = await evaluate(`(() => {
+                const header = document.querySelector('.main-header').getBoundingClientRect();
+                const logo = document.querySelector('.header-logo');
+                const logoRect = logo.getBoundingClientRect();
+                const title = document.querySelector('.header-left h1').getBoundingClientRect();
+                const settings = document.querySelector('#settings-btn').getBoundingClientRect();
+                const sidebar = document.querySelector('#sidebar-toggle').getBoundingClientRect();
+                return { headerHeight: header.height, logoHeight: logoRect.height, logoTop: logoRect.top,
+                    headerTop: header.top, logoBottom: logoRect.bottom, headerBottom: header.bottom,
+                    logoLeft: logoRect.left, logoRight: logoRect.right, titleLeft: title.left, titleRight: title.right,
+                    settingsLeft: settings.left, sidebarRight: sidebar.right, loaded: logo.naturalWidth > 0 };
+            })()`);
+            assert.equal(headerLayout.loaded, true);
+            assert.equal(headerLayout.headerHeight, 65);
+            assert.equal(headerLayout.logoHeight, 64);
+            assert.ok(Math.abs(headerLayout.logoTop - headerLayout.headerTop) < 1);
+            assert.ok(Math.abs(headerLayout.logoBottom - headerLayout.headerBottom) <= 1);
+            assert.ok(headerLayout.logoRight <= headerLayout.titleLeft && headerLayout.titleRight <= headerLayout.settingsLeft);
+            if (width <= 650) assert.ok(headerLayout.sidebarRight <= headerLayout.logoLeft);
+        }
+        await send('Emulation.clearDeviceMetricsOverride');
 
         const latestDescription = 'A collection of the latest news from followed sources. Updated 1.1.2026 klo 10.00.00';
         await evaluate("document.querySelector('#uiLangFilter').value = 'en'; document.querySelector('#uiLangFilter').dispatchEvent(new Event('change'))");
