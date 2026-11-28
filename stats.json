@@ -1,6 +1,6 @@
 {
   "__meta": {
-    "last_updated": "28.11.2026 klo 11.41.19"
+    "last_updated": "28.11.2026 klo 14.28.26"
   },
   "bundle:SUO-FI-b5dda0de": {
     "file": "bundle_53554f2d46492d6235646461306465.json",
@@ -64,7 +64,7 @@
   },
   "bundle:YLE-FI-79b917c6": {
     "file": "bundle_594c452d46492d3739623931376336.json",
-    "count": 20,
+    "count": 21,
     "category": "International Affairs + Policy",
     "description": "Ylen uutiset aiheesta ”Kansainvälinen politiikka” nopeasti ja luotettavasti.",
     "lang": "fi",
@@ -78,7 +78,107 @@
         "scope": "World",
         "category": "International Affairs + Policy",
         "original": true,
-        "count": 20
+        "count": 21
+      }
+    ]
+  },
+  "bundle:WIK-EN-16a772b3": {
+    "file": "bundle_57494b2d454e2d3136613737326233.json",
+    "count": 12,
+    "category": "(Open) Data + Technology",
+    "description": "News from the Wikimedia movement",
+    "lang": "en",
+    "scope": "World",
+    "name": "Wikimedia Techblog",
+    "variants": [
+      {
+        "id": "WIK-EN-16a772b3",
+        "name": "Wikimedia Techblog",
+        "lang": "en",
+        "scope": "World",
+        "category": "(Open) Data + Technology",
+        "original": true,
+        "count": 12
+      }
+    ]
+  },
+  "bundle:GLO-EN-1e2a7801": {
+    "file": "bundle_474c4f2d454e2d3165326137383031.json",
+    "count": 15,
+    "category": "Human Rights + Democracy",
+    "description": "Citizen media stories from around the world",
+    "lang": "en",
+    "scope": "World",
+    "name": "Global Voices",
+    "variants": [
+      {
+        "id": "GLO-EN-1e2a7801",
+        "name": "Global Voices",
+        "lang": "en",
+        "scope": "World",
+        "category": "Human Rights + Democracy",
+        "original": true,
+        "count": 15
+      }
+    ]
+  },
+  "bundle:THE-FR-c4db1a39": {
+    "file": "bundle_5448452d46522d6334646231613339.json",
+    "count": 47,
+    "category": "Perspectives",
+    "description": "",
+    "lang": "fr",
+    "scope": "France",
+    "name": "The Conversation – Articles – France",
+    "variants": [
+      {
+        "id": "THE-FR-c4db1a39",
+        "name": "The Conversation – Articles – France",
+        "lang": "fr",
+        "scope": "France",
+        "category": "Perspectives",
+        "original": true,
+        "count": 47
+      }
+    ]
+  },
+  "bundle:RAD-EN-8f655609": {
+    "file": "bundle_5241442d454e2d3866363535363039.json",
+    "count": 21,
+    "category": "Investigations + Journalism",
+    "description": "Radio Free Europe / Radio Liberty is an international news organization serving Central and Eastern Europe, the Caucasus, Central Asia, Russia, the Middle East and Balkan countries",
+    "lang": "en",
+    "scope": "Europe",
+    "name": "Radio Free Europe / Radio Liberty",
+    "variants": [
+      {
+        "id": "RAD-EN-8f655609",
+        "name": "Radio Free Europe / Radio Liberty",
+        "lang": "en",
+        "scope": "Europe",
+        "category": "Investigations + Journalism",
+        "original": true,
+        "count": 21
+      }
+    ]
+  },
+  "bundle:INT-EN-8c981937": {
+    "file": "bundle_494e542d454e2d3863393831393337.json",
+    "count": 10,
+    "category": "Digital Culture + Heritage",
+    "description": "",
+    "lang": "en",
+    "scope": "World",
+    "name": "International Federation of Library Associations and Institutions (IFLA)",
+    "variants": [
+      {
+        "id": "INT-EN-8c981937",
+        "name": "International Federation of Library Associations and Institutions (IFLA)",
+        "lang": "en",
+        "scope": "World",
+        "category": "Digital Culture + Heritage",
+        "original": true,
+        "count": 10
       }
     ]
   },
@@ -119,26 +219,6 @@
         "category": "Culture + Education",
         "original": true,
         "count": 10
-      }
-    ]
-  },
-  "bundle:WIK-EN-16a772b3": {
-    "file": "bundle_57494b2d454e2d3136613737326233.json",
-    "count": 11,
-    "category": "(Open) Data + Technology",
-    "description": "News from the Wikimedia movement",
-    "lang": "en",
-    "scope": "World",
-    "name": "Wikimedia Techblog",
-    "variants": [
-      {
-        "id": "WIK-EN-16a772b3",
-        "name": "Wikimedia Techblog",
-        "lang": "en",
-        "scope": "World",
-        "category": "(Open) Data + Technology",
-        "original": true,
-        "count": 11
       }
     ]
   },
@@ -360,26 +440,6 @@
       }
     ]
   },
-  "bundle:GLO-EN-1e2a7801": {
-    "file": "bundle_474c4f2d454e2d3165326137383031.json",
-    "count": 15,
-    "category": "Human Rights + Democracy",
-    "description": "Citizen media stories from around the world",
-    "lang": "en",
-    "scope": "World",
-    "name": "Global Voices",
-    "variants": [
-      {
-        "id": "GLO-EN-1e2a7801",
-        "name": "Global Voices",
-        "lang": "en",
-        "scope": "World",
-        "category": "Human Rights + Democracy",
-        "original": true,
-        "count": 15
-      }
-    ]
-  },
   "bundle:IHM-FI-fb99cc79": {
     "file": "bundle_49484d2d46492d6662393963633739.json",
     "count": 10,
@@ -517,26 +577,6 @@
         "category": "Perspectives",
         "original": true,
         "count": 11
-      }
-    ]
-  },
-  "bundle:THE-FR-c4db1a39": {
-    "file": "bundle_5448452d46522d6334646231613339.json",
-    "count": 47,
-    "category": "Perspectives",
-    "description": "",
-    "lang": "fr",
-    "scope": "France",
-    "name": "The Conversation – Articles – France",
-    "variants": [
-      {
-        "id": "THE-FR-c4db1a39",
-        "name": "The Conversation – Articles – France",
-        "lang": "fr",
-        "scope": "France",
-        "category": "Perspectives",
-        "original": true,
-        "count": 47
       }
     ]
   },
@@ -1098,26 +1138,6 @@
       }
     ]
   },
-  "bundle:RAD-EN-8f655609": {
-    "file": "bundle_5241442d454e2d3866363535363039.json",
-    "count": 21,
-    "category": "Investigations + Journalism",
-    "description": "Radio Free Europe / Radio Liberty is an international news organization serving Central and Eastern Europe, the Caucasus, Central Asia, Russia, the Middle East and Balkan countries",
-    "lang": "en",
-    "scope": "Europe",
-    "name": "Radio Free Europe / Radio Liberty",
-    "variants": [
-      {
-        "id": "RAD-EN-8f655609",
-        "name": "Radio Free Europe / Radio Liberty",
-        "lang": "en",
-        "scope": "Europe",
-        "category": "Investigations + Journalism",
-        "original": true,
-        "count": 21
-      }
-    ]
-  },
   "bundle:HEL-FI-2c11755b": {
     "file": "bundle_48454c2d46492d3263313137353562.json",
     "count": 25,
@@ -1491,6 +1511,26 @@
         "lang": "fi",
         "scope": "Finland",
         "category": "Digital Culture + Heritage",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:AVA-FI-7a5afeba": {
+    "file": "bundle_4156412d46492d3761356166656261.json",
+    "count": 10,
+    "category": "IP + Creative Industry",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Avate Audiovisuaalisen alan tekijät ry",
+    "variants": [
+      {
+        "id": "AVA-FI-7a5afeba",
+        "name": "Avate Audiovisuaalisen alan tekijät ry",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "IP + Creative Industry",
         "original": true,
         "count": 10
       }
@@ -2394,7 +2434,7 @@
   },
   "bundle:SOF-EN-38c60897": {
     "file": "bundle_534f462d454e2d3338633630383937.json",
-    "count": 100,
+    "count": 1,
     "category": "Knowledge Rescue",
     "description": "",
     "lang": "en",
@@ -2408,7 +2448,7 @@
         "scope": "World",
         "category": "Knowledge Rescue",
         "original": true,
-        "count": 100
+        "count": 1
       }
     ]
   },
@@ -2632,6 +2672,26 @@
       }
     ]
   },
+  "bundle:POL-FI-88f1b142": {
+    "file": "bundle_504f4c2d46492d3838663162313432.json",
+    "count": 10,
+    "category": "Politics + Public sector",
+    "description": "Ajankohtaista analyysia yhteiskunnasta",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Politiikasta",
+    "variants": [
+      {
+        "id": "POL-FI-88f1b142",
+        "name": "Politiikasta",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Politics + Public sector",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
   "bundle:CCC-DE-06680007": {
     "file": "bundle_4343432d44452d3036363830303037.json",
     "count": 15,
@@ -2734,7 +2794,7 @@
   },
   "bundle:CEN-EN-b91f3007": {
     "file": "bundle_43454e2d454e2d6239316633303037.json",
-    "count": 9,
+    "count": 10,
     "category": "Digital Policy + Rights",
     "description": "",
     "lang": "en",
@@ -2748,7 +2808,7 @@
         "scope": "Europe",
         "category": "Digital Policy + Rights",
         "original": true,
-        "count": 9
+        "count": 10
       }
     ]
   },
@@ -3238,6 +3298,26 @@
     "name": "Faktabaari",
     "variants": []
   },
+  "bundle:COP-EN-61b1f4ee": {
+    "file": "bundle_434f502d454e2d3631623166346565.json",
+    "count": 10,
+    "category": "Digital Policy + Rights",
+    "description": "Decoding copyright and bringing you enlightenment",
+    "lang": "en",
+    "scope": "World",
+    "name": "Copyright Literacy",
+    "variants": [
+      {
+        "id": "COP-EN-61b1f4ee",
+        "name": "Copyright Literacy",
+        "lang": "en",
+        "scope": "World",
+        "category": "Digital Policy + Rights",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
   "bundle:INT-EN-d7b7988d": {
     "file": "bundle_494e542d454e2d6437623739383864.json",
     "count": 10,
@@ -3260,7 +3340,7 @@
   },
   "bundle:FOR-FI-8c768ec7": {
     "file": "bundle_464f522d46492d3863373638656337.json",
-    "count": 20,
+    "count": 40,
     "category": "(Open) Data + Technology",
     "description": "",
     "lang": "fi",
@@ -3283,7 +3363,7 @@
         "scope": "Finland",
         "category": "(Open) Data + Technology",
         "original": false,
-        "count": 0
+        "count": 20
       }
     ]
   },
@@ -3564,6 +3644,26 @@
         "category": "(Open) Science + Research",
         "original": true,
         "count": 25
+      }
+    ]
+  },
+  "bundle:AIN-EN-166b3a3a": {
+    "file": "bundle_41494e2d454e2d3136366233613361.json",
+    "count": 10,
+    "category": "Digital Policy + Rights",
+    "description": "An independent research institute providing expert analysis on AI in the public interest.",
+    "lang": "en",
+    "scope": "World",
+    "name": "AI Now Institute",
+    "variants": [
+      {
+        "id": "AIN-EN-166b3a3a",
+        "name": "AI Now Institute",
+        "lang": "en",
+        "scope": "World",
+        "category": "Digital Policy + Rights",
+        "original": true,
+        "count": 10
       }
     ]
   },
@@ -3944,6 +4044,46 @@
     "name": "Sámiráđđi",
     "variants": []
   },
+  "bundle:MYS-EN-4b08b4a6": {
+    "file": "bundle_4d59532d454e2d3462303862346136.json",
+    "count": 10,
+    "category": "Digital Policy + Rights",
+    "description": "mySociety provides technology, research and data to help people be active citizens, in more than 40 countries around the world.",
+    "lang": "en",
+    "scope": "Europe",
+    "name": "mySociety",
+    "variants": [
+      {
+        "id": "MYS-EN-4b08b4a6",
+        "name": "mySociety",
+        "lang": "en",
+        "scope": "Europe",
+        "category": "Digital Policy + Rights",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:EUR-EN-8dca1aca": {
+    "file": "bundle_4555522d454e2d3864636131616361.json",
+    "count": 15,
+    "category": "(Open) Science + Research",
+    "description": "",
+    "lang": "en",
+    "scope": "Italy",
+    "name": "European University Institute | The Conversation",
+    "variants": [
+      {
+        "id": "EUR-EN-8dca1aca",
+        "name": "European University Institute | The Conversation",
+        "lang": "en",
+        "scope": "Italy",
+        "category": "(Open) Science + Research",
+        "original": true,
+        "count": 15
+      }
+    ]
+  },
   "bundle:WEE-EN-b4d27647": {
     "file": "bundle_5745452d454e2d6234643237363437.json",
     "count": 10,
@@ -3981,6 +4121,26 @@
         "category": "Sustainability + Foresight",
         "original": true,
         "count": 25
+      }
+    ]
+  },
+  "bundle:POL-FI-1275afff": {
+    "file": "bundle_504f4c2d46492d3132373561666666.json",
+    "count": 30,
+    "category": "Digital Policy + Rights",
+    "description": "Poliittinen talous (ISSN 2341-7862) julkaisee talouden instituutioiden, talouspolitiikan, talousdiskurssien ja taloustieteen poliittisia analyyseja sekä toimii poliittisen talouden tutkimuksen ja opetuksen edistämisen suomalaisena keskustelufoorumina. Lehteä julkaisee Poliittisen talouden tutkimuksen seura ry.",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Poliittinen talous",
+    "variants": [
+      {
+        "id": "POL-FI-1275afff",
+        "name": "Poliittinen talous",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Digital Policy + Rights",
+        "original": true,
+        "count": 30
       }
     ]
   },
@@ -4214,21 +4374,21 @@
     "name": "FCAI | News",
     "variants": []
   },
-  "bundle:OPE-FI-9adb6e25": {
-    "file": "bundle_4f50452d46492d3961646236653235.json",
+  "bundle:EUR-EN-3b331f96": {
+    "file": "bundle_4555522d454e2d3362333331663936.json",
     "count": 10,
-    "category": "(Open) Data + Technology",
-    "description": "Edistämme reilua ja avointa digitaalista yhteiskuntaa avoimen tiedon ja avoimen yhteistyön kautta.",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Open Knowledge Finland",
+    "category": "Culture + Education",
+    "description": "",
+    "lang": "en",
+    "scope": "Europe",
+    "name": "European Cultural Foundation",
     "variants": [
       {
-        "id": "OPE-FI-9adb6e25",
-        "name": "Open Knowledge Finland",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "(Open) Data + Technology",
+        "id": "EUR-EN-3b331f96",
+        "name": "European Cultural Foundation",
+        "lang": "en",
+        "scope": "Europe",
+        "category": "Culture + Education",
         "original": true,
         "count": 10
       }
@@ -4249,106 +4409,6 @@
         "lang": "en",
         "scope": "Europe",
         "category": "Digital Culture + Heritage",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:SUO-FI-91cbd077": {
-    "file": "bundle_53554f2d46492d3931636264303737.json",
-    "count": 10,
-    "category": "Digital Culture + Heritage",
-    "description": "",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Suomen kirjastoseura",
-    "variants": [
-      {
-        "id": "SUO-FI-91cbd077",
-        "name": "Suomen kirjastoseura",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Digital Culture + Heritage",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:TUL-FI-f99012d4": {
-    "file": "bundle_54554c2d46492d6639393031326434.json",
-    "count": 10,
-    "category": "Sustainability + Foresight",
-    "description": "Paremman tulevaisuuden puolesta",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Tulevaisuuden tutkimuksen seura ry",
-    "variants": [
-      {
-        "id": "TUL-FI-f99012d4",
-        "name": "Tulevaisuuden tutkimuksen seura ry",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Sustainability + Foresight",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:BND-DE-9d072ce8": {
-    "file": "bundle_424e442d44452d3964303732636538.json",
-    "count": 10,
-    "category": "Digital Policy + Rights",
-    "description": "",
-    "lang": "de",
-    "scope": "Germany",
-    "name": "Bündnis F5",
-    "variants": [
-      {
-        "id": "BND-DE-9d072ce8",
-        "name": "Bündnis F5",
-        "lang": "de",
-        "scope": "Germany",
-        "category": "Digital Policy + Rights",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:AIN-EN-166b3a3a": {
-    "file": "bundle_41494e2d454e2d3136366233613361.json",
-    "count": 10,
-    "category": "Digital Policy + Rights",
-    "description": "An independent research institute providing expert analysis on AI in the public interest.",
-    "lang": "en",
-    "scope": "World",
-    "name": "AI Now Institute",
-    "variants": [
-      {
-        "id": "AIN-EN-166b3a3a",
-        "name": "AI Now Institute",
-        "lang": "en",
-        "scope": "World",
-        "category": "Digital Policy + Rights",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:EUR-EN-3b331f96": {
-    "file": "bundle_4555522d454e2d3362333331663936.json",
-    "count": 10,
-    "category": "Culture + Education",
-    "description": "",
-    "lang": "en",
-    "scope": "Europe",
-    "name": "European Cultural Foundation",
-    "variants": [
-      {
-        "id": "EUR-EN-3b331f96",
-        "name": "European Cultural Foundation",
-        "lang": "en",
-        "scope": "Europe",
-        "category": "Culture + Education",
         "original": true,
         "count": 10
       }
@@ -4454,6 +4514,26 @@
       }
     ]
   },
+  "bundle:MAR-EN-31f8c928": {
+    "file": "bundle_4d41522d454e2d3331663863393238.json",
+    "count": 50,
+    "category": "Digital Policy + Rights",
+    "description": "Advice and expertise in R&D project funding and management",
+    "lang": "en",
+    "scope": "Switzerland",
+    "name": "Martel Innovate",
+    "variants": [
+      {
+        "id": "MAR-EN-31f8c928",
+        "name": "Martel Innovate",
+        "lang": "en",
+        "scope": "Switzerland",
+        "category": "Digital Policy + Rights",
+        "original": true,
+        "count": 50
+      }
+    ]
+  },
   "bundle:MUS-FI-66781ee4": {
     "file": "bundle_4d55532d46492d3636373831656534.json",
     "count": 10,
@@ -4489,6 +4569,26 @@
         "lang": "sv",
         "scope": "Nordic + Baltic countries",
         "category": "Digital Policy + Rights",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:OPE-EN-f0b82cc8": {
+    "file": "bundle_4f50452d454e2d6630623832636338.json",
+    "count": 10,
+    "category": "(Open) Data + Technology",
+    "description": "The steward of the Open Source Definition, setting the foundation for the Open Source Software ecosystem.",
+    "lang": "en",
+    "scope": "World",
+    "name": "Open Source Initiative",
+    "variants": [
+      {
+        "id": "OPE-EN-f0b82cc8",
+        "name": "Open Source Initiative",
+        "lang": "en",
+        "scope": "World",
+        "category": "(Open) Data + Technology",
         "original": true,
         "count": 10
       }
@@ -4549,6 +4649,26 @@
         "lang": "fi",
         "scope": "Finland",
         "category": "IP + Creative Industry",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:SUO-FI-91cbd077": {
+    "file": "bundle_53554f2d46492d3931636264303737.json",
+    "count": 10,
+    "category": "Digital Culture + Heritage",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Suomen kirjastoseura",
+    "variants": [
+      {
+        "id": "SUO-FI-91cbd077",
+        "name": "Suomen kirjastoseura",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Digital Culture + Heritage",
         "original": true,
         "count": 10
       }
@@ -4672,6 +4792,26 @@
       }
     ]
   },
+  "bundle:INT-EN-7df0d3dc": {
+    "file": "bundle_494e542d454e2d3764663064336463.json",
+    "count": 10,
+    "category": "Digital Culture + Heritage",
+    "description": "",
+    "lang": "en",
+    "scope": "World",
+    "name": "International Council on Archives (ICA)",
+    "variants": [
+      {
+        "id": "INT-EN-7df0d3dc",
+        "name": "International Council on Archives (ICA)",
+        "lang": "en",
+        "scope": "World",
+        "category": "Digital Culture + Heritage",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
   "bundle:JOK-FI-4e28aa02": {
     "file": "bundle_4a4f4b2d46492d3465323861613032.json",
     "count": 10,
@@ -4767,6 +4907,26 @@
         "lang": "fi",
         "scope": "Finland",
         "category": "Investigations + Journalism",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:TUL-FI-f99012d4": {
+    "file": "bundle_54554c2d46492d6639393031326434.json",
+    "count": 10,
+    "category": "Sustainability + Foresight",
+    "description": "Paremman tulevaisuuden puolesta",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Tulevaisuuden tutkimuksen seura ry",
+    "variants": [
+      {
+        "id": "TUL-FI-f99012d4",
+        "name": "Tulevaisuuden tutkimuksen seura ry",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Sustainability + Foresight",
         "original": true,
         "count": 10
       }
@@ -4926,6 +5086,26 @@
         "name": "Mozilla Open Policy & Advocacy",
         "lang": "en",
         "scope": "World",
+        "category": "Digital Policy + Rights",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:BND-DE-9d072ce8": {
+    "file": "bundle_424e442d44452d3964303732636538.json",
+    "count": 10,
+    "category": "Digital Policy + Rights",
+    "description": "",
+    "lang": "de",
+    "scope": "Germany",
+    "name": "Bündnis F5",
+    "variants": [
+      {
+        "id": "BND-DE-9d072ce8",
+        "name": "Bündnis F5",
+        "lang": "de",
+        "scope": "Germany",
         "category": "Digital Policy + Rights",
         "original": true,
         "count": 10
@@ -5169,26 +5349,6 @@
         "category": "Digital Policy + Rights",
         "original": true,
         "count": 15
-      }
-    ]
-  },
-  "bundle:END-EN-1e3e8f06": {
-    "file": "bundle_454e442d454e2d3165336538663036.json",
-    "count": 10,
-    "category": "Knowledge Rescue",
-    "description": "",
-    "lang": "en",
-    "scope": "UK",
-    "name": "Endangered Archives Programme",
-    "variants": [
-      {
-        "id": "END-EN-1e3e8f06",
-        "name": "Endangered Archives Programme",
-        "lang": "en",
-        "scope": "UK",
-        "category": "Knowledge Rescue",
-        "original": true,
-        "count": 10
       }
     ]
   },
@@ -5725,26 +5885,6 @@
         "lang": "fi",
         "scope": "Finland",
         "category": "Culture + Education",
-        "original": true,
-        "count": 30
-      }
-    ]
-  },
-  "bundle:POL-FI-1275afff": {
-    "file": "bundle_504f4c2d46492d3132373561666666.json",
-    "count": 30,
-    "category": "Digital Policy + Rights",
-    "description": "Poliittinen talous (ISSN 2341-7862) julkaisee talouden instituutioiden, talouspolitiikan, talousdiskurssien ja taloustieteen poliittisia analyyseja sekä toimii poliittisen talouden tutkimuksen ja opetuksen edistämisen suomalaisena keskustelufoorumina. Lehteä julkaisee Poliittisen talouden tutkimuksen seura ry.",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Poliittinen talous",
-    "variants": [
-      {
-        "id": "POL-FI-1275afff",
-        "name": "Poliittinen talous",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Digital Policy + Rights",
         "original": true,
         "count": 30
       }
@@ -6307,46 +6447,6 @@
         "category": "Digital Culture + Heritage",
         "original": true,
         "count": 12
-      }
-    ]
-  },
-  "bundle:POL-FI-88f1b142": {
-    "file": "bundle_504f4c2d46492d3838663162313432.json",
-    "count": 10,
-    "category": "Politics + Public sector",
-    "description": "Ajankohtaista analyysia yhteiskunnasta",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Politiikasta",
-    "variants": [
-      {
-        "id": "POL-FI-88f1b142",
-        "name": "Politiikasta",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Politics + Public sector",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:DIV-EN-6e9eef12": {
-    "file": "bundle_4449562d454e2d3665396565663132.json",
-    "count": 9,
-    "category": "International Affairs + Policy",
-    "description": "",
-    "lang": "en",
-    "scope": "World",
-    "name": "Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)",
-    "variants": [
-      {
-        "id": "DIV-EN-6e9eef12",
-        "name": "Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)",
-        "lang": "en",
-        "scope": "World",
-        "category": "International Affairs + Policy",
-        "original": true,
-        "count": 9
       }
     ]
   },
@@ -7008,26 +7108,6 @@
       }
     ]
   },
-  "bundle:EUR-EN-f58de690": {
-    "file": "bundle_4555522d454e2d6635386465363930.json",
-    "count": 10,
-    "category": "Culture + Education",
-    "description": "Strengthening the role of culture and arts in Europe",
-    "lang": "en",
-    "scope": "Europe",
-    "name": "European Cultural Parliament",
-    "variants": [
-      {
-        "id": "EUR-EN-f58de690",
-        "name": "European Cultural Parliament",
-        "lang": "en",
-        "scope": "Europe",
-        "category": "Culture + Education",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:MOZ-EN-a245f111": {
     "file": "bundle_4d4f5a2d454e2d6132343566313131.json",
     "count": 10,
@@ -7568,6 +7648,26 @@
       }
     ]
   },
+  "bundle:PRO-EN-3512460a": {
+    "file": "bundle_50524f2d454e2d3335313234363061.json",
+    "count": 20,
+    "category": "Perspectives",
+    "description": "Project Syndicate produces and delivers original commentaries by prominent economists, political leaders, scholars, business leaders, and civic activists to a global audience, including nearly 500 media outlets in more than 150 countries",
+    "lang": "en",
+    "scope": "World",
+    "name": "Project Syndicate economists",
+    "variants": [
+      {
+        "id": "PRO-EN-3512460a",
+        "name": "Project Syndicate economists",
+        "lang": "en",
+        "scope": "World",
+        "category": "Perspectives",
+        "original": true,
+        "count": 20
+      }
+    ]
+  },
   "bundle:TIE-FI-00448001": {
     "file": "bundle_5449452d46492d3030343438303031.json",
     "count": 10,
@@ -7708,41 +7808,101 @@
       }
     ]
   },
-  "bundle:AVA-FI-7a5afeba": {
-    "file": "bundle_4156412d46492d3761356166656261.json",
+  "bundle:OPE-FI-9adb6e25": {
+    "file": "bundle_4f50452d46492d3961646236653235.json",
     "count": 10,
-    "category": "IP + Creative Industry",
-    "description": "",
+    "category": "(Open) Data + Technology",
+    "description": "Edistämme reilua ja avointa digitaalista yhteiskuntaa avoimen tiedon ja avoimen yhteistyön kautta.",
     "lang": "fi",
     "scope": "Finland",
-    "name": "Avate Audiovisuaalisen alan tekijät ry",
+    "name": "Open Knowledge Finland",
     "variants": [
       {
-        "id": "AVA-FI-7a5afeba",
-        "name": "Avate Audiovisuaalisen alan tekijät ry",
+        "id": "OPE-FI-9adb6e25",
+        "name": "Open Knowledge Finland",
         "lang": "fi",
         "scope": "Finland",
-        "category": "IP + Creative Industry",
+        "category": "(Open) Data + Technology",
         "original": true,
         "count": 10
       }
     ]
   },
-  "bundle:COP-EN-61b1f4ee": {
-    "file": "bundle_434f502d454e2d3631623166346565.json",
+  "bundle:CON-EN-88a986d0": {
+    "file": "bundle_434f4e2d454e2d3838613938366430.json",
     "count": 10,
-    "category": "Digital Policy + Rights",
-    "description": "Decoding copyright and bringing you enlightenment",
+    "category": "(Open) Science + Research",
+    "description": "Building a sustainable, global knowledge commons",
     "lang": "en",
     "scope": "World",
-    "name": "Copyright Literacy",
+    "name": "Confederation of Open Access Repositories",
     "variants": [
       {
-        "id": "COP-EN-61b1f4ee",
-        "name": "Copyright Literacy",
+        "id": "CON-EN-88a986d0",
+        "name": "Confederation of Open Access Repositories",
         "lang": "en",
         "scope": "World",
-        "category": "Digital Policy + Rights",
+        "category": "(Open) Science + Research",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:SMI-EN-7d8d91b2": {
+    "file": "bundle_534d492d454e2d3764386439316232.json",
+    "count": 10,
+    "category": "Knowledge Rescue",
+    "description": "",
+    "lang": "en",
+    "scope": "United States",
+    "name": "Smithsonian Cultural Rescue Initiative",
+    "variants": [
+      {
+        "id": "SMI-EN-7d8d91b2",
+        "name": "Smithsonian Cultural Rescue Initiative",
+        "lang": "en",
+        "scope": "United States",
+        "category": "Knowledge Rescue",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:EOP-FI-ad637b1b": {
+    "file": "bundle_454f502d46492d6164363337623162.json",
+    "count": 10,
+    "category": "Digital Culture + Heritage",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "eOppimiskeskus",
+    "variants": [
+      {
+        "id": "EOP-FI-ad637b1b",
+        "name": "eOppimiskeskus",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Digital Culture + Heritage",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:GLO-EN-4e452d78": {
+    "file": "bundle_474c4f2d454e2d3465343532643738.json",
+    "count": 10,
+    "category": "International Affairs + Policy",
+    "description": "The Global Solutions Initiative facilitates international problem-solving. Our world-renowned network provides insights for better global governance.",
+    "lang": "en",
+    "scope": "World",
+    "name": "Global Solutions Initiative",
+    "variants": [
+      {
+        "id": "GLO-EN-4e452d78",
+        "name": "Global Solutions Initiative",
+        "lang": "en",
+        "scope": "World",
+        "category": "International Affairs + Policy",
         "original": true,
         "count": 10
       }
@@ -7788,21 +7948,21 @@
       }
     ]
   },
-  "bundle:MYS-EN-4b08b4a6": {
-    "file": "bundle_4d59532d454e2d3462303862346136.json",
+  "bundle:AMN-FI-388af8a1": {
+    "file": "bundle_414d4e2d46492d3338386166386131.json",
     "count": 10,
-    "category": "Digital Policy + Rights",
-    "description": "mySociety provides technology, research and data to help people be active citizens, in more than 40 countries around the world.",
-    "lang": "en",
-    "scope": "Europe",
-    "name": "mySociety",
+    "category": "Human Rights + Democracy",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Amnesty Suomi",
     "variants": [
       {
-        "id": "MYS-EN-4b08b4a6",
-        "name": "mySociety",
-        "lang": "en",
-        "scope": "Europe",
-        "category": "Digital Policy + Rights",
+        "id": "AMN-FI-388af8a1",
+        "name": "Amnesty Suomi",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Human Rights + Democracy",
         "original": true,
         "count": 10
       }
@@ -7848,6 +8008,26 @@
       }
     ]
   },
+  "bundle:CLA-EN-8d83c44e": {
+    "file": "bundle_434c412d454e2d3864383363343465.json",
+    "count": 10,
+    "category": "(Open) Science + Research",
+    "description": "Common Language Resources and Technology Infrastructure",
+    "lang": "en",
+    "scope": "Europe",
+    "name": "CLARIN ERIC",
+    "variants": [
+      {
+        "id": "CLA-EN-8d83c44e",
+        "name": "CLARIN ERIC",
+        "lang": "en",
+        "scope": "Europe",
+        "category": "(Open) Science + Research",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
   "bundle:EUR-EN-afeef9da": {
     "file": "bundle_4555522d454e2d6166656566396461.json",
     "count": 25,
@@ -7885,6 +8065,26 @@
         "category": "Human Rights + Democracy",
         "original": true,
         "count": 13
+      }
+    ]
+  },
+  "bundle:TEC-EN-35249fe1": {
+    "file": "bundle_5445432d454e2d3335323439666531.json",
+    "count": 36,
+    "category": "(Open) Data + Technology",
+    "description": "Technology news, comment and analysis | guardian.co.uk",
+    "lang": "en",
+    "scope": "World",
+    "name": "Technology | Guardian",
+    "variants": [
+      {
+        "id": "TEC-EN-35249fe1",
+        "name": "Technology | Guardian",
+        "lang": "en",
+        "scope": "World",
+        "category": "(Open) Data + Technology",
+        "original": true,
+        "count": 36
       }
     ]
   },
@@ -7988,26 +8188,6 @@
       }
     ]
   },
-  "bundle:EUR-EN-8dca1aca": {
-    "file": "bundle_4555522d454e2d3864636131616361.json",
-    "count": 15,
-    "category": "(Open) Science + Research",
-    "description": "",
-    "lang": "en",
-    "scope": "Italy",
-    "name": "European University Institute | The Conversation",
-    "variants": [
-      {
-        "id": "EUR-EN-8dca1aca",
-        "name": "European University Institute | The Conversation",
-        "lang": "en",
-        "scope": "Italy",
-        "category": "(Open) Science + Research",
-        "original": true,
-        "count": 15
-      }
-    ]
-  },
   "bundle:NOR-FI-27c5774c": {
     "file": "bundle_4e4f522d46492d3237633537373463.json",
     "count": 10,
@@ -8023,26 +8203,6 @@
         "lang": "fi",
         "scope": "Nordic + Baltic countries",
         "category": "Politics + Public sector",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:INT-EN-8c981937": {
-    "file": "bundle_494e542d454e2d3863393831393337.json",
-    "count": 10,
-    "category": "Digital Culture + Heritage",
-    "description": "",
-    "lang": "en",
-    "scope": "World",
-    "name": "International Federation of Library Associations and Institutions (IFLA)",
-    "variants": [
-      {
-        "id": "INT-EN-8c981937",
-        "name": "International Federation of Library Associations and Institutions (IFLA)",
-        "lang": "en",
-        "scope": "World",
-        "category": "Digital Culture + Heritage",
         "original": true,
         "count": 10
       }
