@@ -5,23 +5,12 @@ const Parser = require('rss-parser');
 const cheerio = require('cheerio');
 const https = require('https');
 const http = require('http');
+const { USER_AGENT, readCache, writeCache, fetchFeed } = require('./feed-cache');
 const httpsAgent = new https.Agent({ rejectUnauthorized: false });
 const httpAgent = new http.Agent();
 const CONTENT_HTML_LIMIT = 1200;
 const SNIPPET_TEXT_LIMIT = 200;
 const CONTENT_BLOCK_SELECTOR = 'p, li, blockquote, pre';
-
-const USER_AGENTS = [
-    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36',
-    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36',
-    'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:123.0) Gecko/20100101 Firefox/123.0',
-    'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3_1) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Safari/605.1.15',
-    'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36',
-];
-
-function getRandomUserAgent() {
-    return USER_AGENTS[Math.floor(Math.random() * USER_AGENTS.length)];
-}
 
 function normalizeContent(text) {
     if (!text) return text;
@@ -231,11 +220,15 @@ function extractArticleContent(rawContent, options = {}) {
 function createParser() {
     return new Parser({
         headers: {
-            'User-Agent': getRandomUserAgent(),
+            'User-Agent': USER_AGENT,
             'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
             'Accept-Language': 'en-US,en;q=0.9',
         },
         customFields: {
+            feed: [
+                ['sy:updatePeriod', 'updatePeriod'],
+                ['sy:updateFrequency', 'updateFrequency']
+            ],
             item: [
                 ['media:content', 'mediaContent', { keepArray: true }],
                 ['media:thumbnail', 'mediaThumbnail'],
@@ -403,6 +396,8 @@ async function run() {
     const today = now.toISOString().split('T')[0];
     const cleanLogFile = path.join(__dirname, 'last_clean.txt');
     const sourcesDir = path.join(__dirname, 'sources');
+    const cacheFile = path.join(__dirname, '.feed-cache', 'feeds.json');
+    const feedCache = readCache(cacheFile);
 
     try {
         // --- 1. DAILY CLEANUP LOGIC ---
@@ -510,13 +505,18 @@ async function run() {
         for (const feed of feeds.filter(f => f.rssUrl && f.rssUrl.length > 10)) {
             try {
                 console.log(`[RSS] ${feed.nameChecked}: ${feed.rssUrl}`);
-                await processRSS(feed, allArticles, now);
+                await processRSS(feed, allArticles, feedCache);
                 await new Promise(r => setTimeout(r, 600));
             } catch (e) {
                 console.error(`RSS-virhe kohteessa ${feed.nameChecked}: ${e.message}`);
                 failedFeeds.push(`RSS: ${feed.nameChecked}: ${e.message}`);
             }
         }
+        const feedUrls = new Set(feeds.map(feed => feed.rssUrl).filter(Boolean));
+        Object.keys(feedCache).forEach(url => {
+            if (!feedUrls.has(url)) delete feedCache[url];
+        });
+        writeCache(cacheFile, feedCache);
 
         // Articles retained from earlier runs may predate feed identifiers.
         attachFeedMetadata(allArticles, feeds);
@@ -590,44 +590,10 @@ async function run() {
         process.exit(1);
     }
 }
-async function processRSS(feed, allArticles) {
-    let feedContent;
-
-    // Set common axios request configuration
-    const axiosConfig = {
-        timeout: 15000,
-        headers: {
-            'User-Agent': getRandomUserAgent(),
-            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
-            'Accept-Language': 'en-US,en;q=0.9',
-            'Referer': 'https://www.google.com/',
-            'Cache-Control': 'no-cache',
-        },
-        httpsAgent: typeof httpsAgent !== 'undefined' ? httpsAgent : undefined
-    };
-
-    try {
-        // Try first with rss-parser normally
-        // Note: rss-parser doesn't directly support axios headers, so if this fails,
-        // we automatically go to the catch block where axios uses the User-Agent.
-        feedContent = await createParser().parseURL(feed.rssUrl);
-    } catch (err) {
-        // Exception handling for XML errors, certificate issues, or if server rejects basic request
-        console.log(`[EXCEPTION] Fallback fetch: ${feed.nameChecked}`);
-
-        try {
-            // Use axios with config defined above (includes User-Agent)
-            const response = await axios.get(feed.rssUrl, axiosConfig);
-
-            let xmlData = response.data;
-            // Clean up broken XML characters
-            xmlData = xmlData.replace(/&(?!(amp|lt|gt|quot|apos|#\d+|#x[a-f\d]+);)/gi, '&amp;');
-
-            feedContent = await createParser().parseString(xmlData);
-        } catch (retryErr) {
-            throw new Error(`Fallback fetch failed: ${retryErr.message}`);
-        }
-    }
+async function processRSS(feed, allArticles, feedCache = {}) {
+    const feedContent = await fetchFeed({
+        url: feed.rssUrl, entries: feedCache, parser: createParser(), axios
+    });
 
     // 1. Extract feed description
     const sourceDescription = cleanupSourceDescription(feed.sheetDesc || (feedContent.description || ""), {

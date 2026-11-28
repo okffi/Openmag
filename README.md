@@ -54,3 +54,21 @@ step for feed errors.
 
 Articles from previous runs may remain until the next daily data refresh,
 including articles previously collected from websites.
+
+### Feed requests and caching
+
+The updater identifies itself as
+`OpenMag/1.0 (+https://okffi.github.io/Openmag/; contact: openmag@okf.fi)`.
+It saves feed responses and HTTP validators in a GitHub Actions cache, not in
+the repository. When an entry needs refreshing, it sends available ETag and
+Last-Modified validators and reuses the saved feed if the server responds
+304. Feeds without validators are downloaded again when they need refreshing.
+If the Actions cache is missing or evicted, the updater fetches feeds normally.
+
+HTTP freshness headers determine when a cached feed can be reused; `no-cache`
+requires revalidation, while `no-store`, `private`, and `Vary: *` prevent
+storing it. If no HTTP freshness lifetime is provided, RSS `sy:updatePeriod`
+and `sy:updateFrequency` can delay the next request. Where the HTTP lifetime
+and RSS interval conflict, HTTP freshness takes precedence. The hourly
+workflow schedule also limits how often refreshes can happen. The updater
+does not currently support WebSub or `sy:updateBase`.

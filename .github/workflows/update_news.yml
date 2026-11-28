@@ -41,8 +41,21 @@ jobs:
       - name: Install dependencies
         run: npm install axios rss-parser cheerio
 
+      - name: Restore feed cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .feed-cache
+          key: feed-cache-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: feed-cache-
+
       - name: Run Fetch Script
         run: node fetch_news.js
+
+      - name: Save feed cache
+        uses: actions/cache/save@v4
+        with:
+          path: .feed-cache
+          key: feed-cache-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Show failed feeds
         if: always()

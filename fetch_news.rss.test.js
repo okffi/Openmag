@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const Parser = require('rss-parser');
+const axios = require('axios');
 const { processRSS } = require('./fetch_news');
 
 test('RSS article images are not replaced by later author images', async t => {
@@ -42,7 +42,7 @@ test('RSS article images are not replaced by later author images', async t => {
             </item>
           </channel>
         </rss>`;
-    t.mock.method(Parser.prototype, 'parseURL', function () { return this.parseString(xml); });
+    t.mock.method(axios, 'get', async () => ({ status: 200, headers: {}, data: xml }));
     const articles = [];
     await processRSS({
         rssUrl: 'https://rajapinta.co/feed/', nameChecked: 'Rajapinta',
@@ -86,11 +86,39 @@ test('RSS article images are extracted from lazy-loaded content images', async t
             </item>
           </channel>
         </rss>`;
-    t.mock.method(Parser.prototype, 'parseURL', function () { return this.parseString(xml); });
+    t.mock.method(axios, 'get', async () => ({ status: 200, headers: {}, data: xml }));
+    t.mock.method(axios, 'head', async () => ({}));
     const articles = [];
     await processRSS({ rssUrl: 'https://www.nkk.org/fi/feed/', nameChecked: 'Nordic Culture Point' }, articles);
     assert.deepEqual(articles.map(article => article.enforcedImage), [
         'https://www.nkk.org/wp-content/uploads/article-image.jpg',
         'https://www.nkk.org/wp-content/uploads/another-image.jpg'
     ]);
+});
+
+test('a not-modified feed repopulates articles after the daily reset', async t => {
+    const xml = `<?xml version="1.0"?><rss version="2.0"><channel>
+        <title>Example</title><link>https://example.test</link>
+        <item><title>Article</title><link>https://example.test/article</link>
+        <pubDate>Tue, 20 Oct 2026 06:54:30 +0000</pubDate></item>
+        </channel></rss>`;
+    let calls = 0;
+    t.mock.method(axios, 'get', async (_, options) => {
+        calls++;
+        if (calls === 2) {
+            assert.equal(options.headers['If-None-Match'], '"v1"');
+            return { status: 304, headers: {}, data: '' };
+        }
+        return { status: 200, headers: { etag: '"v1"', 'cache-control': 'no-cache' }, data: xml };
+    });
+    t.mock.method(axios, 'head', async () => ({}));
+    const cache = {};
+    const feed = { rssUrl: 'https://example.test/feed', nameChecked: 'Example' };
+    const first = [];
+    await processRSS(feed, first, cache);
+    const afterReset = [];
+    await processRSS(feed, afterReset, cache);
+    assert.equal(first.length, 1);
+    assert.equal(afterReset.length, 1);
+    assert.equal(afterReset[0].link, 'https://example.test/article');
 });
