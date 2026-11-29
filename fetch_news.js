@@ -71,6 +71,13 @@ function stripMarkupToText(text) {
         .replace(/<[^>]*>/g, ' '));
 }
 
+function isEmojiImage(image) {
+    return image.hasClass('wp-smiley') || image.hasClass('emoji') ||
+        ['src', 'data-src', 'data-lazy-src', 'srcset', 'data-srcset'].some(attribute =>
+            /^(?:https?:)?\/\/s\.w\.org\/images\/core\/emoji\//i.test((image.attr(attribute) || '').trim())
+        );
+}
+
 function comparableText(text) {
     return stripMarkupToText(text)
         .toLowerCase()
@@ -792,10 +799,12 @@ async function processRSS(feed, allArticles, feedCache = {}) {
             // D) If no image yet, try finding an image from HTML content
             if (!img) {
                 // Try <picture>
-                const firstPicture = $c('picture').first();
+                const firstPicture = $c('picture').filter((_, el) =>
+                    !$c(el).find('img').toArray().some(image => isEmojiImage($c(image)))
+                ).first();
                 if (firstPicture.length) {
                     const source = firstPicture.find('source[data-srcset], source[srcset]').first();
-                    if (source.length) {
+                    if (source.length && !isEmojiImage(source)) {
                         const srcset = source.attr('data-srcset') || source.attr('srcset');
                         if (srcset) {
                             const firstCandidate = srcset.trim().split(',')[0].trim();
@@ -812,12 +821,13 @@ async function processRSS(feed, allArticles, feedCache = {}) {
                 // Fallback: any <img>, including common lazy-loading attributes (ignore pixels)
                 if (!img) {
                     $c('img').each((_, el) => {
-                        const w = $c(el).attr('width');
-                        const h = $c(el).attr('height');
+                        const image = $c(el);
+                        if (isEmojiImage(image)) return true;
+                        const w = image.attr('width');
+                        const h = image.attr('height');
                         if (w !== undefined && h !== undefined && parseInt(w) <= 1 && parseInt(h) <= 1) {
                             return true;
                         }
-                        const image = $c(el);
                         const srcset = image.attr('data-srcset') || image.attr('srcset');
                         img = image.attr('data-src') || image.attr('data-lazy-src') || image.attr('src');
                         if (!img && srcset) {

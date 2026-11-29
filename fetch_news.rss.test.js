@@ -96,6 +96,31 @@ test('RSS article images are extracted from lazy-loaded content images', async t
     ]);
 });
 
+test('WordPress emoji images are not used as article images', async t => {
+    const xml = `<?xml version="1.0"?><rss version="2.0"
+        xmlns:content="http://purl.org/rss/1.0/modules/content/"
+        xmlns:media="http://search.yahoo.com/mrss/"><channel>
+        <title>Example</title><link>https://example.test</link>
+        <image><url>https://example.test/logo.png</url><title>Example</title><link>https://example.test</link></image>
+        <item><title>Emoji only</title><link>https://example.test/one</link>
+            <content:encoded><![CDATA[<p><img class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f5d3.png" alt="calendar"></p>]]></content:encoded></item>
+        <item><title>Emoji before image</title><link>https://example.test/two</link>
+            <content:encoded><![CDATA[<p><img class="emoji" src="https://example.test/emoji.png"><img src="https://example.test/photo.jpg"></p>]]></content:encoded></item>
+        <item><title>Emoji picture before image</title><link>https://example.test/three</link>
+            <content:encoded><![CDATA[<picture><source srcset="https://s.w.org/images/core/emoji/17.0.2/72x72/1f5d3.png"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f5d3.png"></picture><picture><source srcset="https://example.test/real.webp"><img src="https://example.test/real.jpg"></picture>]]></content:encoded></item>
+        <item><title>Featured image</title><link>https://example.test/four</link>
+            <media:content url="https://example.test/featured.jpg" medium="image"/>
+            <content:encoded><![CDATA[<img class="wp-smiley" src="https://example.test/emoji.png">]]></content:encoded></item>
+        </channel></rss>`;
+    t.mock.method(axios, 'get', async () => ({ status: 200, headers: {}, data: xml }));
+    const articles = [];
+    await processRSS({ rssUrl: 'https://example.test/feed', nameChecked: 'Example' }, articles);
+    assert.deepEqual(articles.map(article => article.enforcedImage), [
+        null, 'https://example.test/photo.jpg', 'https://example.test/real.webp',
+        'https://example.test/featured.jpg'
+    ]);
+});
+
 test('a not-modified feed repopulates articles after the daily reset', async t => {
     const xml = `<?xml version="1.0"?><rss version="2.0"><channel>
         <title>Example</title><link>https://example.test</link>
