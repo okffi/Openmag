@@ -23,6 +23,111 @@ test('location hierarchy has World as the parent of the top-level regions', asyn
     }
 });
 
+test('topics and source pages include articles outside Latest news', {
+    skip: !chrome && 'Chrome or Chromium is required',
+    timeout: 30000
+}, async () => {
+    const latest = {
+        title: 'Latest item', link: 'https://example.test/latest', sourceTitle: 'Alpha',
+        feedId: 'alpha', bundleId: 'alpha', sheetCategory: 'Topic', lang: 'en', scope: 'Europe',
+        pubDate: '2026-02-01T00:00:00.000Z'
+    };
+    const older = { ...latest, title: 'Older item', link: 'https://example.test/older', pubDate: '2026-01-01T00:00:00.000Z' };
+    const stats = {
+        __meta: {},
+        'bundle:alpha': { file: 'alpha.json', name: 'Alpha', count: 2, category: 'Topic', lang: 'en', scope: 'Europe',
+            variants: [{ id: 'alpha', name: 'Alpha', count: 2, category: 'Topic', lang: 'en', scope: 'Europe', original: true }] }
+    };
+    const html = (await readFile(join(__dirname, 'index.html'), 'utf8'))
+        .replace(/<link href="https:\/\/fonts\.googleapis\.com[^>]+>\s*/g, '')
+        .replace(/<script src="https:\/\/unpkg\.com\/[^"]+"><\/script>/g, '')
+        .replace('</head>', `<script>
+            window.Masonry = class { reloadItems() {} layout() {} appended() {} };
+            window.imagesLoaded = (_, callback) => callback();
+        </script></head>`);
+    const server = createServer(async (req, res) => {
+        const path = new URL(req.url, 'http://localhost').pathname;
+        if (path === '/') {
+            res.setHeader('content-type', 'text/html');
+            res.end(html);
+        } else if (['/data.json', '/stats.json', '/sources/alpha.json'].includes(path)) {
+            res.setHeader('content-type', 'application/json');
+            res.end(JSON.stringify(path === '/stats.json' ? stats : path === '/data.json' ? [latest] : [latest, older]));
+        } else if (['/app.js', '/bookmarks.js', '/source-preferences.js', '/language-bundles.js', '/translations.json', '/location-hierarchy.json', '/style.css', '/images/o.svg'].includes(path)) {
+            res.setHeader('content-type', path.endsWith('.js') ? 'text/javascript' :
+                path.endsWith('.json') ? 'application/json' : path.endsWith('.svg') ? 'image/svg+xml' : 'text/css');
+            res.end(await readFile(join(__dirname, path.slice(1))));
+        } else {
+            res.writeHead(404).end();
+        }
+    });
+    await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+    const profile = await mkdtemp(join(tmpdir(), 'openmag-topics-test-'));
+    const browser = spawn(chrome, ['--headless', '--disable-gpu', '--disable-background-networking',
+        '--remote-debugging-port=0', `--user-data-dir=${profile}`, 'about:blank'], { stdio: 'ignore' });
+    let socket;
+    try {
+        const waitFor = async (fn, message) => {
+            for (let i = 0; i < 200; i++) {
+                const value = await fn();
+                if (value) return value;
+                await new Promise(resolve => setTimeout(resolve, 50));
+            }
+            throw new Error(message);
+        };
+        const portFile = await waitFor(async () => {
+            try { return await readFile(join(profile, 'DevToolsActivePort'), 'utf8'); }
+            catch (error) { if (error.code === 'ENOENT') return null; throw error; }
+        }, 'Browser did not start');
+        const debugPort = portFile.split('\n')[0];
+        const target = await (await fetch(`http://127.0.0.1:${debugPort}/json/new?about:blank`, { method: 'PUT' })).json();
+        socket = new WebSocket(target.webSocketDebuggerUrl);
+        await new Promise((resolve, reject) => {
+            socket.addEventListener('open', resolve, { once: true });
+            socket.addEventListener('error', reject, { once: true });
+        });
+        let nextId = 0;
+        const pending = new Map();
+        socket.addEventListener('message', event => {
+            const message = JSON.parse(event.data);
+            if (!message.id || !pending.has(message.id)) return;
+            const { resolve, reject } = pending.get(message.id);
+            pending.delete(message.id);
+            if (message.error) reject(new Error(message.error.message));
+            else resolve(message.result);
+        });
+        function send(method, params = {}) {
+            const id = ++nextId;
+            return new Promise((resolve, reject) => {
+                pending.set(id, { resolve, reject });
+                socket.send(JSON.stringify({ id, method, params }));
+            });
+        }
+        async function evaluate(expression) {
+            const result = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true });
+            if (result.exceptionDetails) throw new Error(result.exceptionDetails.exception?.description || result.exceptionDetails.text);
+            return result.result.value;
+        }
+        await send('Page.navigate', { url: `http://127.0.0.1:${server.address().port}/` });
+        await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 1"), 'Latest news did not load');
+        assert.equal(await evaluate("!!document.querySelector('a[href=\"https://example.test/older\"]')"), false);
+        await evaluate("document.querySelector('.category-header').click()");
+        await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 2"), 'Topic did not load all source items');
+        assert.equal(await evaluate("!!document.querySelector('a[href=\"https://example.test/older\"]')"), true);
+        await evaluate("document.querySelector('#source-list [data-preference-source=\"bundle:alpha\"]').closest('.source-item').click()");
+        await waitFor(() => evaluate("document.querySelector('#current-view-title a.title-link') && document.querySelectorAll('.grid-item').length === 2"), 'Source page did not load all items');
+        assert.equal(await evaluate("!!document.querySelector('a[href=\"https://example.test/older\"]')"), true);
+    } finally {
+        if (socket) socket.close();
+        if (browser.exitCode === null) {
+            browser.kill('SIGTERM');
+            await new Promise(resolve => browser.once('exit', resolve));
+        }
+        await rm(profile, { recursive: true, force: true });
+        await new Promise(resolve => server.close(resolve));
+    }
+});
+
 test('source switches filter feeds, synchronize views, and survive reload', {
     skip: !chrome && 'Chrome or Chromium is required',
     timeout: 60000

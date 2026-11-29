@@ -41,7 +41,8 @@ from the primary language, or falls back to English, the original language,
 then another selected language. A random final fallback stays the same while
 its eligible languages remain unchanged. Multiple feeds in the chosen language
 are shown together; articles from other languages in the bundle are not shown.
-The existing main-feed size limit still applies.
+Latest news is limited to 1,000 articles. Source and topic views use the
+complete currently available feed data rather than that limited selection.
 
 The source sheet's column J contains the permanent ID of each feed. Column K
 contains the original feed's ID for language versions and is empty for the
@@ -58,8 +59,11 @@ without an RSS URL cannot receive new articles. Only sources with available
 articles appear in the sidebar. Check the update workflow's `Show failed feeds`
 step for feed errors.
 
-Articles from previous runs may remain until the next daily data refresh,
-including articles previously collected from websites.
+Each successful feed update replaces that feed's previous items with the items
+currently provided by the feed. If a feed fails, its previously saved items are
+retained until it succeeds again. These source files are not a permanent archive
+of everything previously displayed; a historical search would need separate
+storage. Items without a publication date appear after dated items.
 
 ### Feed requests and caching
 

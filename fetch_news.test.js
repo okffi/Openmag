@@ -1,5 +1,8 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
 
 const {
     extractArticleContent,
@@ -7,8 +10,68 @@ const {
     cleanupSourceDescription,
     parseTranslations,
     parseFeedRows,
-    validateFeedBundles
+    validateFeedBundles,
+    buildSourceData,
+    loadPreviousArticles,
+    retainFailedFeedArticles,
+    filterArticles,
+    buildLatestFeed
 } = require('./fetch_news');
+
+test('previous source files retain items outside the limited Latest news file', t => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'openmag-previous-'));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    const sources = path.join(dir, 'sources');
+    fs.mkdirSync(sources);
+    fs.writeFileSync(path.join(dir, 'stats.json'), JSON.stringify({
+        __meta: {}, source: { file: 'source.json' }
+    }));
+    fs.writeFileSync(path.join(sources, 'source.json'), JSON.stringify([{ title: 'older item' }]));
+    fs.writeFileSync(path.join(dir, 'data.json'), JSON.stringify([{ title: 'latest item' }]));
+    assert.deepEqual(loadPreviousArticles(sources, path.join(dir, 'stats.json'), path.join(dir, 'data.json'))
+        .map(article => article.title), ['older item', 'latest item']);
+});
+
+test('source data keeps all feed items while Latest news alone is limited', () => {
+    const now = new Date('2026-11-29T12:00:00Z');
+    const feed = { feedId: 'original', bundleId: 'original', nameChecked: 'Source',
+        lang: 'en', scope: 'World', category: 'Topic' };
+    const articles = Array.from({ length: 1200 }, (_, i) => ({
+        feedId: feed.feedId, bundleId: feed.bundleId, sourceTitle: feed.nameChecked,
+        link: `https://example.test/article?id=${i}`, pubDate: '2026-11-28T12:00:00Z'
+    }));
+    const filtered = filterArticles(articles, now);
+    const { articlesBySource } = buildSourceData(filtered, [feed], now);
+    assert.equal(Object.values(articlesBySource)[0].length, 1200);
+    assert.equal(buildLatestFeed(filtered).length, 1000);
+});
+
+test('deduplication is per feed, retaining distinct query URLs and shared bundle links', () => {
+    const article = { sourceTitle: 'Source', feedId: 'first', link: 'https://example.test/?id=1',
+        pubDate: '2026-11-28T12:00:00Z' };
+    const result = filterArticles([
+        article, { ...article, link: `${article.link}#section` },
+        { ...article, link: 'https://example.test/?id=2' },
+        { ...article, feedId: 'second' },
+        { ...article, link: 'https://example.test/undated', pubDate: null }
+    ], new Date('2026-11-29T12:00:00Z'));
+    assert.equal(result.length, 4);
+    assert.deepEqual(result.map(item => item.feedId), ['first', 'first', 'second', 'first']);
+    assert.equal(buildLatestFeed(result).at(-1).pubDate, null);
+});
+
+test('only failed feeds retain their previously saved articles', () => {
+    const old = [
+        { feedId: 'failed', sourceTitle: 'Failed', originalRssUrl: 'https://example.test/failed', title: 'old failed' },
+        { feedId: 'success', sourceTitle: 'Success', originalRssUrl: 'https://example.test/success', title: 'old success' },
+        { sourceTitle: 'Legacy', originalRssUrl: 'https://example.test/legacy', title: 'old legacy' }
+    ];
+    const failed = [
+        { feedId: 'failed', nameChecked: 'Failed', rssUrl: 'https://example.test/failed' },
+        { feedId: 'legacy', nameChecked: 'Legacy', rssUrl: 'https://example.test/legacy' }
+    ];
+    assert.deepEqual(retainFailedFeedArticles(old, failed).map(article => article.title), ['old failed', 'old legacy']);
+});
 
 test('translation import preserves paragraphs and quoted punctuation', () => {
     const csv = [

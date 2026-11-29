@@ -13,6 +13,8 @@ on:
       - 'translations.json'
       - 'sources/**'
       - 'failed_feeds.txt'
+      - 'FEED_ERROR_REPORT.md'
+      - 'location-hierarchy.json'
       - 'last_clean.txt'
 
 # Estää päällekkäiset ajot; odottava ajo jää jonoon
@@ -41,6 +43,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Test updater
+        run: node --test fetch_news.test.js fetch_news.rss.test.js feed-cache.test.js
+
       - name: Restore feed cache
         uses: actions/cache/restore@v4
         with:
@@ -67,8 +72,7 @@ jobs:
           git config --global user.email 'robot@openmag.fi'
           
           # Yritetään lisätä tiedostot yksitellen
-          git add data.json stats.json last_clean.txt || echo "Basic information missing"
-          git add translations.json || echo "translations.json not found - check robot logs"
+          git add data.json stats.json translations.json location-hierarchy.json failed_feeds.txt FEED_ERROR_REPORT.md
           
           if [ -d "sources" ]; then 
             git add sources/*.json || echo "Ei uusia lähdetiedostoja"

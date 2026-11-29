@@ -71,6 +71,14 @@ function stripMarkupToText(text) {
         .replace(/<[^>]*>/g, ' '));
 }
 
+function comparableText(text) {
+    return stripMarkupToText(text)
+        .toLowerCase()
+        .normalize('NFKD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/[^a-z0-9]+/g, '');
+}
+
 function generateErrorReport(failedFeeds, allFeeds = []) {
     const timestamp = new Date().toISOString();
     const lines = [];
@@ -448,6 +456,78 @@ function buildSourceData(articles, feeds, now) {
     return { sourceStats, articlesBySource };
 }
 
+function loadPreviousArticles(sourcesDir, statsFile, mainFile) {
+    const articles = [];
+    if (fs.existsSync(statsFile)) {
+        const stats = JSON.parse(fs.readFileSync(statsFile, 'utf8'));
+        const files = new Set(Object.values(stats).map(info => info.file).filter(Boolean));
+        for (const file of files) {
+            const sourcePath = path.join(sourcesDir, file);
+            if (!fs.existsSync(sourcePath)) {
+                console.warn(`Previous source file missing: ${sourcePath}`);
+                continue;
+            }
+            const sourceArticles = JSON.parse(fs.readFileSync(sourcePath, 'utf8'));
+            if (!Array.isArray(sourceArticles)) throw new Error(`Invalid source file: ${sourcePath}`);
+            articles.push(...sourceArticles);
+        }
+    }
+    if (fs.existsSync(mainFile)) {
+        const mainArticles = JSON.parse(fs.readFileSync(mainFile, 'utf8'));
+        if (!Array.isArray(mainArticles)) throw new Error(`Invalid main feed: ${mainFile}`);
+        articles.push(...mainArticles);
+    }
+    return articles;
+}
+
+function retainFailedFeedArticles(articles, failedFeeds) {
+    return articles.filter(article => failedFeeds.some(feed =>
+        article.feedId && feed.feedId
+            ? article.feedId === feed.feedId && article.originalRssUrl === feed.rssUrl
+            : article.sourceTitle === feed.nameChecked && article.originalRssUrl === feed.rssUrl
+    ));
+}
+
+function filterArticles(articles, now) {
+    const seen = new Set();
+    const maxFutureTime = now.getTime() + 10 * 60000;
+    return articles.filter(art => {
+        if (!art || !art.link) return false;
+        if (art.pubDate) {
+            const artTime = new Date(art.pubDate).getTime();
+            if (isNaN(artTime) || artTime > maxFutureTime) return false;
+        }
+        const key = JSON.stringify([art.feedId || art.sourceTitle, art.originalRssUrl || '',
+            art.link.split('#')[0].trim()]);
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+    });
+}
+
+function buildLatestFeed(articles) {
+    const days = {};
+    articles.forEach(art => {
+        const day = art.pubDate ? art.pubDate.split('T')[0] : '';
+        if (!days[day]) days[day] = {};
+        const source = art.sourceTitle || 'Muu';
+        if (!days[day][source]) days[day][source] = [];
+        days[day][source].push(art);
+    });
+
+    const latest = [];
+    Object.keys(days).sort().reverse().forEach(day => {
+        const sources = Object.values(days[day]);
+        sources.forEach(items => items.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate)));
+        for (let i = 0; sources.some(items => i < items.length); i++) {
+            sources.forEach(items => {
+                if (items[i]) latest.push(items[i]);
+            });
+        }
+    });
+    return latest.slice(0, 1000);
+}
+
 async function getSourceLogo(feedContent, domain, sourceName) {
     // 1. Check multiple RSS feed image metadata fields
     if (feedContent) {
@@ -493,37 +573,15 @@ async function getSourceLogo(feedContent, domain, sourceName) {
 
 async function run() {
     let failedFeeds = [];
+    const failedFeedSources = [];
     let allArticles = [];
     const now = new Date();
-    const today = now.toISOString().split('T')[0];
-    const cleanLogFile = path.join(__dirname, 'last_clean.txt');
     const sourcesDir = path.join(__dirname, 'sources');
     const cacheFile = path.join(__dirname, '.feed-cache', 'feeds.json');
     const feedCache = readCache(cacheFile);
 
     try {
-        // --- 1. DAILY CLEANUP LOGIC ---
-        let lastCleanDate = "";
-        if (fs.existsSync(cleanLogFile)) {
-            lastCleanDate = fs.readFileSync(cleanLogFile, 'utf8').trim();
-        }
-
-        if (lastCleanDate !== today) {
-            console.log(`--- FIRST RUN OF THE DAY: Clearing archives and data.json (${today}) ---`);
-            if (fs.existsSync(sourcesDir)) {
-                fs.readdirSync(sourcesDir).forEach(file => fs.unlinkSync(path.join(sourcesDir, file)));
-            } else {
-                fs.mkdirSync(sourcesDir, { recursive: true });
-            }
-            allArticles = [];
-            if (fs.existsSync('data.json')) fs.unlinkSync('data.json');
-            fs.writeFileSync(cleanLogFile, today);
-        } else {
-            console.log(`--- Continuing day: loading existing data ---`);
-            if (fs.existsSync('data.json')) {
-                allArticles = JSON.parse(fs.readFileSync('data.json', 'utf8'));
-            }
-        }
+        const previousArticles = loadPreviousArticles(sourcesDir, 'stats.json', 'data.json');
 
         const cacheBuster = `&cb=${Date.now()}`;
 
@@ -587,7 +645,8 @@ async function run() {
         validateFeedBundles(feeds);
 
         // 3.1 RSS-HAKU
-        for (const feed of feeds.filter(f => f.rssUrl && f.rssUrl.length > 10)) {
+        const rssFeeds = feeds.filter(f => f.rssUrl && f.rssUrl.length > 10);
+        for (const feed of rssFeeds) {
             try {
                 console.log(`[RSS] ${feed.nameChecked}: ${feed.rssUrl}`);
                 await processRSS(feed, allArticles, feedCache);
@@ -595,7 +654,11 @@ async function run() {
             } catch (e) {
                 console.error(`RSS-virhe kohteessa ${feed.nameChecked}: ${e.message}`);
                 failedFeeds.push(`RSS: ${feed.nameChecked}: ${e.message}`);
+                failedFeedSources.push(feed);
             }
+        }
+        if (rssFeeds.length && failedFeedSources.length === rssFeeds.length) {
+            throw new Error('All RSS feeds failed; keeping the previous published data');
         }
         const feedUrls = new Set(feeds.map(feed => feed.rssUrl).filter(Boolean));
         Object.keys(feedCache).forEach(url => {
@@ -603,23 +666,12 @@ async function run() {
         });
         writeCache(cacheFile, feedCache);
 
+        allArticles.push(...retainFailedFeedArticles(previousArticles, failedFeedSources));
         // Articles retained from earlier runs may predate feed identifiers.
         attachFeedMetadata(allArticles, feeds);
 
         // --- 4. DUPLIKAATTIEN POISTO JA SUODATUS ---
-        const seenPostUrls = new Map();
-        const maxFutureTime = now.getTime() + 10 * 60000;
-        allArticles = allArticles.filter(art => {
-            if (!art || !art.link || !art.pubDate) return false;
-            const cleanUrl = art.link.split('?')[0].split('#')[0].trim().toLowerCase();
-            const artTime = new Date(art.pubDate).getTime();
-            if (isNaN(artTime) || artTime > maxFutureTime) return false;
-            const seen = seenPostUrls.get(cleanUrl);
-            if (seen && (!art.bundleId || !art.feedId || seen.bundleId !== art.bundleId || seen.feedIds.has(art.feedId))) return false;
-            if (seen) seen.feedIds.add(art.feedId);
-            else seenPostUrls.set(cleanUrl, { bundleId: art.bundleId, feedIds: new Set([art.feedId]) });
-            return true;
-        });
+        allArticles = filterArticles(allArticles, now);
 
         // --- 5. TALLENNUS ARKISTOIHIN JA TILASTOIHIN (METATIEDOILLA) ---
         const { sourceStats, articlesBySource } = buildSourceData(allArticles, feeds, now);
@@ -629,43 +681,8 @@ async function run() {
             fs.writeFileSync(path.join(sourcesDir, `${key}.json`), JSON.stringify(articlesBySource[key], null, 2));
         });
 
-        // --- 6. HOMEPAGE ARRANGEMENT (ROUND ROBIN) ---
-        const days = {};
-        allArticles.forEach(art => {
-            const d = art.pubDate.split('T')[0];
-            if (!days[d]) days[d] = [];
-            days[d].push(art);
-        });
-
-        let finalSorted = [];
-        Object.keys(days).sort().reverse().forEach(day => {
-            const bySource = {};
-            days[day].forEach(art => {
-                const src = art.sourceTitle || "Muu";
-                if (!bySource[src]) bySource[src] = [];
-                bySource[src].push(art);
-            });
-            Object.keys(bySource).forEach(src => {
-                bySource[src] = bySource[src]
-                    .sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate))
-                    .slice(0, 5);
-            });
-            const daySources = Object.keys(bySource);
-            let i = 0, hasItems = true;
-            while (hasItems) {
-                hasItems = false;
-                daySources.forEach(src => {
-                    if (bySource[src][i]) {
-                        finalSorted.push(bySource[src][i]);
-                        hasItems = true;
-                    }
-                });
-                i++;
-            }
-        });
-
         // --- 7. LOPULLINEN TALLENNUS ---
-        fs.writeFileSync('data.json', JSON.stringify(finalSorted.slice(0, 1000), null, 2));
+        fs.writeFileSync('data.json', JSON.stringify(buildLatestFeed(allArticles), null, 2));
         fs.writeFileSync('stats.json', JSON.stringify(sourceStats, null, 2));
 
         fs.writeFileSync('failed_feeds.txt', failedFeeds.join('\n'));
@@ -869,8 +886,7 @@ async function processRSS(feed, allArticles, feedCache = {}) {
                 isDarkLogo: feed.isDarkLogo,
                 originalRssUrl: feed.rssUrl
             };
-        })
-        .filter(item => item && item.pubDate); // Only keep items with valid date
+        });
     allArticles.push(...items);
 }
 
@@ -896,5 +912,9 @@ module.exports = {
     validateFeedBundles,
     attachFeedMetadata,
     buildSourceData,
+    loadPreviousArticles,
+    retainFailedFeedArticles,
+    filterArticles,
+    buildLatestFeed,
     processRSS
 };

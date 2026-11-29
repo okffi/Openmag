@@ -111,6 +111,7 @@ test('a not-modified feed repopulates articles after the daily reset', async t =
         }
         return { status: 200, headers: { etag: '"v1"', 'cache-control': 'no-cache' }, data: xml };
     });
+
     t.mock.method(axios, 'head', async () => ({}));
     const cache = {};
     const feed = { rssUrl: 'https://example.test/feed', nameChecked: 'Example' };
@@ -121,4 +122,26 @@ test('a not-modified feed repopulates articles after the daily reset', async t =
     assert.equal(first.length, 1);
     assert.equal(afterReset.length, 1);
     assert.equal(afterReset[0].link, 'https://example.test/article');
+});
+
+test('a feed with a description and article text is processed completely', async t => {
+    const xml = `<?xml version="1.0"?><rss version="2.0"><channel>
+        <title>Example</title><link>https://example.test</link>
+        <description>Independent reporting from Example</description>
+        <image><url>https://example.test/logo.png</url><title>Example</title><link>https://example.test</link></image>
+        <item><title>First</title><link>https://example.test/first</link>
+        <pubDate>Tue, 20 Oct 2026 06:54:30 +0000</pubDate><description>News about the first article.</description></item>
+        <item><title>Second</title><link>https://example.test/second</link>
+        <pubDate>Mon, 19 Oct 2026 06:54:30 +0000</pubDate><description>News about the second article.</description></item>
+        <item><title>No date</title><link>https://example.test/undated</link>
+        <description>News without a publication date.</description></item>
+        </channel></rss>`;
+    t.mock.method(axios, 'get', async () => ({ status: 200, headers: {}, data: xml }));
+    const articles = [];
+    await processRSS({ rssUrl: 'https://example.test/feed', nameChecked: 'Example',
+        feedId: 'example', bundleId: 'example' }, articles);
+    assert.deepEqual(articles.map(article => article.snippet), ['News about the first article.',
+        'News about the second article.', 'News without a publication date.']);
+    assert.equal(articles[2].pubDate, null);
+    assert.ok(articles.every(article => article.sourceDescription === 'Independent reporting from Example'));
 });

@@ -13,6 +13,7 @@
     let currentCategory = 'All';
     let statsData = null;
     let mainFeedCache = null;
+    let dataRequest = 0;
     let translations = {};
     let locationHierarchy = {};
     // null means every location/language is selected, so no filtering applies
@@ -992,6 +993,8 @@
     }
 
     async function loadData(filePath, isInitial = false, forceRefresh = false) {
+        const request = ++dataRequest;
+        const category = currentCategory;
         isLoading = true;
         displayedCount = 0;
         const container = document.querySelector('#magazine-grid');
@@ -1002,44 +1005,55 @@
         clearGrid();
 
         try {
-            if (filePath === 'data.json' && mainFeedCache && !isInitial && !forceRefresh) {
+            if (filePath === 'data.json' && category === 'All' && mainFeedCache && !isInitial && !forceRefresh) {
                 allArticles = mainFeedCache;
                 console.log(t('msg.using_cached_feed'));
             } else {
                 const controller = new AbortController();
                 const timeoutId = setTimeout(() => controller.abort(), 15000);
-                let response;
+                let data;
                 try {
-                    response = await fetch(filePath + '?v=' + Date.now(), {
-                        cache: 'no-cache',
-                        headers: { 'Cache-Control': 'no-cache' },
-                        signal: controller.signal
-                    });
+                    const files = filePath === 'data.json' && category !== 'All'
+                        ? [...new Set(Object.entries(statsData || {}).filter(([key, info]) =>
+                            key !== '__meta' && (info.category === category ||
+                                (info.variants || []).some(variant => variant.category === category))
+                        ).map(([, info]) => `sources/${info.file}`))]
+                        : [filePath];
+                    const results = await Promise.all(files.map(async file => {
+                        const response = await fetch(file + '?v=' + Date.now(), {
+                            cache: 'no-cache',
+                            headers: { 'Cache-Control': 'no-cache' },
+                            signal: controller.signal
+                        });
+                        if (!response.ok) throw new Error(`${file}: ${t('msg.the_server_responded_with_an_error')}`);
+                        const articles = await response.json();
+                        if (!Array.isArray(articles)) throw new Error(`${file}: ${t('msg.error_loading_news')}`);
+                        return articles;
+                    }));
+                    data = results.flat();
                 } finally {
                     clearTimeout(timeoutId);
                 }
 
-                if (!response.ok) throw new Error(t('msg.the_server_responded_with_an_error'));
-
-                const data = await response.json();
-                if (!Array.isArray(data)) {
-                    throw new Error(t('msg.error_loading_news'));
-                }
+                if (request !== dataRequest) return false;
                 allArticles = data;
 
-                if (filePath === 'data.json') {
+                if (filePath === 'data.json' && category === 'All') {
                     mainFeedCache = allArticles;
                 }
             }
 
             sentinel.innerText = "";
             displayArticles();
+            return true;
 
         } catch (e) {
+            if (request !== dataRequest) return false;
             console.error("Latausvirhe:", e);
             allArticles = [];
             sentinel.innerText = t('msg.error_loading_news');
             isLoading = false;
+            return false;
         }
     }
 
@@ -1627,7 +1641,7 @@
                 });
             }
 
-            await loadData(file);
+            if (!await loadData(file)) return;
 
             if (Array.isArray(allArticles) && allArticles.length > 0) {
                 const info = !isMainFeed && currentSourceName && statsData && statsData[currentSourceName]
@@ -1757,6 +1771,7 @@
     // --- BOOKMARKS VIEW ---
 
     function showBookmarksView() {
+        dataRequest++;
         isBookmarksView = true;
         const btn = document.getElementById('btn-bookmarks');
         const btnCategories = document.getElementById('btn-categories');
