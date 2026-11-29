@@ -14,6 +14,15 @@ const chrome = chromeCommands
         return result.status === 0;
     });
 
+test('location hierarchy has World as the parent of the top-level regions', async () => {
+    const hierarchy = JSON.parse(await readFile(join(__dirname, 'location-hierarchy.json'), 'utf8'));
+    assert.deepEqual(Object.keys(hierarchy).filter(name => hierarchy[name].parent === null), ['World']);
+    for (const name of ['Europe', 'Middle East & Arab world', 'Americas', 'Africa', 'Asia & Australia']) {
+        assert.equal(hierarchy[name].parent, 'World');
+        assert.ok(hierarchy.World.children.includes(name));
+    }
+});
+
 test('source switches filter feeds, synchronize views, and survive reload', {
     skip: !chrome && 'Chrome or Chromium is required',
     timeout: 60000
@@ -353,7 +362,10 @@ test('source switches filter feeds, synchronize views, and survive reload', {
 
         await evaluate("document.querySelector('#settings-btn').click(); document.querySelector('#settings-reset-btn').click()");
         assert.equal(await evaluate("localStorage.getItem('selectedLanguages')"), null);
+        assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('#location-tree > .location-item'), item => item.dataset.location)"), ['World']);
+        assert.equal(await evaluate("document.querySelector('.location-item[data-location=\"Europe\"]').closest('.location-children').dataset.parent"), 'loc-world');
         await evaluate("document.querySelector('#settings-btn').click(); document.querySelector('.location-checkbox[value=\"World\"]').click(); document.querySelector('.location-checkbox[value=\"Finland\"]').click()");
+        assert.equal(await evaluate("document.querySelectorAll('.location-checkbox:checked').length"), 1);
         assert.equal(await evaluate("document.querySelectorAll('.location-checkbox[value=\"Poland\"]').length"), 1);
         await evaluate("document.querySelector('.location-expand[data-parent=\"loc-europe\"]').click()");
         assert.equal(await evaluate("document.querySelector('.location-expand[data-parent=\"loc-europe\"]').getAttribute('aria-expanded')"), 'false');
