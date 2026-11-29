@@ -907,8 +907,9 @@ main { flex-grow: 1; min-width: 0; display: flex; flex-direction: column; }
     .grid-sizer, .grid-item { width: 48%; } 
 }
 
-@media (max-width: 950px) {
+@media (max-width: 800px) {
     .grid-sizer, .grid-item { width: 100%; }
+    .grid { padding: 0 20px; }
 }
 
 @media (max-width: 650px) { 
