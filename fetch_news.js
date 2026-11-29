@@ -671,7 +671,7 @@ async function run() {
         fs.writeFileSync('failed_feeds.txt', failedFeeds.join('\n'));
         
         // Generate error report
-        const errorReport = generateErrorReport(failedFeeds, feeds);
+        const errorReport = generateErrorReport(failedFeeds);
         fs.writeFileSync('FEED_ERROR_REPORT.md', errorReport);
         
         console.log(`Success! data.json, stats.json, and translations.json updated.`);

@@ -1,16 +1,4 @@
 {
-  "World": {
-    "parent": null,
-    "children": ["Europe", "Americas", "Africa", "Asia & Australia", "Middle East & Arab world"]
-  },
-  "Europe": {
-    "parent": "World",
-    "children": ["Nordic + Baltic countries", "Germany", "France", "Italy", "Netherlands", "Belgium", "Austria", "Czechia", "Hungary", "Poland", "Switzerland", "UK"]
-  },
-  "Nordic + Baltic countries": {
-    "parent": "Europe",
-    "children": ["Finland", "Sweden", "Denmark", "Norway", "Estonia", "Latvia", "Lithuania", "Poland"]
-  },
   "Finland": {
     "parent": "Nordic + Baltic countries",
     "children": []
@@ -43,7 +31,20 @@
     "parent": "Nordic + Baltic countries",
     "children": []
   },
-  "Germany": {
+  "Nordic + Baltic countries": {
+    "parent": "Europe",
+    "children": [
+      "Finland",
+      "Sweden",
+      "Denmark",
+      "Norway",
+      "Estonia",
+      "Latvia",
+      "Lithuania",
+      "Poland"
+    ]
+  },
+  "Belgium": {
     "parent": "Europe",
     "children": []
   },
@@ -51,15 +52,7 @@
     "parent": "Europe",
     "children": []
   },
-  "Italy": {
-    "parent": "Europe",
-    "children": []
-  },
-  "Netherlands": {
-    "parent": "Europe",
-    "children": []
-  },
-  "Belgium": {
+  "Germany": {
     "parent": "Europe",
     "children": []
   },
@@ -75,6 +68,14 @@
     "parent": "Europe",
     "children": []
   },
+  "Italy": {
+    "parent": "Europe",
+    "children": []
+  },
+  "Netherlands": {
+    "parent": "Europe",
+    "children": []
+  },
   "Switzerland": {
     "parent": "Europe",
     "children": []
@@ -83,24 +84,46 @@
     "parent": "Europe",
     "children": []
   },
-  "Americas": {
-    "parent": "World",
-    "children": ["United States"]
+  "Europe": {
+    "parent": null,
+    "children": [
+      "Nordic + Baltic countries",
+      "Belgium",
+      "France",
+      "Germany",
+      "Austria",
+      "Czechia",
+      "Hungary",
+      "Italy",
+      "Netherlands",
+      "Switzerland",
+      "UK"
+    ]
+  },
+  "World": {
+    "parent": null,
+    "children": []
+  },
+  "Middle East & Arab world": {
+    "parent": null,
+    "children": []
   },
   "United States": {
     "parent": "Americas",
     "children": []
   },
+  "Americas": {
+    "parent": null,
+    "children": [
+      "United States"
+    ]
+  },
   "Africa": {
-    "parent": "World",
+    "parent": null,
     "children": []
   },
   "Asia & Australia": {
-    "parent": "World",
-    "children": []
-  },
-  "Middle East & Arab world": {
-    "parent": "World",
+    "parent": null,
     "children": []
   }
 }
