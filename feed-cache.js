@@ -97,7 +97,18 @@ async function fetchFeed({ url, entries, parser, axios, now = Date.now() }) {
     if (response.status === 304 && !validCache) throw new Error('Received 304 without a cached feed');
     const xml = response.status === 304 ? cached.xml : response.data;
     if (typeof xml !== 'string' || !xml.trim()) throw new Error('Feed response is empty or not text');
-    const feed = response.status === 304 ? cachedFeed : await parseFeed(parser, xml);
+    let feed = cachedFeed;
+    if (response.status !== 304) {
+        try {
+            feed = await parseFeed(parser, xml);
+        } catch (error) {
+            const contentType = String(response.headers['content-type'] || '')
+                .match(/^[\w.+-]+\/[\w.+-]+/)?.[0] || 'unknown';
+            const root = xml.replace(/<\?[\s\S]*?\?>|<!--[\s\S]*?-->/g, '')
+                .match(/<([a-zA-Z_][\w:.-]*)(?=[\s/>])/)?.[1] || 'unknown';
+            throw new Error(`${error.message} (HTTP ${response.status}, content type: ${contentType}, first element: ${root})`, { cause: error });
+        }
+    }
     const previous = response.status === 304 ? cached.headers || {} : {};
     const received = response.headers;
     const retainedHeaders = {};

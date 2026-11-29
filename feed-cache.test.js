@@ -171,3 +171,13 @@ test('malformed new responses and network errors are reported', async () => {
         axios: { get: async () => { throw new Error('network failure'); } }
     }), /network failure/);
 });
+
+test('non-feed responses report their HTTP content type and first element', async () => {
+    await assert.rejects(fetchFeed({
+        url: 'https://example.test/feed', entries: {}, parser, now: baseTime,
+        axios: { get: async () => ({
+            status: 200, headers: { 'content-type': 'text/html; charset=UTF-8' },
+            data: '<!DOCTYPE html><!-- response --><html><body>Not a feed</body></html>'
+        }) }
+    }), /Feed not recognized as RSS 1 or 2\. \(HTTP 200, content type: text\/html, first element: html\)/);
+});
