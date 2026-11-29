@@ -1663,9 +1663,11 @@
                 }
             }
 
-            if (window.innerWidth < 1000) {
+            if (window.innerWidth <= 650) {
                 const sidebar = document.getElementById('source-sidebar');
+                const overlay = document.getElementById('sidebar-overlay');
                 if (sidebar) sidebar.classList.remove('open');
+                if (overlay) overlay.classList.remove('active');
             }
 
             window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1705,9 +1707,11 @@
         mainFeedCache = null;
         loadData('data.json');
 
-        if (window.innerWidth < 1000) {
+        if (window.innerWidth <= 650) {
             const sidebar = document.getElementById('source-sidebar');
+            const overlay = document.getElementById('sidebar-overlay');
             if (sidebar) sidebar.classList.remove('open');
+            if (overlay) overlay.classList.remove('active');
         }
     }
 
@@ -1731,11 +1735,22 @@
 
     function toggleSidebar() {
         const sidebar = document.getElementById('source-sidebar');
-        if (window.innerWidth < 1000) {
+        const overlay = document.getElementById('sidebar-overlay');
+        if (window.innerWidth <= 650) {
             sidebar.classList.toggle('open');
+            overlay?.classList.toggle('active');
         } else {
             sidebar.classList.toggle('closed');
             setTimeout(() => masonry.layout(), 450);
+        }
+    }
+
+    function closeSidebar() {
+        const sidebar = document.getElementById('source-sidebar');
+        const overlay = document.getElementById('sidebar-overlay');
+        if (window.innerWidth <= 650) {
+            sidebar.classList.remove('open');
+            overlay?.classList.remove('active');
         }
     }
 
@@ -2079,6 +2094,7 @@
     // Expose functions needed from HTML attributes
 
     window.toggleSidebar = toggleSidebar;
+    window.closeSidebar = closeSidebar;
     window.showSidebarView = showSidebarView;
     window.showBookmarksView = showBookmarksView;
     window.resetFilters = resetFilters;

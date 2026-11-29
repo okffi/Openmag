@@ -24,7 +24,9 @@
 </head>
 <body>
 
-    <button id="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+    <button id="sidebar-toggle" onclick="toggleSidebar()" aria-label="Toggle menu">☰</button>
+
+    <div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
 
     <aside id="source-sidebar" class="sidebar">
         <div class="sidebar-view-toggle">
