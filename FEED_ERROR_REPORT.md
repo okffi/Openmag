@@ -1,154 +1,183 @@
 # Openmag Feed Error Report
-
-**Generated:** 2026-11-29
-**Purpose:** Identify feeds that require manual removal or attention
-
----
+**Generated:** 2026-11-29T13:23:50.921Z
+**Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
+- **Total errors reported:** 70
+- **Fetch timestamp:** 2026-11-29T13:23:50.921Z
 
-- **Feeds tested:** 25 missing feeds + previous 415-error feeds
-- **Working (200 OK):** 23 feeds
-- **Redirect (301):** 2 feeds (need URL update)
-- **Broken (403+/415):** 1 feed
-- **Status unknown (need investigation):** 0 feeds
+## Errors by Type
+
+### RSS
+
+- **Wikimedia Sverige**
+  - Request failed with status code 415
+- **Forum Virium Helsinki**
+  - Request failed with status code 403
+- **Open Technology Research**
+  - Feed not recognized as RSS 1 or 2.
+- **OpenForum Europe**
+  - Feed not recognized as RSS 1 or 2.
+- **Public Policy Archives — Association of Research Libraries**
+  - Request failed with status code 403
+- **LIBER Europe**
+  - Request failed with status code 403
+- **CODATA**
+  - Request failed with status code 415
+- **Datafied Life Collaboratory**
+  - Request failed with status code 415
+- **European Heritage Tribune**
+  - getaddrinfo ENOTFOUND heritagetribune.eu
+- **European Cultural Parliament**
+  - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
+- **Docomomo Suomi Finland ry**
+  - Request failed with status code 415
+- **Effekt**
+  - Request failed with status code 415
+- **European Cultural Foundation**
+  - Request failed with status code 415
+- **Finnish Institute in the Middle East**
+  - Request failed with status code 415
+- **Kaospilot**
+  - Request failed with status code 415
+- **Kirjastolehti**
+  - Request failed with status code 415
+- **Pedaali**
+  - Request failed with status code 415
+- **Suomen Lähi-idän instituutti**
+  - Request failed with status code 415
+- **Villa Karo**
+  - Request failed with status code 415
+- **Suomen Rooman-instituutti**
+  - timeout of 15000ms exceeded
+- **The Finnish Institute in Rome**
+  - timeout of 15000ms exceeded
+- **Taide- ja kulttuurivirasto**
+  - Feed not recognized as RSS 1 or 2.
+- **Digime**
+  - Request failed with status code 403
+- **European Heritage Hub**
+  - Request failed with status code 403
+- **ICA**
+  - Request failed with status code 403
+- **Kansalliskirjasto**
+  - Request failed with status code 403
+- **Culture Action Europe News**
+  - Request failed with status code 415
+- **ELKA**
+  - Request failed with status code 415
+- **International Federation of Library Associations and Institutions (IFLA)**
+  - Request failed with status code 403
+- **Museoliitto**
+  - Request failed with status code 415
+- **Suomen kirjastoseura**
+  - Request failed with status code 415
+- **Sveriges Museer**
+  - Request failed with status code 415
+- **UNESCO Chair on Intangible Cultural Heritage (ICH) in Public and Global Governance**
+  - Request failed with status code 415
+- **Colonial Collections**
+  - Request failed with status code 415
+  - Request failed with status code 415
+- **Digital meets Culture**
+  - Request failed with status code 502
+- **eOppimiskeskus**
+  - Request failed with status code 403
+- **MuseumNext**
+  - Feed not recognized as RSS 1 or 2.
+- **Internet Governance Forum (IGF)**
+  - Request failed with status code 403
+- **Open Knowledge Sweden**
+  - Request failed with status code 415
+- **CREATe**
+  - Feed not recognized as RSS 1 or 2.
+- **information labs**
+  - Feed not recognized as RSS 1 or 2.
+- **Knowledge Rights 21**
+  - Feed not recognized as RSS 1 or 2.
+- **Martel Innovate**
+  - Request failed with status code 403
+- **CIVICUS News**
+  - Request failed with status code 307
+- **CIVICUS Op-Eds**
+  - Request failed with status code 307
+- **Cooperazione Internazionale Sud Sud**
+  - Feed not recognized as RSS 1 or 2.
+- **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
+  - Request failed with status code 403
+- **Global Solutions Initiative**
+  - Request failed with status code 403
+- **The Foreign Policy Centre**
+  - Request failed with status code 415
+- **YK-nuoret**
+  - Request failed with status code 415
+- **UN Women**
+  - Request failed with status code 403
+- **Global Investigative Journalism Network**
+  - Request failed with status code 403
+- **EUvsDisinfo**
+  - Request failed with status code 403
+- **Tutkivan journalismin yhdistys –tutkiva.fi**
+  - Request failed with status code 415
+- **JOKES**
+  - Request failed with status code 415
+- **Endangered Archives Programme**
+  - Feed response is empty or not text
+- **Cultural Protection Fund | British Council**
+  - Request failed with status code 403
+- **Software Heritage**
+  - unable to get local issuer certificate
+- **Rauhankasvatusinstituutti**
+  - Request failed with status code 415
+- **OCHA**
+  - Feed response is empty or not text
+- **European Union**
+  - Request failed with status code 429
+- **Eurooppalainen Suomi**
+  - certificate has expired
+- **Euroopan unioni**
+  - Request failed with status code 429
+- **Oikeusministeriö | Tiedotteet ja uutiset**
+  - Request failed with status code 429
+- **Centre for Research on Energy and Clean Air**
+  - Request failed with status code 415
+- **Centrum Balticum**
+  - Request failed with status code 415
+- **Tulevaisuuden tutkimuksen seura ry**
+  - Request failed with status code 415
+- **Ykspilkkuviis.fi**
+  - Request failed with status code 415
+- **Source**
+  - Request failed with status code 403
+
+## 🔴 Access Denied (403, 404, 410)
+**Action:** Delete source
+
+- Forum Virium Helsinki
+- Public Policy Archives — Association of Research Libraries
+- LIBER Europe
+- Digime
+- European Heritage Hub
+- ICA
+- Kansalliskirjasto
+- International Federation of Library Associations and Institutions (IFLA)
+- eOppimiskeskus
+- Internet Governance Forum (IGF)
+- Martel Innovate
+- Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)
+- Global Solutions Initiative
+- UN Women
+- Global Investigative Journalism Network
+- EUvsDisinfo
+- Cultural Protection Fund | British Council
+- Source
+
+## 🔒 SSL Certificate Issues
+**Action:** May resolve automatically; monitor
+
+- European Cultural Parliament
+- Software Heritage
+- Eurooppalainen Suomi
 
 ---
-
-## Feeds with Issues
-
-### 🔴 **Requires Deletion (Access Denied)**
-Explicitly blocking automated access or permanently broken:
-
-1. **https://www.global-solutions-initiative.org/feed/** - **403 Forbidden**
-   - Status: Explicitly blocks automated access
-   - Action: **REMOVE SOURCE**
-
----
-
-### 🟡 **Need URL Updates (301 Redirects)**
-These feed URLs redirect permanently. Update the source file with the redirect target:
-
-1. **https://www.europol.europa.eu/rss** → **https://www.europol.europa.eu/cms/api/rss/news**
-
-2. **https://www.syke.fi/rss.xml** → **https://www.syke.fi/fi/rss.xml?q=/fi/rss.xml**
-
-3. **https://blogs.loc.gov/digitalpreservation/feed/** → **https://blogs.loc.gov/thesignal/feed/**
-
-4. **https://techblog.wikimedia.org/feed/** → **https://diff.wikimedia.org/feed/**
-
----
-
-## ✅ Working Feeds (200 OK)
-
-These are all operational and should appear in the menu:
-
-- ✓ https://arcticcentre.org/en/feed/
-- ✓ https://www.localfinland.fi/rss.xml
-- ✓ https://european-union.europa.eu/node/309/rss_en
-- ✓ https://www.kirkonulkomaanapu.fi/en/feed/
-- ✓ https://finlandsinstitutet.se/feed/
-- ✓ https://finncult.be/feed/
-- ✓ https://finst.ee/en/feed/
-- ✓ https://okm.fi/en/current-issues/-/asset_publisher/HplCdJTXh1mx/rss
-- ✓ https://www.icrc.org/en/rss/general
-- ✓ https://oikeusministerio.fi/en/frontpage/-/asset_publisher/arn55lSn4D8k/rss
-- ✓ https://www.nkk.org/en/feed/
-- ✓ https://www.nkk.org/feed/
-- ✓ https://www.occrp.org/en/news/feed
-- ✓ https://okfn.de/blog/rss.xml
-- ✓ https://www.pik-potsdam.de/en/news/latest-news/latest-news/rss.xml
-- ✓ https://finst.ee/feed/
-- ✓ https://www.sipri.org/rss/combined.xml
-- ✓ https://www.tacticaltech.org/rss.xml
-- ✓ https://fiia.fi/en/feed
-- ✓ https://finnland-institut.de/en/feed/
-- ✓ https://blogs.helsinki.fi/thinkopen/category/articles-in-english/feed/
-- ✓ https://fiia.fi/feed
-- ✓ https://okfn.se/feed/
-
-**If these are missing from the menu, check:**
-1. Source JSON files exist for each feed
-2. Bundle configuration is correct
-3. Language/location filters are hiding them
-4. Source names match between Google Sheet and repo
-
----
-
-## Previously Reported 415 Errors
-
-**Status:** Most are now **working (200 OK)** ✓
-
-- ✓ https://energyandcleanair.org/feed/
-- ✓ https://centrumbalticum.org/feed
-- ✓ https://codata.org/feed/
-- ✓ https://cultureactioneurope.org/news/feed/
-- ✓ https://datafiedlife.co/feed/
-- ✓ https://docomomo.fi/feed/
-- ✓ https://effekt.fund/feed/
-- ✓ https://elka.fi/feed/
-- ✓ https://culturalfoundation.eu/feed/
-- ✓ https://euvsdisinfo.eu/feed/
-- ✓ https://www.fime.fi/en/feed/
-- ✓ https://www.ifla.org/news/feed/
-- ✓ https://www.jokes-saatio.fi/feed/
-- ✓ https://www.kaospilot.dk/feed/
-- ✓ https://suomenkirjastoseura.fi/kirjastolehti/feed/
-- ✓ https://museoliitto.fi/feed
-- ✓ https://okfn.se/feed/
-- ✓ https://pedaali.fi/feed/
-- ✓ https://rauhankasvatus.fi/feed/
-- ✓ https://suomenkirjastoseura.fi/feed/
-- ✓ https://www.fime.fi/feed/
-- ✓ https://www.sverigesmuseer.se/feed/
-- ✓ https://fpc.org.uk/feed/
-- ✓ https://www.tutuseura.fi/feed/
-- ✓ https://www.tutkiva.fi/feed/
-- ✓ https://www.ichgovernance.com/feed/
-- ✓ https://villakaro.org/feed/
-- ✓ https://wikimediasverige.wordpress.com/feed/
-- ✓ https://yknuoret.fi/feed/
-- ✓ https://ykspilkkuviis.fi/feed/
-
-🟡 **1 Broken Feed:**
-- ✗ https://www.global-solutions-initiative.org/feed/ (403 Forbidden)
-
-**Recommendation:** Clear `failed_feeds.txt` and re-run feed fetch to populate fresh data.
-
----
-
-## Recommendations
-
-### Immediate Actions:
-
-1. **Delete:**
-   - Remove source for `www.global-solutions-initiative.org` (403 Forbidden)
-
-2. **Update URLs (301 Redirects):**
-   - Find and update these 4 feeds to their redirect targets:
-     - `www.europol.europa.eu/rss`
-     - `www.syke.fi/rss.xml`
-     - `blogs.loc.gov/digitalpreservation/feed/`
-     - `techblog.wikimedia.org/feed/`
-
-3. **Investigate Missing Feeds:**
-   - For the working feeds (200 OK) not appearing in menu:
-     - Check if bundled/hidden by design
-     - Verify source JSON files exist
-     - Check filters not blocking them
-
-4. **Clear Error Log:**
-   - Delete or truncate `failed_feeds.txt` after removing problematic sources
-   - Re-run feed fetch to get fresh status
-
----
-
-## Testing Command
-
-To verify any feed manually:
-```bash
-curl -I -L \
-  -H "User-Agent: Openmag/1.0 (+https://okffi.github.io/Openmag/; contact: openmag@okf.fi)" \
-  -H "Accept: application/rss+xml, application/atom+xml, application/xml, text/xml, */*" \
-  "FEED_URL_HERE"
-```
+*Report auto-generated by fetch_news.js*
