@@ -907,6 +907,10 @@ main { flex-grow: 1; min-width: 0; display: flex; flex-direction: column; }
     .grid-sizer, .grid-item { width: 48%; } 
 }
 
+@media (max-width: 950px) {
+    .grid-sizer, .grid-item { width: 100%; }
+}
+
 @media (max-width: 650px) { 
     .grid-sizer, .grid-item { width: 46%; }
     .grid { padding: 0 10px; }
