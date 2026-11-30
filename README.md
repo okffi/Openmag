@@ -7,6 +7,10 @@ outside it; opening one also closes the other.
 The introduction uses `ui.welcome` and `ui.openmag_intro` from the translation
 sheet. Separate paragraphs in the intro with a blank line.
 
+Topic order follows the editorial order in `app.js`; unlisted topics appear
+afterward alphabetically. A topic view displays its `cat.*_sub` subtitle from
+the translation sheet, falling back to English when needed.
+
 ## Source selection
 
 Use the controls beside sources in the sidebar, on article cards, or on a

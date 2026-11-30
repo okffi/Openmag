@@ -151,6 +151,46 @@ test('topics and source pages include articles outside Latest news', {
         await evaluate("window.__intersect([{ isIntersecting: true }])");
         await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 59"), 'Topic second page did not load');
         assert.equal(await evaluate("document.querySelectorAll('a[href^=\"https://example.test/latest\"]').length"), 1);
+
+        const topics = [
+            ['Data + Technology', 'data_technology'],
+            ['Science + Knowledge', 'science_knowledge'],
+            ['Culture + Education', 'culture_education'],
+            ['Heritage + Memory', 'heritage_memory'],
+            ['Creative Work + IP', 'creative_work_ip'],
+            ['Digital Rights + Policy', 'digital_rights_policy'],
+            ['Journalism + Perspectives', 'journalism_perspectives'],
+            ['Democracy + Public Life', 'democracy_public_life'],
+            ['Peace + Humanitarian Action', 'peace_humanitarian_action'],
+            ['Sustainability + Futures', 'sustainability_futures'],
+            ['World Affairs', 'world_affairs']
+        ];
+        topics.slice().reverse().forEach(([category, key]) => {
+            stats[`bundle:${key}`] = { file: 'beta.json', name: key, category, lang: 'en', scope: 'Europe',
+                variants: [{ id: key, name: key, count: 1, category, lang: 'en', scope: 'Europe', original: true }] };
+        });
+        const topicTranslations = JSON.parse(await readFile(join(__dirname, 'translations.json'), 'utf8'));
+        await evaluate("localStorage.setItem('primaryLanguage', 'en'); window.__topicReload = true");
+        await send('Page.reload');
+        await waitFor(() => evaluate("!window.__topicReload && document.querySelectorAll('.category-header').length === 12"), 'Topics did not reload');
+        assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('.category-header > div:first-child'), el => el.textContent)"),
+            [...topics.map(([, key]) => topicTranslations.en[`cat.${key}`]), 'topic']);
+        for (const [index, [, key]] of topics.entries()) {
+            await evaluate(`document.querySelectorAll('.category-header')[${index}].click()`);
+            assert.equal(await evaluate("document.querySelector('#current-view-title').textContent"), topicTranslations.en[`cat.${key}`]);
+            assert.equal(await evaluate("document.querySelector('#current-view-description').textContent"), topicTranslations.en[`cat.${key}_sub`]);
+        }
+        await evaluate("document.querySelectorAll('.category-header')[0].click(); document.querySelector('#uiLangFilter').value = 'fi'; document.querySelector('#uiLangFilter').dispatchEvent(new Event('change'))");
+        assert.equal(await evaluate("document.querySelector('#current-view-title').textContent"), topicTranslations.fi['cat.data_technology']);
+        assert.equal(await evaluate("document.querySelector('#current-view-description').textContent"), topicTranslations.fi['cat.data_technology_sub']);
+        await evaluate("document.querySelector('#source-list > .source-item').click()");
+        await waitFor(() => evaluate(`document.querySelector('#current-view-description').textContent === ${JSON.stringify(topicTranslations.fi['ui.a_collection_of_the_latest_news_from_followed_sources'])}`), 'Latest news description did not return');
+        assert.equal(await evaluate("document.querySelector('#current-view-description').textContent"), topicTranslations.fi['ui.a_collection_of_the_latest_news_from_followed_sources']);
+        await evaluate(`window.BookmarkManager.add({ link: 'https://example.test/world', sheetCategory: 'World Affairs' });
+            window.BookmarkManager.add({ link: 'https://example.test/data', sheetCategory: 'Data + Technology' });
+            showBookmarksView()`);
+        assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('.category-header'), el => el.textContent)"),
+            [topicTranslations.fi['cat.data_technology'], topicTranslations.fi['cat.world_affairs']]);
     } finally {
         if (socket) socket.close();
         if (browser.exitCode === null) {

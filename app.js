@@ -3,6 +3,19 @@
     // Constants
     const CONTENT_PREVIEW_LINES = 5;
     const PAGE_SIZE = 50;
+    const TOPIC_ORDER = [
+        'Data + Technology',
+        'Science + Knowledge',
+        'Culture + Education',
+        'Heritage + Memory',
+        'Creative Work + IP',
+        'Digital Rights + Policy',
+        'Journalism + Perspectives',
+        'Democracy + Public Life',
+        'Peace + Humanitarian Action',
+        'Sustainability + Futures',
+        'World Affairs'
+    ];
 
     // State variables
     let allArticles = [];
@@ -550,16 +563,36 @@
         return cleaned;
     }
 
-    function getTranslation(group, value) {
-        if (!value || value === 'All') return t(`${group}.general`);
-        const slug = value.toString()
+    function translationSlug(value) {
+        return value.toString()
             .replace(/[\(\)\+]/g, '')
             .trim()
             .replace(/\s+/g, '_')
             .replace(/[^a-zA-Z0-9_]/g, '')
             .replace(/_+/g, '_')
             .toLowerCase();
-        return t(`${group}.${slug}`);
+    }
+
+    function compareTopics(a, b) {
+        const aIndex = TOPIC_ORDER.indexOf(a);
+        const bIndex = TOPIC_ORDER.indexOf(b);
+        if (aIndex === -1 && bIndex === -1) return a.localeCompare(b);
+        if (aIndex === -1) return 1;
+        if (bIndex === -1) return -1;
+        return aIndex - bIndex;
+    }
+
+    function getTranslation(group, value) {
+        if (!value || value === 'All') return t(`${group}.general`);
+        return t(`${group}.${translationSlug(value)}`);
+    }
+
+    function getTopicDescription(category) {
+        const key = `cat.${translationSlug(category)}_sub`;
+        const lang = getPrimaryLanguage();
+        return (translations[lang] && translations[lang][key]) ||
+            (translations.en && translations.en[key]) ||
+            `${t('ui.latest_news_from_the_category')} ${getTranslation('cat', category)}`;
     }
 
     function resetFilters() {
@@ -851,6 +884,8 @@
                 if (viewDesc && !isBookmarksView) viewDesc.innerText = getLatestNewsDescription();
             } else {
                 viewTitle.textContent = getTranslation('cat', currentCategory);
+                const viewDesc = document.getElementById('current-view-description');
+                if (viewDesc && !isBookmarksView) viewDesc.textContent = getTopicDescription(currentCategory);
             }
         }
         
@@ -1463,7 +1498,7 @@
             cats[cat].push({ ...info, key: name });
         });
 
-        Object.keys(cats).sort().forEach(catName => {
+        Object.keys(cats).sort(compareTopics).forEach(catName => {
             const group = document.createElement('div');
             group.className = 'category-group';
 
@@ -1717,7 +1752,7 @@
         // Translation: Show translated name, but logic uses catName
         if (viewTitle) viewTitle.innerText = getTranslation('cat', catName);
 
-        if (viewDesc) viewDesc.innerText = `${t('ui.latest_news_from_the_category')} ${getTranslation('cat', catName)}`;
+        if (viewDesc) viewDesc.textContent = getTopicDescription(catName);
         if (logoCont) {
             logoCont.innerHTML = "";
             logoCont.classList.add('no-logo-display');
@@ -1875,7 +1910,7 @@
             byCategory[cat].push(bm);
         });
 
-        Object.keys(byCategory).sort().forEach(category => {
+        Object.keys(byCategory).sort(compareTopics).forEach(category => {
             const group = document.createElement('div');
             group.className = 'category-group';
 
