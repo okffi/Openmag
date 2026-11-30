@@ -1,110 +1,126 @@
 # Openmag Feed Error Report
-**Generated:** 2026-11-30T13:18:42.138Z
+**Generated:** 2026-11-30T14:23:00.383Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 35
-- **Fetch timestamp:** 2026-11-30T13:18:42.138Z
+- **Total errors reported:** 43
+- **Fetch timestamp:** 2026-11-30T14:23:00.383Z
 
 ## Errors by Type
 
 ### RSS
 
+- **FNG Research**
+  - timeout of 15000ms exceeded
+- **Kulttuurintutkimus**
+  - timeout of 15000ms exceeded
+- **Kulttuuripolitiikan tutkimuksen vuosikirja**
+  - timeout of 15000ms exceeded
+- **Poliittinen talous**
+  - timeout of 15000ms exceeded
+- **dh+lib**
+  - timeout of 15000ms exceeded
+- **Pelitutkimuksen vuosikirja**
+  - timeout of 15000ms exceeded
+- **Suomen muinaismuistoyhdistys**
+  - timeout of 15000ms exceeded
+- **The Signal**
+  - Digital Preservation: Request failed with status code 429
+- **Tiedonjulkistamisen neuvottelukunta**
+  - timeout of 15000ms exceeded
+- **Kosmopolis**
+  - timeout of 15000ms exceeded
+- **Informaatiotutkimus**
+  - timeout of 15000ms exceeded
+- **Tiedepolitiikka**
+  - timeout of 15000ms exceeded
+- **Endangered Archives Programme**
+  - Feed response is empty or not text
+- **European Heritage Tribune**
+  - getaddrinfo ENOTFOUND heritagetribune.eu
+- **European Cultural Parliament**
+  - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
+- **FragDenStaat**
+  - read ECONNRESET
+- **CIVICUS News**
+  - Request failed with status code 307
+- **CIVICUS Op-Eds**
+  - Request failed with status code 307
 - **Communications of the ACM**
-  - Request failed with status code 403
-- **AI Now Institute**
   - Request failed with status code 403
 - **Forum Virium Helsinki**
   - Request failed with status code 403
-- **FragDenStaat**
-  - read ECONNRESET
-- **LIBER Europe**
-  - Request failed with status code 403
-- **Public Policy Archives — Association of Research Libraries**
-  - Request failed with status code 403
-- **European Cultural Parliament**
-  - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
-- **European Heritage Tribune**
-  - getaddrinfo ENOTFOUND heritagetribune.eu
-- **Suomen Rooman-instituutti**
-  - timeout of 15000ms exceeded
-- **The Finnish Institute in Rome**
-  - timeout of 15000ms exceeded
-- **Cultural Protection Fund | British Council**
-  - Request failed with status code 403
-- **Digime**
-  - Request failed with status code 403
-- **Endangered Archives Programme**
-  - Feed response is empty or not text
-- **eOppimiskeskus**
-  - Request failed with status code 403
-- **European Heritage Hub**
-  - Request failed with status code 403
-- **Kansalliskirjasto**
-  - Request failed with status code 403
-- **Software Heritage**
-  - unable to get local issuer certificate
-- **International Council on Archives (ICA)**
-  - Request failed with status code 403
-- **The Signal**
-  - Digital Preservation: Request failed with status code 429
-- **Timeless**
-  - Request failed with status code 429
 - **Internet Governance Forum (IGF)**
   - Request failed with status code 403
 - **Martel Innovate**
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
-- **Next Generation Internet**
-  - timeout of 15000ms exceeded
-- **CIVICUS News**
-  - Request failed with status code 307
-- **CIVICUS Op-Eds**
-  - Request failed with status code 307
+- **Cultural Protection Fund | British Council**
+  - Request failed with status code 403
+- **Digime**
+  - Request failed with status code 403
+- **eOppimiskeskus**
+  - Request failed with status code 403
+- **European Heritage Hub**
+  - Request failed with status code 403
+- **Kansalliskirjasto**
+  - Request failed with status code 403
+- **International Council on Archives (ICA)**
+  - Request failed with status code 403
+- **Global Investigative Journalism Network**
+  - Request failed with status code 403
+- **Growing the Commons**
+  - Request failed with status code 403
+- **Mission Economics by Mariana Mazzucato**
+  - Request failed with status code 403
+- **Tech and Social Cohesion**
+  - Request failed with status code 403
+- **LIBER Europe**
+  - Request failed with status code 403
+- **Public Policy Archives — Association of Research Libraries**
+  - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
 - **UN Women**
   - Request failed with status code 403
-- **Global Investigative Journalism Network**
-  - Request failed with status code 403
-- **Tech and Social Cohesion**
-  - Request failed with status code 403
-- **Growing the Commons**
-  - Request failed with status code 403
-- **Mission Economics by Mariana Mazzucato**
-  - Request failed with status code 403
-- **Euroopan unioni**
+- **Timeless**
   - Request failed with status code 429
-- **Oikeusministeriö | Tiedotteet ja uutiset**
-  - Request failed with status code 429
+- **Suomen Rooman-instituutti**
+  - timeout of 15000ms exceeded
+- **The Finnish Institute in Rome**
+  - timeout of 15000ms exceeded
+- **Software Heritage**
+  - unable to get local issuer certificate
+- **AI Now Institute**
+  - Request failed with status code 403
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
 
 - Communications of the ACM
-- AI Now Institute
 - Forum Virium Helsinki
-- LIBER Europe
-- Public Policy Archives — Association of Research Libraries
+- Internet Governance Forum (IGF)
+- Martel Innovate
+- EU AI Industrial Policy Monitor
 - Cultural Protection Fund | British Council
 - Digime
 - eOppimiskeskus
 - European Heritage Hub
 - Kansalliskirjasto
 - International Council on Archives (ICA)
-- Internet Governance Forum (IGF)
-- Martel Innovate
-- EU AI Industrial Policy Monitor
+- Global Investigative Journalism Network
+- Growing the Commons
+- Mission Economics by Mariana Mazzucato
+- Tech and Social Cohesion
+- LIBER Europe
+- Public Policy Archives — Association of Research Libraries
 - Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)
 - Global Solutions Initiative
 - UN Women
-- Global Investigative Journalism Network
-- Tech and Social Cohesion
-- Growing the Commons
-- Mission Economics by Mariana Mazzucato
+- AI Now Institute
 
 ## 🔒 SSL Certificate Issues
 **Action:** May resolve automatically; monitor
