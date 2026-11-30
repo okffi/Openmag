@@ -213,6 +213,53 @@ test('topics and source pages include articles outside Latest news', {
             showBookmarksView()`);
         assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('.category-header'), el => el.textContent)"),
             [topicTranslations.fi['cat.world_affairs'], topicTranslations.fi['cat.data_technology']]);
+        await evaluate(`for (let i = 0; i < 80; i++) {
+            window.BookmarkManager.add({ link: 'https://example.test/bookmark/' + i, sheetCategory: 'World Affairs', sourceTitle: 'Source ' + i });
+        }
+        showBookmarksView()`);
+        await waitFor(() => evaluate(`(() => {
+            const menu = document.querySelector('.category-group .source-submenu');
+            return menu.scrollHeight > 2000 && menu.clientHeight >= menu.scrollHeight;
+        })()`), 'Long bookmark submenu was clipped');
+
+        for (let i = 0; i < 80; i++) {
+            const name = `Long source ${String(i).padStart(3, '0')}`;
+            stats[`bundle:long-${i}`] = { file: 'beta.json', name, category: 'Topic', lang: 'en', scope: 'Europe',
+                variants: [{ id: `long-${i}`, name, count: 1, category: 'Topic', lang: 'en', scope: 'Europe', original: true }] };
+        }
+        await evaluate("window.__topicReload = true");
+        await send('Page.reload');
+        await waitFor(() => evaluate("!window.__topicReload && document.querySelectorAll('.category-header').length === 12"), 'Long topic did not reload');
+        assert.equal(await evaluate("document.querySelector('.category-group:last-child .source-submenu').clientHeight"), 0);
+        await evaluate("document.querySelector('.category-group:last-child .category-header').click()");
+        await waitFor(() => evaluate(`(() => {
+            const menu = document.querySelector('.category-group:last-child .source-submenu');
+            return menu.scrollHeight > 2000 && menu.clientHeight >= menu.scrollHeight;
+        })()`), 'Long topic submenu was clipped');
+        await evaluate("document.querySelector('.category-group:last-child .source-item:last-child').scrollIntoView({ block: 'center' })");
+        assert.equal(await evaluate(`(() => {
+            const item = document.querySelector('.category-group:last-child .source-item:last-child');
+            const rect = item.getBoundingClientRect();
+            return rect.top >= 0 && rect.bottom <= innerHeight &&
+                item.contains(document.elementFromPoint(rect.left + 30, rect.top + rect.height / 2));
+        })()`), true);
+        await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 800, deviceScaleFactor: 1, mobile: true });
+        await evaluate("toggleSidebar(); document.querySelector('.category-group:last-child .source-item:last-child').scrollIntoView({ block: 'center' })");
+        await waitFor(() => evaluate(`(() => {
+            const item = document.querySelector('.category-group:last-child .source-item:last-child');
+            const rect = item.getBoundingClientRect();
+            return rect.top >= 0 && rect.bottom <= innerHeight &&
+                item.contains(document.elementFromPoint(rect.left + 30, rect.top + rect.height / 2));
+        })()`), 'Last source was not reachable in the mobile sidebar');
+        const point = await evaluate(`(() => {
+            const rect = document.querySelector('.category-group:last-child .source-item:last-child').getBoundingClientRect();
+            return { x: rect.left + 30, y: rect.top + rect.height / 2 };
+        })()`);
+        await send('Input.dispatchMouseEvent', { type: 'mousePressed', ...point, button: 'left', clickCount: 1 });
+        await send('Input.dispatchMouseEvent', { type: 'mouseReleased', ...point, button: 'left', clickCount: 1 });
+        await waitFor(() => evaluate("document.querySelector('#current-view-title').textContent === 'Long source 079'"), 'Last source did not open');
+        await evaluate("toggleSidebar(); document.querySelector('.category-group:last-child .category-header').click()");
+        await waitFor(() => evaluate("document.querySelector('.category-group:last-child .source-submenu').clientHeight === 0"), 'Long topic did not close');
     } finally {
         if (socket) socket.close();
         if (browser.exitCode === null) {

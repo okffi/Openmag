@@ -508,7 +508,13 @@ header.main-header {
 }
 
 /* ACCORDION MENU */
-.category-group { border-bottom: 1px solid var(--border-color); }
+.category-group {
+    border-bottom: 1px solid var(--border-color);
+    display: grid;
+    grid-template-rows: auto 0fr;
+    transition: grid-template-rows 0.4s ease-out;
+}
+.category-group.open { grid-template-rows: auto 1fr; }
 .category-header {
     display: flex; 
     justify-content: space-between; 
@@ -573,8 +579,7 @@ header.main-header {
     color: #b7b7b7;
 }
 
-.source-submenu { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out; background-color: #fff; }
-.category-group.open .source-submenu { max-height: 2000px; }
+.source-submenu { min-height: 0; overflow: hidden; background-color: #fff; }
 
 .source-item { 
     cursor: pointer; 
