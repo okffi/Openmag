@@ -1324,7 +1324,15 @@
             const db = b.pubDate ? new Date(b.pubDate).getTime() : 0;
             return db - da;
         });
-        const slice = filtered.slice(displayedCount, displayedCount + PAGE_SIZE);
+        const seenLinks = new Set();
+        const visible = currentSourceFile === 'data.json' ? filtered.filter(art => {
+            if (!art.link) return true;
+            const link = art.link.split('#')[0].trim();
+            if (seenLinks.has(link)) return false;
+            seenLinks.add(link);
+            return true;
+        }) : filtered;
+        const slice = visible.slice(displayedCount, displayedCount + PAGE_SIZE);
         const sentinel = document.querySelector('#scroll-sentinel');
 
         if (slice.length === 0 && displayedCount === 0) {

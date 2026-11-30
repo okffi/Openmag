@@ -33,10 +33,18 @@ test('topics and source pages include articles outside Latest news', {
         pubDate: '2026-02-01T00:00:00.000Z'
     };
     const older = { ...latest, title: 'Older item', link: 'https://example.test/older', pubDate: '2026-01-01T00:00:00.000Z' };
+    const sameBundle = { ...latest, feedId: 'alpha-second' };
+    const duplicate = { ...latest, sourceTitle: 'Beta', feedId: 'beta', bundleId: 'beta', link: `${latest.link}#section` };
+    const queryOne = { ...duplicate, title: 'Query one', link: 'https://example.test/post?id=1' };
+    const queryTwo = { ...duplicate, title: 'Query two', link: 'https://example.test/post?id=2' };
+    const additional = [];
     const stats = {
         __meta: {},
-        'bundle:alpha': { file: 'alpha.json', name: 'Alpha', count: 2, category: 'Topic', lang: 'en', scope: 'Europe',
-            variants: [{ id: 'alpha', name: 'Alpha', count: 2, category: 'Topic', lang: 'en', scope: 'Europe', original: true }] }
+        'bundle:alpha': { file: 'alpha.json', name: 'Alpha', count: 3, category: 'Topic', lang: 'en', scope: 'Europe',
+            variants: [{ id: 'alpha', name: 'Alpha', count: 2, category: 'Topic', lang: 'en', scope: 'Europe', original: true },
+                { id: 'alpha-second', name: 'Alpha', count: 1, category: 'Topic', lang: 'en', scope: 'Europe' }] },
+        'bundle:beta': { file: 'beta.json', name: 'Beta', count: 3, category: 'Topic', lang: 'en', scope: 'Europe',
+            variants: [{ id: 'beta', name: 'Beta', count: 3, category: 'Topic', lang: 'en', scope: 'Europe', original: true }] }
     };
     const html = (await readFile(join(__dirname, 'index.html'), 'utf8'))
         .replace(/<link href="https:\/\/fonts\.googleapis\.com[^>]+>\s*/g, '')
@@ -44,15 +52,22 @@ test('topics and source pages include articles outside Latest news', {
         .replace('</head>', `<script>
             window.Masonry = class { reloadItems() {} layout() {} appended() {} };
             window.imagesLoaded = (_, callback) => callback();
+            window.IntersectionObserver = class {
+                constructor(callback) { window.__intersect = callback; }
+                observe() {}
+                disconnect() {}
+            };
         </script></head>`);
     const server = createServer(async (req, res) => {
         const path = new URL(req.url, 'http://localhost').pathname;
         if (path === '/') {
             res.setHeader('content-type', 'text/html');
             res.end(html);
-        } else if (['/data.json', '/stats.json', '/sources/alpha.json'].includes(path)) {
+        } else if (['/data.json', '/stats.json', '/sources/alpha.json', '/sources/beta.json'].includes(path)) {
             res.setHeader('content-type', 'application/json');
-            res.end(JSON.stringify(path === '/stats.json' ? stats : path === '/data.json' ? [latest] : [latest, older]));
+            res.end(JSON.stringify(path === '/stats.json' ? stats :
+                path === '/data.json' ? [latest, duplicate, queryOne, queryTwo] :
+                path === '/sources/alpha.json' ? [latest, sameBundle, older] : [duplicate, queryOne, queryTwo, ...additional]));
         } else if (['/app.js', '/bookmarks.js', '/source-preferences.js', '/language-bundles.js', '/translations.json', '/location-hierarchy.json', '/style.css', '/images/o.svg'].includes(path)) {
             res.setHeader('content-type', path.endsWith('.js') ? 'text/javascript' :
                 path.endsWith('.json') ? 'application/json' : path.endsWith('.svg') ? 'image/svg+xml' : 'text/css');
@@ -109,14 +124,33 @@ test('topics and source pages include articles outside Latest news', {
             return result.result.value;
         }
         await send('Page.navigate', { url: `http://127.0.0.1:${server.address().port}/` });
-        await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 1"), 'Latest news did not load');
+        await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 3"), 'Latest news did not deduplicate shared articles');
         assert.equal(await evaluate("!!document.querySelector('a[href=\"https://example.test/older\"]')"), false);
+        assert.equal(await evaluate("document.querySelectorAll('a[href^=\"https://example.test/latest\"]').length"), 1);
+        assert.equal(await evaluate("document.querySelectorAll('a[href^=\"https://example.test/post?id=\"]').length"), 2);
         await evaluate("document.querySelector('.category-header').click()");
-        await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 2"), 'Topic did not load all source items');
+        await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 4"), 'Topic did not load deduplicated source items');
         assert.equal(await evaluate("!!document.querySelector('a[href=\"https://example.test/older\"]')"), true);
+        assert.equal(await evaluate("document.querySelectorAll('a[href^=\"https://example.test/latest\"]').length"), 1);
+        await evaluate("document.querySelector('#source-list [data-preference-source=\"bundle:alpha\"]').click()");
+        await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 3"), 'Topic did not update after hiding Alpha');
+        assert.equal(await evaluate("document.querySelector('.grid-item [data-preference-source]').dataset.preferenceSource"), 'bundle:beta');
+        assert.equal(await evaluate("document.querySelectorAll('a[href^=\"https://example.test/latest\"]').length"), 1);
+        await evaluate("document.querySelector('#source-list [data-preference-source=\"bundle:alpha\"]').click()");
+        await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 4"), 'Topic did not restore Alpha');
         await evaluate("document.querySelector('#source-list [data-preference-source=\"bundle:alpha\"]').closest('.source-item').click()");
-        await waitFor(() => evaluate("document.querySelector('#current-view-title a.title-link') && document.querySelectorAll('.grid-item').length === 2"), 'Source page did not load all items');
+        await waitFor(() => evaluate("document.querySelector('#current-view-title a.title-link') && document.querySelectorAll('.grid-item').length === 3"), 'Source page did not load all items');
         assert.equal(await evaluate("!!document.querySelector('a[href=\"https://example.test/older\"]')"), true);
+        assert.equal(await evaluate("document.querySelectorAll('a[href^=\"https://example.test/latest\"]').length"), 2);
+
+        additional.push(...Array.from({ length: 55 }, (_, i) => ({
+            ...duplicate, title: `Extra ${i}`, link: `https://example.test/extra/${i}`
+        })), { ...duplicate, pubDate: '2025-01-01T00:00:00.000Z' });
+        await evaluate("document.querySelector('.category-header').click()");
+        await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 50"), 'Topic first page did not load');
+        await evaluate("window.__intersect([{ isIntersecting: true }])");
+        await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 59"), 'Topic second page did not load');
+        assert.equal(await evaluate("document.querySelectorAll('a[href^=\"https://example.test/latest\"]').length"), 1);
     } finally {
         if (socket) socket.close();
         if (browser.exitCode === null) {

@@ -20,6 +20,9 @@ Selections are stored only in this browser on this device. Sources are enabled
 by default, including new sources; clearing site storage removes the selection.
 Source pages still preview articles from disabled sources, and bookmarks remain
 visible. Resetting language or region filters does not reset source selections.
+Latest news and topic views show a shared article link once, after applying
+source, language and location filters. Individual source pages retain the
+articles from each feed.
 
 ## Location selection
 
