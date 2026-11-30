@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-11-30T03:28:01.979Z
+**Generated:** 2026-11-30T05:24:21.579Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 35
-- **Fetch timestamp:** 2026-11-30T03:28:01.979Z
+- **Total errors reported:** 46
+- **Fetch timestamp:** 2026-11-30T05:24:21.579Z
 
 ## Errors by Type
 
@@ -14,6 +14,8 @@
   - Digital Preservation: Request failed with status code 429
 - **FragDenStaat**
   - read ECONNRESET
+- **International Council on Archives (ICA)**
+  - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
 - **Tech and Social Cohesion**
@@ -24,9 +26,29 @@
   - Request failed with status code 403
 - **Timeless**
   - Request failed with status code 429
+- **Informaatiotutkimus**
+  - timeout of 15000ms exceeded
+- **Tiedepolitiikka**
+  - timeout of 15000ms exceeded
+- **FNG Research**
+  - timeout of 15000ms exceeded
+- **Kulttuuripolitiikan tutkimuksen vuosikirja**
+  - timeout of 15000ms exceeded
+- **Kulttuurintutkimus**
+  - timeout of 15000ms exceeded
+- **Pelitutkimuksen vuosikirja**
+  - timeout of 15000ms exceeded
+- **Suomen muinaismuistoyhdistys**
+  - timeout of 15000ms exceeded
 - **AI Now Institute**
   - Request failed with status code 403
-- **Next Generation Internet**
+- **Poliittinen talous**
+  - timeout of 15000ms exceeded
+- **Tiedonjulkistamisen neuvottelukunta**
+  - timeout of 15000ms exceeded
+- **Kosmopolis**
+  - timeout of 15000ms exceeded
+- **Politiikasta**
   - timeout of 15000ms exceeded
 - **Endangered Archives Programme**
   - Feed response is empty or not text
@@ -84,6 +106,7 @@
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
 
+- International Council on Archives (ICA)
 - EU AI Industrial Policy Monitor
 - Tech and Social Cohesion
 - Growing the Commons
