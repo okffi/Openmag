@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-11-30T10:49:43.134Z
+**Generated:** 2026-11-30T13:18:42.138Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
 - **Total errors reported:** 35
-- **Fetch timestamp:** 2026-11-30T10:49:43.134Z
+- **Fetch timestamp:** 2026-11-30T13:18:42.138Z
 
 ## Errors by Type
 
@@ -34,8 +34,6 @@
   - Request failed with status code 403
 - **Digime**
   - Request failed with status code 403
-- **Digital meets Culture**
-  - Request failed with status code 502
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **eOppimiskeskus**
@@ -58,12 +56,12 @@
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
+- **Next Generation Internet**
+  - timeout of 15000ms exceeded
 - **CIVICUS News**
   - Request failed with status code 307
 - **CIVICUS Op-Eds**
   - Request failed with status code 307
-- **Democracy Now!**
-  - timeout of 15000ms exceeded
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
   - Request failed with status code 403
 - **Global Solutions Initiative**
@@ -78,6 +76,8 @@
   - Request failed with status code 403
 - **Mission Economics by Mariana Mazzucato**
   - Request failed with status code 403
+- **Euroopan unioni**
+  - Request failed with status code 429
 - **Oikeusministeriö | Tiedotteet ja uutiset**
   - Request failed with status code 429
 
