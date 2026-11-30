@@ -87,6 +87,18 @@ test('translation import preserves paragraphs and quoted punctuation', () => {
     assert.throws(() => parseTranslations('<html>Not a sheet</html>'), /Invalid translations sheet header/);
 });
 
+test('translation import preserves topic row order, including empty language cells', () => {
+    const csv = [
+        'Group,Key,en,fi',
+        'cat,cat.second,Second,Toinen',
+        'cat,cat.second_sub,Description,Kuvaus',
+        'cat,cat.first,,Ensimmäinen'
+    ].join('\n');
+    const translations = JSON.parse(JSON.stringify(parseTranslations(csv)));
+    assert.deepEqual(Object.keys(translations.en), ['cat.second', 'cat.second_sub', 'cat.first']);
+    assert.deepEqual(Object.keys(translations.fi), ['cat.second', 'cat.second_sub', 'cat.first']);
+});
+
 test('sheet website URLs are not used to fetch articles and original IDs remain available', () => {
     const feeds = parseFeedRows([
         ['Topic', 'Original', '', '', 'Original', '', 'fi', 'Europe', '', 'root', ''].join('\t'),

@@ -38,6 +38,7 @@ test('topics and source pages include articles outside Latest news', {
     const queryOne = { ...duplicate, title: 'Query one', link: 'https://example.test/post?id=1' };
     const queryTwo = { ...duplicate, title: 'Query two', link: 'https://example.test/post?id=2' };
     const additional = [];
+    const topicTranslations = JSON.parse(await readFile(join(__dirname, 'translations.json'), 'utf8'));
     const stats = {
         __meta: {},
         'bundle:alpha': { file: 'alpha.json', name: 'Alpha', count: 3, category: 'Topic', lang: 'en', scope: 'Europe',
@@ -68,7 +69,10 @@ test('topics and source pages include articles outside Latest news', {
             res.end(JSON.stringify(path === '/stats.json' ? stats :
                 path === '/data.json' ? [latest, duplicate, queryOne, queryTwo] :
                 path === '/sources/alpha.json' ? [latest, sameBundle, older] : [duplicate, queryOne, queryTwo, ...additional]));
-        } else if (['/app.js', '/bookmarks.js', '/source-preferences.js', '/language-bundles.js', '/translations.json', '/location-hierarchy.json', '/style.css', '/images/o.svg'].includes(path)) {
+        } else if (path === '/translations.json') {
+            res.setHeader('content-type', 'application/json');
+            res.end(JSON.stringify(topicTranslations));
+        } else if (['/app.js', '/bookmarks.js', '/source-preferences.js', '/language-bundles.js', '/location-hierarchy.json', '/style.css', '/images/o.svg'].includes(path)) {
             res.setHeader('content-type', path.endsWith('.js') ? 'text/javascript' :
                 path.endsWith('.json') ? 'application/json' : path.endsWith('.svg') ? 'image/svg+xml' : 'text/css');
             res.end(await readFile(join(__dirname, path.slice(1))));
@@ -169,7 +173,19 @@ test('topics and source pages include articles outside Latest news', {
             stats[`bundle:${key}`] = { file: 'beta.json', name: key, category, lang: 'en', scope: 'Europe',
                 variants: [{ id: key, name: key, count: 1, category, lang: 'en', scope: 'Europe', original: true }] };
         });
-        const topicTranslations = JSON.parse(await readFile(join(__dirname, 'translations.json'), 'utf8'));
+        function setTopicOrder(orderedTopics) {
+            Object.keys(topicTranslations).forEach(lang => {
+                const values = topicTranslations[lang];
+                topicTranslations[lang] = Object.fromEntries([
+                    ...Object.entries(values).filter(([key]) => !key.startsWith('cat.')),
+                    ...orderedTopics.flatMap(([, key]) => [
+                        [`cat.${key}`, values[`cat.${key}`]],
+                        [`cat.${key}_sub`, values[`cat.${key}_sub`]]
+                    ])
+                ]);
+            });
+        }
+        setTopicOrder(topics);
         await evaluate("localStorage.setItem('primaryLanguage', 'en'); window.__topicReload = true");
         await send('Page.reload');
         await waitFor(() => evaluate("!window.__topicReload && document.querySelectorAll('.category-header').length === 12"), 'Topics did not reload');
@@ -186,11 +202,17 @@ test('topics and source pages include articles outside Latest news', {
         await evaluate("document.querySelector('#source-list > .source-item').click()");
         await waitFor(() => evaluate(`document.querySelector('#current-view-description').textContent === ${JSON.stringify(topicTranslations.fi['ui.a_collection_of_the_latest_news_from_followed_sources'])}`), 'Latest news description did not return');
         assert.equal(await evaluate("document.querySelector('#current-view-description').textContent"), topicTranslations.fi['ui.a_collection_of_the_latest_news_from_followed_sources']);
+        setTopicOrder(topics.slice().reverse());
+        await evaluate("localStorage.setItem('primaryLanguage', 'fi'); window.__topicReload = true");
+        await send('Page.reload');
+        await waitFor(() => evaluate("!window.__topicReload && document.querySelectorAll('.category-header').length === 12"), 'Reordered topics did not reload');
+        assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('.category-header > div:first-child'), el => el.textContent)"),
+            [...topics.slice().reverse().map(([, key]) => topicTranslations.fi[`cat.${key}`]), 'topic']);
         await evaluate(`window.BookmarkManager.add({ link: 'https://example.test/world', sheetCategory: 'World Affairs' });
             window.BookmarkManager.add({ link: 'https://example.test/data', sheetCategory: 'Data + Technology' });
             showBookmarksView()`);
         assert.deepEqual(await evaluate("Array.from(document.querySelectorAll('.category-header'), el => el.textContent)"),
-            [topicTranslations.fi['cat.data_technology'], topicTranslations.fi['cat.world_affairs']]);
+            [topicTranslations.fi['cat.world_affairs'], topicTranslations.fi['cat.data_technology']]);
     } finally {
         if (socket) socket.close();
         if (browser.exitCode === null) {

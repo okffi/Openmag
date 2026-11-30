@@ -3,20 +3,6 @@
     // Constants
     const CONTENT_PREVIEW_LINES = 5;
     const PAGE_SIZE = 50;
-    const TOPIC_ORDER = [
-        'Data + Technology',
-        'Science + Knowledge',
-        'Culture + Education',
-        'Heritage + Memory',
-        'Creative Work + IP',
-        'Digital Rights + Policy',
-        'Journalism + Perspectives',
-        'Democracy + Public Life',
-        'Peace + Humanitarian Action',
-        'Sustainability + Futures',
-        'World Affairs'
-    ];
-
     // State variables
     let allArticles = [];
     let displayedCount = 0;
@@ -28,6 +14,7 @@
     let mainFeedCache = null;
     let dataRequest = 0;
     let translations = {};
+    let topicOrder = new Map();
     let locationHierarchy = {};
     // null means every location/language is selected, so no filtering applies
     let selectedLocations = null;
@@ -574,11 +561,11 @@
     }
 
     function compareTopics(a, b) {
-        const aIndex = TOPIC_ORDER.indexOf(a);
-        const bIndex = TOPIC_ORDER.indexOf(b);
-        if (aIndex === -1 && bIndex === -1) return a.localeCompare(b);
-        if (aIndex === -1) return 1;
-        if (bIndex === -1) return -1;
+        const aIndex = topicOrder.get(`cat.${translationSlug(a)}`);
+        const bIndex = topicOrder.get(`cat.${translationSlug(b)}`);
+        if (aIndex === undefined && bIndex === undefined) return a.localeCompare(b);
+        if (aIndex === undefined) return 1;
+        if (bIndex === undefined) return -1;
         return aIndex - bIndex;
     }
 
@@ -901,6 +888,9 @@
         try {
             const res = await fetch('translations.json?v=' + Date.now());
             translations = await res.json();
+            const keys = Object.keys(translations.en || Object.values(translations)[0] || {});
+            topicOrder = new Map(keys.filter(key => key.startsWith('cat.') && !key.endsWith('_sub'))
+                .map((key, index) => [key, index]));
         } catch (e) {
             console.warn("Translations are missing.");
         }
