@@ -720,6 +720,24 @@
         }
     }
 
+    function sourceWebsiteUrl(info, article) {
+        if (info && info.websiteUrl) {
+            try {
+                const url = new URL(info.websiteUrl);
+                if (url.protocol === 'http:' || url.protocol === 'https:') return url.href;
+                console.warn('Invalid source website URL:', info.websiteUrl);
+            } catch (error) {
+                console.warn('Invalid source website URL:', info.websiteUrl, error);
+            }
+        }
+        try {
+            return new URL(article.link).origin;
+        } catch (error) {
+            console.warn('Invalid source article URL:', article.link, error);
+            return '#';
+        }
+    }
+
     function updateView() {
         if (pendingOperation) return;
         if (isBookmarksView) return;
@@ -735,9 +753,7 @@
                 article.lang === info.lang && languageMatches(article.lang) && locationMatches(article.scope)
             );
             if (info && first) {
-                let siteUrl = '#';
-                try { siteUrl = new URL(first.link).origin; } catch (error) { console.warn('Invalid source URL:', error); }
-                setViewTitleAndRss(document.getElementById('current-view-title'), info.name, first.originalRssUrl, false, siteUrl);
+                setViewTitleAndRss(document.getElementById('current-view-title'), info.name, first.originalRssUrl, false, sourceWebsiteUrl(info, first));
                 document.getElementById('current-view-description').innerText = getSourceDescriptionText(first);
                 const logo = document.getElementById('feed-logo-container');
                 if (logo) {
@@ -1694,12 +1710,8 @@
                     }
                 }
 
-                let siteUrl = "#";
-                if (!isMainFeed) {
-                    try { siteUrl = new URL(first.link).origin; } catch(e) {}
-                }
-
-                setViewTitleAndRss(viewTitle, title, rssLink, isMainFeed, siteUrl);
+                setViewTitleAndRss(viewTitle, title, rssLink, isMainFeed,
+                    isMainFeed ? null : sourceWebsiteUrl(info, first));
 
                 if (viewDesc) {
                     if (isMainFeed) {

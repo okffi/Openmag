@@ -99,17 +99,32 @@ test('translation import preserves topic row order, including empty language cel
     assert.deepEqual(Object.keys(translations.fi), ['cat.second', 'cat.second_sub', 'cat.first']);
 });
 
-test('sheet website URLs are not used to fetch articles and original IDs remain available', () => {
+test('sheet website URLs are kept for source links while RSS URLs and original IDs remain available', () => {
     const feeds = parseFeedRows([
         ['Topic', 'Original', '', '', 'Original', '', 'fi', 'Europe', '', 'root', ''].join('\t'),
         ['Topic', 'Version', 'https://example.com/feed', 'https://example.com/news', 'Version', '', 'en', 'Europe', '', 'child', 'root'].join('\t')
     ]);
     validateFeedBundles(feeds);
-    assert.deepEqual(feeds.map(feed => [feed.rssUrl, feed.bundleId]), [
-        ['', 'root'],
-        ['https://example.com/feed', 'root']
+    assert.deepEqual(feeds.map(feed => [feed.rssUrl, feed.websiteUrl, feed.bundleId]), [
+        ['', '', 'root'],
+        ['https://example.com/feed', 'https://example.com/news', 'root']
     ]);
     assert.ok(feeds.every(feed => !('scrapeUrl' in feed)));
+});
+
+test('source metadata uses current sheet website URLs for retained articles and each bundle variant', () => {
+    const feeds = parseFeedRows([
+        ['Topic', 'Original', 'https://example.com/fi/feed', 'https://example.com/fi/', 'Original', '', 'fi', 'Europe', '', 'root', ''].join('\t'),
+        ['Topic', 'Version', 'https://example.com/en/feed', 'https://example.com/en/?section=news', 'Version', '', 'en', 'Europe', '', 'child', 'root'].join('\t')
+    ]);
+    validateFeedBundles(feeds);
+    const retained = [{ feedId: 'root', bundleId: 'root', sourceTitle: 'Original', lang: 'fi',
+        originalRssUrl: feeds[0].rssUrl, link: 'https://example.com/fi/article' }];
+    const { sourceStats } = buildSourceData(retainFailedFeedArticles(retained, [feeds[0]]), feeds, new Date());
+    assert.deepEqual(sourceStats['bundle:root'].variants.map(({ id, websiteUrl, count }) => ({ id, websiteUrl, count })), [
+        { id: 'root', websiteUrl: 'https://example.com/fi/', count: 1 },
+        { id: 'child', websiteUrl: 'https://example.com/en/?section=news', count: 0 }
+    ]);
 });
 
 test('extractArticleContent keeps whole paragraphs when truncating HTML and snippets', () => {

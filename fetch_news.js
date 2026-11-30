@@ -368,6 +368,7 @@ function parseFeedRows(rows) {
             category: c[0] || "General",
             feedName: c[1] || "Unnamed",
             rssUrl: c[2] || "",
+            websiteUrl: c[3] || "",
             nameChecked: c[4] || c[1] || "Source",
             sheetDesc: c[5] || "",
             lang: (c[6] || "fi").toLowerCase(),
@@ -399,18 +400,22 @@ function validateFeedBundles(feeds) {
     });
 }
 
+function findArticleFeed(article, feeds, feedsById) {
+    if (article.feedId) return feedsById.get(article.feedId);
+    const candidates = feeds.filter(candidate =>
+        candidate.nameChecked === article.sourceTitle && candidate.lang === article.lang &&
+        (!article.originalRssUrl || candidate.rssUrl === article.originalRssUrl)
+    );
+    return candidates.length === 1 ? candidates[0] : null;
+}
+
 function attachFeedMetadata(articles, feeds) {
     const feedsById = new Map(feeds.filter(feed => feed.feedId).map(feed => [feed.feedId, feed]));
     articles.forEach(article => {
         if (!article) return;
-        let feed = feedsById.get(article.feedId);
+        const feed = findArticleFeed(article, feeds, feedsById);
         if (!feed && !article.feedId) {
-            const candidates = feeds.filter(candidate =>
-                candidate.nameChecked === article.sourceTitle && candidate.lang === article.lang &&
-                (!article.originalRssUrl || candidate.rssUrl === article.originalRssUrl)
-            );
-            if (candidates.length === 1) feed = candidates[0];
-            else console.warn(`Cannot uniquely identify retained article source: ${article.sourceTitle}`);
+            console.warn(`Cannot uniquely identify retained article source: ${article.sourceTitle}`);
         }
         if (feed) {
             article.feedId = feed.feedId;
@@ -424,6 +429,7 @@ function buildSourceData(articles, feeds, now) {
     const sourceStats = { __meta: { last_updated: now.toLocaleString('fi-FI', { timeZone: 'Europe/Helsinki' }) } };
     const articlesBySource = {};
     articles.forEach(art => {
+        const feed = findArticleFeed(art, feeds, feedsById);
         const key = art.bundleId ? `bundle:${art.bundleId}` : art.sourceTitle;
         const fileKey = art.bundleId
             ? `bundle_${Buffer.from(art.bundleId).toString('hex')}`
@@ -434,17 +440,17 @@ function buildSourceData(articles, feeds, now) {
             sourceStats[key] = {
                 file: `${fileKey}.json`, count: 0, category: art.sheetCategory || 'General',
                 description: art.sourceDescription || '', lang: art.lang || 'en',
-                scope: art.scope || 'World', name: art.sourceTitle, variants: []
+                scope: art.scope || 'World', name: art.sourceTitle, websiteUrl: feed?.websiteUrl || '', variants: []
             };
         }
         sourceStats[key].count++;
-        const feed = feedsById.get(art.feedId);
         if (feed && feed.bundleId) {
             let variant = sourceStats[key].variants.find(item => item.id === feed.feedId);
             if (!variant) {
                 variant = {
                     id: feed.feedId, name: feed.nameChecked, lang: feed.lang, scope: feed.scope,
-                    category: feed.category, original: feed.feedId === feed.bundleId, count: 0
+                    category: feed.category, websiteUrl: feed.websiteUrl || '',
+                    original: feed.feedId === feed.bundleId, count: 0
                 };
                 sourceStats[key].variants.push(variant);
             }
@@ -456,7 +462,8 @@ function buildSourceData(articles, feeds, now) {
         if (info && !info.variants.some(variant => variant.id === feed.feedId)) {
             info.variants.push({
                 id: feed.feedId, name: feed.nameChecked, lang: feed.lang, scope: feed.scope,
-                category: feed.category, original: feed.feedId === feed.bundleId, count: 0
+                category: feed.category, websiteUrl: feed.websiteUrl || '',
+                original: feed.feedId === feed.bundleId, count: 0
             });
         }
     });

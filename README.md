@@ -63,7 +63,10 @@ is hidden if any of its previous language versions was hidden.
 
 The news updater reads source metadata and RSS URLs from the published Google
 Sheet configured in `fetch_news.js`. It fetches articles only from RSS feeds;
-website URLs in the fourth column are not used to retrieve articles. A source
+website URLs in the fourth column link source page titles to their websites and
+are not used to retrieve articles. If a website URL is missing or invalid, the
+title links to the first article's origin instead. Changes take effect after the
+news updater runs. A source
 without an RSS URL cannot receive new articles. Only sources with available
 articles appear in the sidebar. Check the update workflow's `Show failed feeds`
 step for feed errors.

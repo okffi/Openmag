@@ -38,11 +38,12 @@ test('topics and source pages include articles outside Latest news', {
     const queryOne = { ...duplicate, title: 'Query one', link: 'https://example.test/post?id=1' };
     const queryTwo = { ...duplicate, title: 'Query two', link: 'https://example.test/post?id=2' };
     const additional = [];
+    const alphaItems = [latest, sameBundle, older];
     const topicTranslations = JSON.parse(await readFile(join(__dirname, 'translations.json'), 'utf8'));
     const stats = {
         __meta: {},
         'bundle:alpha': { file: 'alpha.json', name: 'Alpha', count: 3, category: 'Topic', lang: 'en', scope: 'Europe',
-            variants: [{ id: 'alpha', name: 'Alpha', count: 2, category: 'Topic', lang: 'en', scope: 'Europe', original: true },
+            variants: [{ id: 'alpha', name: 'Alpha', count: 2, category: 'Topic', lang: 'en', scope: 'Europe', original: true, websiteUrl: 'https://example.test/alpha/?section=news' },
                 { id: 'alpha-second', name: 'Alpha', count: 1, category: 'Topic', lang: 'en', scope: 'Europe' }] },
         'bundle:beta': { file: 'beta.json', name: 'Beta', count: 3, category: 'Topic', lang: 'en', scope: 'Europe',
             variants: [{ id: 'beta', name: 'Beta', count: 3, category: 'Topic', lang: 'en', scope: 'Europe', original: true }] }
@@ -68,7 +69,7 @@ test('topics and source pages include articles outside Latest news', {
             res.setHeader('content-type', 'application/json');
             res.end(JSON.stringify(path === '/stats.json' ? stats :
                 path === '/data.json' ? [latest, duplicate, queryOne, queryTwo] :
-                path === '/sources/alpha.json' ? [latest, sameBundle, older] : [duplicate, queryOne, queryTwo, ...additional]));
+                path === '/sources/alpha.json' ? alphaItems : [duplicate, queryOne, queryTwo, ...additional]));
         } else if (path === '/translations.json') {
             res.setHeader('content-type', 'application/json');
             res.end(JSON.stringify(topicTranslations));
@@ -144,6 +145,9 @@ test('topics and source pages include articles outside Latest news', {
         await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 4"), 'Topic did not restore Alpha');
         await evaluate("document.querySelector('#source-list [data-preference-source=\"bundle:alpha\"]').closest('.source-item').click()");
         await waitFor(() => evaluate("document.querySelector('#current-view-title a.title-link') && document.querySelectorAll('.grid-item').length === 3"), 'Source page did not load all items');
+        assert.equal(await evaluate("document.querySelector('#current-view-title a.title-link').href"), 'https://example.test/alpha/?section=news');
+        await evaluate("resetFilters()");
+        assert.equal(await evaluate("document.querySelector('#current-view-title a.title-link').href"), 'https://example.test/alpha/?section=news');
         assert.equal(await evaluate("!!document.querySelector('a[href=\"https://example.test/older\"]')"), true);
         assert.equal(await evaluate("document.querySelectorAll('a[href^=\"https://example.test/latest\"]').length"), 2);
 
@@ -155,6 +159,22 @@ test('topics and source pages include articles outside Latest news', {
         await evaluate("window.__intersect([{ isIntersecting: true }])");
         await waitFor(() => evaluate("document.querySelectorAll('.grid-item').length === 59"), 'Topic second page did not load');
         assert.equal(await evaluate("document.querySelectorAll('a[href^=\"https://example.test/latest\"]').length"), 1);
+
+        stats['bundle:alpha'].variants.push({ id: 'alpha-fi', name: 'Alpha Finnish', count: 1, category: 'Topic',
+            lang: 'fi', scope: 'Europe', websiteUrl: 'https://example.test/suomi/' });
+        alphaItems.push({ ...latest, feedId: 'alpha-fi', sourceTitle: 'Alpha Finnish', lang: 'fi', link: 'https://example.test/fi-article' });
+        await evaluate("localStorage.setItem('primaryLanguage', 'en'); window.__topicReload = true");
+        await send('Page.reload');
+        await waitFor(() => evaluate("!window.__topicReload && document.querySelector('#source-list [data-preference-source=\"bundle:alpha\"]')"), 'Source variants did not reload');
+        await evaluate("document.querySelector('#source-list [data-preference-source=\"bundle:alpha\"]').closest('.source-item').click()");
+        await waitFor(() => evaluate("document.querySelector('#current-view-title a.title-link')?.href === 'https://example.test/alpha/?section=news'"), 'English website URL did not load');
+        await evaluate(`document.querySelector('#settings-btn').click();
+            document.querySelector('#settings-ui-lang-select').value = 'fi';
+            document.querySelector('#settings-ui-lang-select').dispatchEvent(new Event('change'));
+            document.querySelector('#settings-apply-btn').click()`);
+        assert.equal(await evaluate("document.querySelector('#current-view-title a.title-link').href"), 'https://example.test/suomi/');
+        await evaluate("document.querySelector('#source-list [data-preference-source=\"bundle:beta\"]').closest('.source-item').click()");
+        await waitFor(() => evaluate("document.querySelector('#current-view-title a.title-link')?.href === 'https://example.test/'"), 'Missing website URL did not fall back to article origin');
 
         const topics = [
             ['Data + Technology', 'data_technology'],
