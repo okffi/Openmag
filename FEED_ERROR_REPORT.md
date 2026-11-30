@@ -1,39 +1,21 @@
 # Openmag Feed Error Report
-**Generated:** 2026-11-30T14:23:00.383Z
+**Generated:** 2026-11-30T15:13:25.693Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 43
-- **Fetch timestamp:** 2026-11-30T14:23:00.383Z
+- **Total errors reported:** 34
+- **Fetch timestamp:** 2026-11-30T15:13:25.693Z
 
 ## Errors by Type
 
 ### RSS
 
-- **FNG Research**
-  - timeout of 15000ms exceeded
-- **Kulttuurintutkimus**
-  - timeout of 15000ms exceeded
-- **Kulttuuripolitiikan tutkimuksen vuosikirja**
-  - timeout of 15000ms exceeded
-- **Poliittinen talous**
-  - timeout of 15000ms exceeded
-- **dh+lib**
-  - timeout of 15000ms exceeded
-- **Pelitutkimuksen vuosikirja**
-  - timeout of 15000ms exceeded
-- **Suomen muinaismuistoyhdistys**
-  - timeout of 15000ms exceeded
 - **The Signal**
   - Digital Preservation: Request failed with status code 429
-- **Tiedonjulkistamisen neuvottelukunta**
-  - timeout of 15000ms exceeded
-- **Kosmopolis**
-  - timeout of 15000ms exceeded
-- **Informaatiotutkimus**
-  - timeout of 15000ms exceeded
-- **Tiedepolitiikka**
-  - timeout of 15000ms exceeded
+- **Euroopan unioni**
+  - Request failed with status code 429
+- **Oikeusblogi**
+  - Request failed with status code 429
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **European Heritage Tribune**
@@ -48,41 +30,41 @@
   - Request failed with status code 307
 - **Communications of the ACM**
   - Request failed with status code 403
-- **Forum Virium Helsinki**
-  - Request failed with status code 403
-- **Internet Governance Forum (IGF)**
-  - Request failed with status code 403
-- **Martel Innovate**
-  - Request failed with status code 403
-- **EU AI Industrial Policy Monitor**
-  - Request failed with status code 403
 - **Cultural Protection Fund | British Council**
-  - Request failed with status code 403
-- **Digime**
   - Request failed with status code 403
 - **eOppimiskeskus**
   - Request failed with status code 403
-- **European Heritage Hub**
+- **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
-- **Kansalliskirjasto**
-  - Request failed with status code 403
-- **International Council on Archives (ICA)**
+- **Forum Virium Helsinki**
   - Request failed with status code 403
 - **Global Investigative Journalism Network**
   - Request failed with status code 403
 - **Growing the Commons**
   - Request failed with status code 403
-- **Mission Economics by Mariana Mazzucato**
-  - Request failed with status code 403
-- **Tech and Social Cohesion**
-  - Request failed with status code 403
 - **LIBER Europe**
   - Request failed with status code 403
-- **Public Policy Archives — Association of Research Libraries**
+- **Mission Economics by Mariana Mazzucato**
+  - Request failed with status code 403
+- **Martel Innovate**
   - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
   - Request failed with status code 403
+- **Tech and Social Cohesion**
+  - Request failed with status code 403
+- **Public Policy Archives — Association of Research Libraries**
+  - Request failed with status code 403
+- **Digime**
+  - Request failed with status code 403
+- **European Heritage Hub**
+  - Request failed with status code 403
 - **Global Solutions Initiative**
+  - Request failed with status code 403
+- **International Council on Archives (ICA)**
+  - Request failed with status code 403
+- **Internet Governance Forum (IGF)**
+  - Request failed with status code 403
+- **Kansalliskirjasto**
   - Request failed with status code 403
 - **UN Women**
   - Request failed with status code 403
@@ -101,24 +83,24 @@
 **Action:** Delete source
 
 - Communications of the ACM
-- Forum Virium Helsinki
-- Internet Governance Forum (IGF)
-- Martel Innovate
-- EU AI Industrial Policy Monitor
 - Cultural Protection Fund | British Council
-- Digime
 - eOppimiskeskus
-- European Heritage Hub
-- Kansalliskirjasto
-- International Council on Archives (ICA)
+- EU AI Industrial Policy Monitor
+- Forum Virium Helsinki
 - Global Investigative Journalism Network
 - Growing the Commons
-- Mission Economics by Mariana Mazzucato
-- Tech and Social Cohesion
 - LIBER Europe
-- Public Policy Archives — Association of Research Libraries
+- Mission Economics by Mariana Mazzucato
+- Martel Innovate
 - Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)
+- Tech and Social Cohesion
+- Public Policy Archives — Association of Research Libraries
+- Digime
+- European Heritage Hub
 - Global Solutions Initiative
+- International Council on Archives (ICA)
+- Internet Governance Forum (IGF)
+- Kansalliskirjasto
 - UN Women
 - AI Now Institute
 
