@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-11-29T21:27:41.167Z
+**Generated:** 2026-11-30T03:28:01.979Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 32
-- **Fetch timestamp:** 2026-11-29T21:27:41.167Z
+- **Total errors reported:** 35
+- **Fetch timestamp:** 2026-11-30T03:28:01.979Z
 
 ## Errors by Type
 
@@ -14,8 +14,6 @@
   - Digital Preservation: Request failed with status code 429
 - **FragDenStaat**
   - read ECONNRESET
-- **International Council on Archives (ICA)**
-  - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
 - **Tech and Social Cohesion**
@@ -26,6 +24,10 @@
   - Request failed with status code 403
 - **Timeless**
   - Request failed with status code 429
+- **AI Now Institute**
+  - Request failed with status code 403
+- **Next Generation Internet**
+  - timeout of 15000ms exceeded
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **European Heritage Tribune**
@@ -64,6 +66,8 @@
   - Request failed with status code 403
 - **UN Women**
   - Request failed with status code 403
+- **Euroopan unioni**
+  - Request failed with status code 429
 - **Digital meets Culture**
   - Request failed with status code 502
 - **The Finnish Institute in Rome**
@@ -74,15 +78,17 @@
   - unable to get local issuer certificate
 - **Communications of the ACM**
   - Request failed with status code 403
+- **dh+lib**
+  - timeout of 15000ms exceeded
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
 
-- International Council on Archives (ICA)
 - EU AI Industrial Policy Monitor
 - Tech and Social Cohesion
 - Growing the Commons
 - Mission Economics by Mariana Mazzucato
+- AI Now Institute
 - Public Policy Archives — Association of Research Libraries
 - LIBER Europe
 - Digime

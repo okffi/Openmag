@@ -1,6 +1,6 @@
 {
   "__meta": {
-    "last_updated": "29.11.2026 klo 23.15.36"
+    "last_updated": "30.11.2026 klo 5.15.07"
   },
   "bundle:THI-FI-306b64c7": {
     "file": "bundle_5448492d46492d3330366236346337.json",
@@ -532,6 +532,26 @@
         "lang": "en",
         "scope": "World",
         "category": "Peace + Conflict + Humanitarian",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:INT-EN-fed5f54f": {
+    "file": "bundle_494e542d454e2d6665643566353466.json",
+    "count": 10,
+    "category": "Digital Culture + Heritage",
+    "description": "",
+    "lang": "en",
+    "scope": "World",
+    "name": "International Council on Archives (ICA)",
+    "variants": [
+      {
+        "id": "INT-EN-fed5f54f",
+        "name": "International Council on Archives (ICA)",
+        "lang": "en",
+        "scope": "World",
+        "category": "Digital Culture + Heritage",
         "original": true,
         "count": 10
       }
@@ -3193,26 +3213,6 @@
       }
     ]
   },
-  "bundle:AIN-EN-166b3a3a": {
-    "file": "bundle_41494e2d454e2d3136366233613361.json",
-    "count": 10,
-    "category": "Digital Policy + Rights",
-    "description": "An independent research institute providing expert analysis on AI in the public interest.",
-    "lang": "en",
-    "scope": "World",
-    "name": "AI Now Institute",
-    "variants": [
-      {
-        "id": "AIN-EN-166b3a3a",
-        "name": "AI Now Institute",
-        "lang": "en",
-        "scope": "World",
-        "category": "Digital Policy + Rights",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:ALG-EN-9f5277d4": {
     "file": "bundle_414c472d454e2d3966353237376434.json",
     "count": 10,
@@ -3667,26 +3667,6 @@
         "name": "MyData",
         "lang": "en",
         "scope": "World",
-        "category": "Digital Policy + Rights",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:NEX-EN-9f696c64": {
-    "file": "bundle_4e45582d454e2d3966363936633634.json",
-    "count": 10,
-    "category": "Digital Policy + Rights",
-    "description": "Internet of humans",
-    "lang": "en",
-    "scope": "Europe",
-    "name": "Next Generation Internet",
-    "variants": [
-      {
-        "id": "NEX-EN-9f696c64",
-        "name": "Next Generation Internet",
-        "lang": "en",
-        "scope": "Europe",
         "category": "Digital Policy + Rights",
         "original": true,
         "count": 10
@@ -8107,26 +8087,6 @@
       }
     ]
   },
-  "bundle:DHL-EN-80b243b9": {
-    "file": "bundle_44484c2d454e2d3830623234336239.json",
-    "count": 11,
-    "category": "Digital Culture + Heritage",
-    "description": "where the digital humanities and librarianship meet",
-    "lang": "en",
-    "scope": "United States",
-    "name": "dh+lib",
-    "variants": [
-      {
-        "id": "DHL-EN-80b243b9",
-        "name": "dh+lib",
-        "lang": "en",
-        "scope": "United States",
-        "category": "Digital Culture + Heritage",
-        "original": true,
-        "count": 11
-      }
-    ]
-  },
   "bundle:ACM-XX-b3600cba": {
     "file": "bundle_41434d2d58582d6233363030636261.json",
     "count": 18,
@@ -8284,6 +8244,66 @@
         "category": "Culture + Education",
         "original": true,
         "count": 12
+      }
+    ]
+  },
+  "bundle:AIN-EN-166b3a3a": {
+    "file": "bundle_41494e2d454e2d3136366233613361.json",
+    "count": 10,
+    "category": "Digital Policy + Rights",
+    "description": "An independent research institute providing expert analysis on AI in the public interest.",
+    "lang": "en",
+    "scope": "World",
+    "name": "AI Now Institute",
+    "variants": [
+      {
+        "id": "AIN-EN-166b3a3a",
+        "name": "AI Now Institute",
+        "lang": "en",
+        "scope": "World",
+        "category": "Digital Policy + Rights",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:NEX-EN-9f696c64": {
+    "file": "bundle_4e45582d454e2d3966363936633634.json",
+    "count": 10,
+    "category": "Digital Policy + Rights",
+    "description": "Internet of humans",
+    "lang": "en",
+    "scope": "Europe",
+    "name": "Next Generation Internet",
+    "variants": [
+      {
+        "id": "NEX-EN-9f696c64",
+        "name": "Next Generation Internet",
+        "lang": "en",
+        "scope": "Europe",
+        "category": "Digital Policy + Rights",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:DHL-EN-80b243b9": {
+    "file": "bundle_44484c2d454e2d3830623234336239.json",
+    "count": 11,
+    "category": "Digital Culture + Heritage",
+    "description": "where the digital humanities and librarianship meet",
+    "lang": "en",
+    "scope": "United States",
+    "name": "dh+lib",
+    "variants": [
+      {
+        "id": "DHL-EN-80b243b9",
+        "name": "dh+lib",
+        "lang": "en",
+        "scope": "United States",
+        "category": "Digital Culture + Heritage",
+        "original": true,
+        "count": 11
       }
     ]
   },
