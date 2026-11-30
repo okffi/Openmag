@@ -1,29 +1,21 @@
 # Openmag Feed Error Report
-**Generated:** 2026-11-30T15:13:25.693Z
+**Generated:** 2026-11-30T15:56:46.297Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
 - **Total errors reported:** 34
-- **Fetch timestamp:** 2026-11-30T15:13:25.693Z
+- **Fetch timestamp:** 2026-11-30T15:56:46.297Z
 
 ## Errors by Type
 
 ### RSS
 
-- **The Signal**
-  - Digital Preservation: Request failed with status code 429
-- **Euroopan unioni**
-  - Request failed with status code 429
-- **Oikeusblogi**
-  - Request failed with status code 429
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **European Heritage Tribune**
   - getaddrinfo ENOTFOUND heritagetribune.eu
 - **European Cultural Parliament**
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
-- **FragDenStaat**
-  - read ECONNRESET
 - **CIVICUS News**
   - Request failed with status code 307
 - **CIVICUS Op-Eds**
@@ -34,23 +26,13 @@
   - Request failed with status code 403
 - **eOppimiskeskus**
   - Request failed with status code 403
-- **EU AI Industrial Policy Monitor**
-  - Request failed with status code 403
-- **Forum Virium Helsinki**
-  - Request failed with status code 403
 - **Global Investigative Journalism Network**
   - Request failed with status code 403
-- **Growing the Commons**
-  - Request failed with status code 403
 - **LIBER Europe**
-  - Request failed with status code 403
-- **Mission Economics by Mariana Mazzucato**
   - Request failed with status code 403
 - **Martel Innovate**
   - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
-  - Request failed with status code 403
-- **Tech and Social Cohesion**
   - Request failed with status code 403
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
@@ -60,23 +42,41 @@
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
-- **International Council on Archives (ICA)**
-  - Request failed with status code 403
 - **Internet Governance Forum (IGF)**
   - Request failed with status code 403
 - **Kansalliskirjasto**
   - Request failed with status code 403
-- **UN Women**
-  - Request failed with status code 403
-- **Timeless**
-  - Request failed with status code 429
 - **Suomen Rooman-instituutti**
   - timeout of 15000ms exceeded
 - **The Finnish Institute in Rome**
   - timeout of 15000ms exceeded
 - **Software Heritage**
   - unable to get local issuer certificate
+- **The Signal**
+  - Digital Preservation: Request failed with status code 429
+- **Datafied Life Collaboratory**
+  - Request failed with status code 500
+- **Effekt**
+  - Request failed with status code 500
+- **UN Maps**
+  - timeout of 15000ms exceeded
+- **FragDenStaat**
+  - read ECONNRESET
+- **EU AI Industrial Policy Monitor**
+  - Request failed with status code 403
+- **Forum Virium Helsinki**
+  - Request failed with status code 403
+- **Growing the Commons**
+  - Request failed with status code 403
+- **Mission Economics by Mariana Mazzucato**
+  - Request failed with status code 403
+- **Tech and Social Cohesion**
+  - Request failed with status code 403
+- **Timeless**
+  - Request failed with status code 429
 - **AI Now Institute**
+  - Request failed with status code 403
+- **UN Women**
   - Request failed with status code 403
 
 ## 🔴 Access Denied (403, 404, 410)
@@ -85,24 +85,23 @@
 - Communications of the ACM
 - Cultural Protection Fund | British Council
 - eOppimiskeskus
-- EU AI Industrial Policy Monitor
-- Forum Virium Helsinki
 - Global Investigative Journalism Network
-- Growing the Commons
 - LIBER Europe
-- Mission Economics by Mariana Mazzucato
 - Martel Innovate
 - Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)
-- Tech and Social Cohesion
 - Public Policy Archives — Association of Research Libraries
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- International Council on Archives (ICA)
 - Internet Governance Forum (IGF)
 - Kansalliskirjasto
-- UN Women
+- EU AI Industrial Policy Monitor
+- Forum Virium Helsinki
+- Growing the Commons
+- Mission Economics by Mariana Mazzucato
+- Tech and Social Cohesion
 - AI Now Institute
+- UN Women
 
 ## 🔒 SSL Certificate Issues
 **Action:** May resolve automatically; monitor
