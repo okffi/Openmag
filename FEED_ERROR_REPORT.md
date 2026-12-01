@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-01T08:33:29.826Z
+**Generated:** 2026-12-01T10:27:45.183Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 36
-- **Fetch timestamp:** 2026-12-01T08:33:29.826Z
+- **Total errors reported:** 37
+- **Fetch timestamp:** 2026-12-01T10:27:45.183Z
 
 ## Errors by Type
 
@@ -28,6 +28,8 @@
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
+- **Euroopan unioni**
+  - Request failed with status code 429
 - **Forum Virium Helsinki**
   - Request failed with status code 403
 - **FragDenStaat**
@@ -46,14 +48,14 @@
   - timeout of 15000ms exceeded
 - **LIBER Europe**
   - Request failed with status code 403
-- **Luonnonperintösäätiö**
-  - timeout of 15000ms exceeded
 - **UN Maps**
   - timeout of 15000ms exceeded
 - **Mission Economics by Mariana Mazzucato**
   - Request failed with status code 403
 - **Martel Innovate**
   - Request failed with status code 403
+- **Oikeusministeriö | Tiedotteet ja uutiset**
+  - Request failed with status code 429
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
@@ -70,8 +72,6 @@
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
-- **International Council on Archives (ICA)**
-  - Request failed with status code 403
 - **Kansalliskirjasto**
   - Request failed with status code 403
 - **European Cultural Parliament**
@@ -82,6 +82,8 @@
   - unable to get local issuer certificate
 - **UN Women**
   - Request failed with status code 403
+- **Centre for Media Pluralism and Media Freedom**
+  - Request failed with status code 500
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
@@ -105,7 +107,6 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- International Council on Archives (ICA)
 - Kansalliskirjasto
 - UN Women
 
