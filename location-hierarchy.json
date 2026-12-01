@@ -44,7 +44,15 @@
       "Poland"
     ]
   },
+  "Austria": {
+    "parent": "Europe",
+    "children": []
+  },
   "Belgium": {
+    "parent": "Europe",
+    "children": []
+  },
+  "Czechia": {
     "parent": "Europe",
     "children": []
   },
@@ -53,14 +61,6 @@
     "children": []
   },
   "Germany": {
-    "parent": "Europe",
-    "children": []
-  },
-  "Austria": {
-    "parent": "Europe",
-    "children": []
-  },
-  "Czechia": {
     "parent": "Europe",
     "children": []
   },
@@ -84,15 +84,19 @@
     "parent": "Europe",
     "children": []
   },
+  "United States": {
+    "parent": "Americas",
+    "children": []
+  },
   "Europe": {
     "parent": "World",
     "children": [
       "Nordic + Baltic countries",
+      "Austria",
       "Belgium",
+      "Czechia",
       "France",
       "Germany",
-      "Austria",
-      "Czechia",
       "Hungary",
       "Italy",
       "Netherlands",
@@ -100,22 +104,8 @@
       "UK"
     ]
   },
-  "World": {
-    "parent": null,
-    "children": [
-      "Europe",
-      "Middle East & Arab world",
-      "Americas",
-      "Africa",
-      "Asia & Australia"
-    ]
-  },
   "Middle East & Arab world": {
     "parent": "World",
-    "children": []
-  },
-  "United States": {
-    "parent": "Americas",
     "children": []
   },
   "Americas": {
@@ -131,5 +121,15 @@
   "Asia & Australia": {
     "parent": "World",
     "children": []
+  },
+  "World": {
+    "parent": null,
+    "children": [
+      "Europe",
+      "Middle East & Arab world",
+      "Americas",
+      "Africa",
+      "Asia & Australia"
+    ]
   }
 }

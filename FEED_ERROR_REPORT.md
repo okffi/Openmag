@@ -1,120 +1,120 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-01T05:34:10.645Z
+**Generated:** 2026-12-01T08:33:29.826Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
 - **Total errors reported:** 36
-- **Fetch timestamp:** 2026-12-01T05:34:10.645Z
+- **Fetch timestamp:** 2026-12-01T08:33:29.826Z
 
 ## Errors by Type
 
 ### RSS
 
-- **Endangered Archives Programme**
-  - Feed response is empty or not text
-- **European Heritage Tribune**
-  - getaddrinfo ENOTFOUND heritagetribune.eu
-- **European Cultural Parliament**
-  - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
-- **CIVICUS News**
-  - Request failed with status code 307
-- **CIVICUS Op-Eds**
-  - Request failed with status code 307
+- **AI Now Institute**
+  - Request failed with status code 403
+- **The Signal**
+  - Digital Preservation: Request failed with status code 429
+- **Timeless**
+  - Request failed with status code 429
 - **Communications of the ACM**
   - Request failed with status code 403
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
+- **Smithsonian Cultural Rescue Initiative**
+  - Request failed with status code 403
+- **Endangered Archives Programme**
+  - Feed response is empty or not text
 - **eOppimiskeskus**
   - Request failed with status code 403
+- **EU AI Industrial Policy Monitor**
+  - Request failed with status code 403
+- **Forum Virium Helsinki**
+  - Request failed with status code 403
+- **FragDenStaat**
+  - read ECONNRESET
 - **Global Investigative Journalism Network**
   - Request failed with status code 403
+- **Growing the Commons**
+  - Request failed with status code 403
+- **European Heritage Tribune**
+  - getaddrinfo ENOTFOUND heritagetribune.eu
+- **Internet Governance Forum (IGF)**
+  - Request failed with status code 403
+- **The Finnish Institute in Rome**
+  - timeout of 15000ms exceeded
+- **Suomen Rooman-instituutti**
+  - timeout of 15000ms exceeded
 - **LIBER Europe**
+  - Request failed with status code 403
+- **Luonnonperintösäätiö**
+  - timeout of 15000ms exceeded
+- **UN Maps**
+  - timeout of 15000ms exceeded
+- **Mission Economics by Mariana Mazzucato**
   - Request failed with status code 403
 - **Martel Innovate**
   - Request failed with status code 403
-- **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
-  - Request failed with status code 403
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
+- **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
+  - Request failed with status code 403
+- **Tech and Social Cohesion**
+  - Request failed with status code 403
+- **CIVICUS News**
+  - Request failed with status code 307
+- **CIVICUS Op-Eds**
+  - Request failed with status code 307
 - **Digime**
   - Request failed with status code 403
 - **European Heritage Hub**
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
-- **Internet Governance Forum (IGF)**
+- **International Council on Archives (ICA)**
   - Request failed with status code 403
 - **Kansalliskirjasto**
   - Request failed with status code 403
-- **Suomen Rooman-instituutti**
-  - timeout of 15000ms exceeded
-- **The Finnish Institute in Rome**
-  - timeout of 15000ms exceeded
-- **Software Heritage**
-  - unable to get local issuer certificate
-- **The Signal**
-  - Digital Preservation: Request failed with status code 429
-- **Smithsonian Cultural Rescue Initiative**
-  - Request failed with status code 403
-- **UN Maps**
-  - timeout of 15000ms exceeded
-- **Human Rights Watch News**
-  - Request failed with status code 403
-- **FragDenStaat**
-  - read ECONNRESET
-- **EU AI Industrial Policy Monitor**
-  - Request failed with status code 403
-- **Forum Virium Helsinki**
-  - Request failed with status code 403
-- **Growing the Commons**
-  - Request failed with status code 403
-- **Mission Economics by Mariana Mazzucato**
-  - Request failed with status code 403
-- **Tech and Social Cohesion**
-  - Request failed with status code 403
-- **Timeless**
-  - Request failed with status code 429
-- **dh+lib**
-  - timeout of 15000ms exceeded
+- **European Cultural Parliament**
+  - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
 - **Suomen muinaismuistoyhdistys**
   - certificate has expired
-- **AI Now Institute**
-  - Request failed with status code 403
+- **Software Heritage**
+  - unable to get local issuer certificate
 - **UN Women**
   - Request failed with status code 403
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
 
+- AI Now Institute
 - Communications of the ACM
 - Cultural Protection Fund | British Council
+- Smithsonian Cultural Rescue Initiative
 - eOppimiskeskus
+- EU AI Industrial Policy Monitor
+- Forum Virium Helsinki
 - Global Investigative Journalism Network
+- Growing the Commons
+- Internet Governance Forum (IGF)
 - LIBER Europe
+- Mission Economics by Mariana Mazzucato
 - Martel Innovate
-- Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)
 - Public Policy Archives — Association of Research Libraries
+- Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)
+- Tech and Social Cohesion
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- Internet Governance Forum (IGF)
+- International Council on Archives (ICA)
 - Kansalliskirjasto
-- Smithsonian Cultural Rescue Initiative
-- Human Rights Watch News
-- EU AI Industrial Policy Monitor
-- Forum Virium Helsinki
-- Growing the Commons
-- Mission Economics by Mariana Mazzucato
-- Tech and Social Cohesion
-- AI Now Institute
 - UN Women
 
 ## 🔒 SSL Certificate Issues
 **Action:** May resolve automatically; monitor
 
 - European Cultural Parliament
-- Software Heritage
 - Suomen muinaismuistoyhdistys
+- Software Heritage
 
 ---
 *Report auto-generated by fetch_news.js*
