@@ -103,11 +103,15 @@
   "World": {
     "parent": null,
     "children": [
-      "Europe"
+      "Europe",
+      "Middle East & Arab world",
+      "Americas",
+      "Africa",
+      "Asia & Australia"
     ]
   },
   "Middle East & Arab world": {
-    "parent": null,
+    "parent": "World",
     "children": []
   },
   "United States": {
@@ -115,17 +119,17 @@
     "children": []
   },
   "Americas": {
-    "parent": null,
+    "parent": "World",
     "children": [
       "United States"
     ]
   },
   "Africa": {
-    "parent": null,
+    "parent": "World",
     "children": []
   },
   "Asia & Australia": {
-    "parent": null,
+    "parent": "World",
     "children": []
   }
 }
