@@ -2,7 +2,7 @@ name: Update Magazine News
 
 on:
   schedule:
-    - cron: '7 * * * *'  # Kerran tunnissa (vältetään tasatunnin ruuhka)
+    - cron: '7 */3 * * *'  # Kolmen tunnin välein (vältetään tasatunnin ruuhka)
   workflow_dispatch:      # Manuaalinen käynnistys
   push:
     branches:

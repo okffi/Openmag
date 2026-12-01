@@ -175,6 +175,12 @@ test('topics and source pages include articles outside Latest news', {
         assert.equal(await evaluate("document.querySelector('#current-view-title a.title-link').href"), 'https://example.test/suomi/');
         await evaluate("document.querySelector('#source-list [data-preference-source=\"bundle:beta\"]').closest('.source-item').click()");
         await waitFor(() => evaluate("document.querySelector('#current-view-title a.title-link')?.href === 'https://example.test/'"), 'Missing website URL did not fall back to article origin');
+        stats['bundle:beta'].variants[0].websiteUrl = 'javascript:alert(1)';
+        await evaluate("window.__topicReload = true");
+        await send('Page.reload');
+        await waitFor(() => evaluate("!window.__topicReload && document.querySelector('#source-list [data-preference-source=\"bundle:beta\"]')"), 'Source metadata did not reload');
+        await evaluate("document.querySelector('#source-list [data-preference-source=\"bundle:beta\"]').closest('.source-item').click()");
+        await waitFor(() => evaluate("document.querySelector('#current-view-title a.title-link')?.href === 'https://example.test/'"), 'Invalid website URL did not fall back to article origin');
 
         const topics = [
             ['Data + Technology', 'data_technology'],
@@ -199,8 +205,8 @@ test('topics and source pages include articles outside Latest news', {
                 topicTranslations[lang] = Object.fromEntries([
                     ...Object.entries(values).filter(([key]) => !key.startsWith('cat.')),
                     ...orderedTopics.flatMap(([, key]) => [
-                        [`cat.${key}`, values[`cat.${key}`]],
-                        [`cat.${key}_sub`, values[`cat.${key}_sub`]]
+                        [`cat.${key}`, values[`cat.${key}`] || `${lang} ${key}`],
+                        [`cat.${key}_sub`, values[`cat.${key}_sub`] || `${lang} ${key} subtitle`]
                     ])
                 ]);
             });

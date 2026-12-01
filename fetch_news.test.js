@@ -121,10 +121,21 @@ test('source metadata uses current sheet website URLs for retained articles and 
     const retained = [{ feedId: 'root', bundleId: 'root', sourceTitle: 'Original', lang: 'fi',
         originalRssUrl: feeds[0].rssUrl, link: 'https://example.com/fi/article' }];
     const { sourceStats } = buildSourceData(retainFailedFeedArticles(retained, [feeds[0]]), feeds, new Date());
+    assert.equal(sourceStats['bundle:root'].websiteUrl, 'https://example.com/fi/');
     assert.deepEqual(sourceStats['bundle:root'].variants.map(({ id, websiteUrl, count }) => ({ id, websiteUrl, count })), [
         { id: 'root', websiteUrl: 'https://example.com/fi/', count: 1 },
         { id: 'child', websiteUrl: 'https://example.com/en/?section=news', count: 0 }
     ]);
+});
+
+test('unbundled sources use the sheet website URL even when no feed ID is available', () => {
+    const feeds = parseFeedRows([
+        ['Topic', 'Source', 'https://example.com/feed', 'https://example.com/site/', 'Source', '', 'en', 'World'].join('\t')
+    ]);
+    const articles = [{ sourceTitle: 'Source', lang: 'en', originalRssUrl: feeds[0].rssUrl,
+        link: 'https://example.com/site/article' }];
+    const { sourceStats } = buildSourceData(articles, feeds, new Date());
+    assert.equal(sourceStats.Source.websiteUrl, 'https://example.com/site/');
 });
 
 test('extractArticleContent keeps whole paragraphs when truncating HTML and snippets', () => {
