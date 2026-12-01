@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-01T10:27:45.183Z
+**Generated:** 2026-12-01T10:48:53.771Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 37
-- **Fetch timestamp:** 2026-12-01T10:27:45.183Z
+- **Total errors reported:** 35
+- **Fetch timestamp:** 2026-12-01T10:48:53.771Z
 
 ## Errors by Type
 
@@ -54,8 +54,6 @@
   - Request failed with status code 403
 - **Martel Innovate**
   - Request failed with status code 403
-- **Oikeusministeriö | Tiedotteet ja uutiset**
-  - Request failed with status code 429
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
@@ -82,8 +80,6 @@
   - unable to get local issuer certificate
 - **UN Women**
   - Request failed with status code 403
-- **Centre for Media Pluralism and Media Freedom**
-  - Request failed with status code 500
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
