@@ -11,6 +11,7 @@ const {
     parseTranslations,
     parseFeedRows,
     validateFeedBundles,
+    attachFeedMetadata,
     buildSourceData,
     loadPreviousArticles,
     retainFailedFeedArticles,
@@ -73,6 +74,23 @@ test('only failed feeds retain their previously saved articles', () => {
     assert.deepEqual(retainFailedFeedArticles(old, failed).map(article => article.title), ['old failed', 'old legacy']);
 });
 
+test('articles saved with shifted boolean IDs recover their feed before failed-feed retention', t => {
+    const warn = t.mock.method(console, 'warn', () => {});
+    const feeds = [
+        { feedId: 'root', bundleId: 'root', nameChecked: 'Source', lang: 'en', rssUrl: 'https://example.test/feed' },
+        { feedId: 'other', bundleId: 'other', nameChecked: 'Other', lang: 'en', rssUrl: 'https://example.test/other' }
+    ];
+    const articles = [
+        { feedId: 'FALSE', bundleId: '', sourceTitle: 'Source', lang: 'en', originalRssUrl: feeds[0].rssUrl },
+        { feedId: 'TRUE', bundleId: '', sourceTitle: 'Other', lang: 'en', originalRssUrl: feeds[1].rssUrl },
+        { feedId: 'FALSE', bundleId: '', sourceTitle: 'Source', lang: 'en', originalRssUrl: 'https://example.test/wrong' }
+    ];
+    attachFeedMetadata(articles, feeds);
+    assert.deepEqual(articles.map(article => article.feedId), ['root', 'other', 'FALSE']);
+    assert.deepEqual(retainFailedFeedArticles(articles, [feeds[0]]), [articles[0]]);
+    assert.equal(warn.mock.callCount(), 1);
+});
+
 test('translation import preserves paragraphs and quoted punctuation', () => {
     const csv = [
         'Group,Key,en,fi',
@@ -110,6 +128,35 @@ test('sheet website URLs are kept for source links while RSS URLs and original I
         ['https://example.com/feed', 'https://example.com/news', 'root']
     ]);
     assert.ok(feeds.every(feed => !('scrapeUrl' in feed)));
+});
+
+test('source sheet supports moving the logo column before negative logo without changing bundle IDs', () => {
+    const oldHeader = 'Category/Folder\tFeed name\tRSS URL default (en)\tWebsite URL\tName\tDescription\tLanguage\tScope\tNegative logo\tID\tParent (original language)\tlogo';
+    const newHeader = 'Category/Folder\tFeed name\tRSS URL default (en)\tWebsite URL\tName\tDescription\tLanguage\tScope\tlogo\tNegative logo\tID\tParent (original language)';
+    const common = ['Topic', 'Version', 'https://example.com/feed', 'https://example.com', 'Version', '', 'en', 'Europe'];
+    const oldRow = [...common, 'TRUE', 'child', 'root', 'https://example.com/logo.png'].join('\t');
+    const newRow = [...common, 'https://example.com/logo.png', 'TRUE', 'child', 'root'].join('\t');
+    const [oldFeed] = parseFeedRows([oldRow], oldHeader);
+    const [newFeed] = parseFeedRows([newRow], newHeader);
+    assert.deepEqual(newFeed, oldFeed);
+    assert.deepEqual([newFeed.logoUrl, newFeed.isDarkLogo, newFeed.feedId, newFeed.parentId],
+        ['https://example.com/logo.png', true, 'child', 'root']);
+    assert.throws(() => parseFeedRows([newRow], 'unexpected header'), /Invalid source sheet columns/);
+});
+
+test('invalid manual logos fall back to automatic discovery and retained articles use current manual logos', t => {
+    const warn = t.mock.method(console, 'warn', () => {});
+    const feeds = parseFeedRows([
+        ['Topic', 'Source', 'https://example.com/feed', '', 'Source', '', 'en', 'World', 'TRUE', 'root', '', 'javascript:alert(1)'].join('\t')
+    ]);
+    assert.equal(feeds[0].logoUrl, '');
+    assert.equal(warn.mock.callCount(), 1);
+    feeds[0].logoUrl = 'https://example.com/manual.png';
+    feeds[0].bundleId = 'root';
+    const articles = [{ feedId: 'root', sourceLogo: 'https://example.com/old.png', isDarkLogo: false }];
+    attachFeedMetadata(articles, feeds);
+    assert.equal(articles[0].sourceLogo, feeds[0].logoUrl);
+    assert.equal(articles[0].isDarkLogo, true);
 });
 
 test('source metadata uses current sheet website URLs for retained articles and each bundle variant', () => {

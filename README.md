@@ -71,6 +71,13 @@ without an RSS URL cannot receive new articles. Only sources with available
 articles appear in the sidebar. Check the update workflow's `Show failed feeds`
 step for feed errors.
 
+The optional `logo` column contains a direct HTTP(S) image URL that takes
+precedence over automatic logos. The sheet may place it in column I, before
+`Negative logo` (J), `ID` (K), and `Parent (original language)` (L); the
+previous layout with `logo` in L is also supported during the transition.
+The negative-logo setting controls the logo background. If a feed fails, a
+valid manually specified logo is still applied to its retained articles.
+
 Each successful feed update replaces that feed's previous items with the items
 currently provided by the feed. If a feed fails, its previously saved items are
 retained until it succeeds again. These source files are not a permanent archive
@@ -86,6 +93,12 @@ the repository. When an entry needs refreshing, it sends available ETag and
 Last-Modified validators and reuses the saved feed if the server responds
 304. Feeds without validators are downloaded again when they need refreshing.
 If the Actions cache is missing or evicted, the updater fetches feeds normally.
+
+For sources without a manual logo, the updater uses an image supplied by the
+RSS feed when available. Otherwise, it caches discovered favicon URLs and
+missing results for 30 days in the Actions cache, then checks again. If a
+recheck fails, it keeps the previously discovered URL until the next check.
+Logo images remain hosted externally; they are not saved to the spreadsheet.
 
 HTTP freshness headers determine when a cached feed can be reused; `no-cache`
 requires revalidation, while `no-store`, `private`, and `Vary: *` prevent

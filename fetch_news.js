@@ -12,6 +12,7 @@ const httpAgent = new http.Agent();
 const CONTENT_HTML_LIMIT = 1200;
 const SNIPPET_TEXT_LIMIT = 200;
 const CONTENT_BLOCK_SELECTOR = 'p, li, blockquote, pre';
+const LOGO_CACHE_INTERVAL = 30 * 24 * 60 * 60 * 1000;
 
 function normalizeContent(text) {
     if (!text) return text;
@@ -360,10 +361,33 @@ function parseTranslations(csv) {
     return translations;
 }
 
-function parseFeedRows(rows) {
+function parseFeedRows(rows, header) {
+    let logoIndex = 11;
+    let darkIndex = 8;
+    if (header !== undefined) {
+        const columns = header.replace(/^\uFEFF/, '').split('\t').map(value => value.trim().toLowerCase());
+        if (columns[8] === 'logo' && columns[9] === 'negative logo' &&
+            columns[10] === 'id' && columns[11] === 'parent (original language)') {
+            logoIndex = 8;
+            darkIndex = 9;
+        } else if (columns[8] !== 'negative logo' || columns[9] !== 'id' ||
+            columns[10] !== 'parent (original language)' || columns[11] !== 'logo') {
+            throw new Error('Invalid source sheet columns: expected logo, negative logo, ID and parent in the supported order');
+        }
+    }
     return rows.map(row => {
         const c = row.split('\t').map(v => v ? v.trim() : '');
-        if (!c[2] && !c[9]) return null;
+        if (!c[2] && !c[darkIndex + 1]) return null;
+        let logoUrl = c[logoIndex] || '';
+        if (logoUrl) {
+            try {
+                const url = new URL(logoUrl);
+                if (url.protocol !== 'http:' && url.protocol !== 'https:') throw new Error('Expected HTTP or HTTPS');
+            } catch (error) {
+                console.warn(`Invalid logo URL for ${c[4] || c[1] || 'Source'}: ${logoUrl} (${error.message})`);
+                logoUrl = '';
+            }
+        }
         return {
             category: c[0] || "General",
             feedName: c[1] || "Unnamed",
@@ -373,9 +397,10 @@ function parseFeedRows(rows) {
             sheetDesc: c[5] || "",
             lang: (c[6] || "fi").toLowerCase(),
             scope: c[7] || "World",
-            isDarkLogo: (c[8] || "").toUpperCase() === "TRUE" || c[8] === "1",
-            feedId: c[9] || "",
-            parentId: c[10] || ""
+            logoUrl,
+            isDarkLogo: (c[darkIndex] || "").toUpperCase() === "TRUE" || c[darkIndex] === "1",
+            feedId: c[darkIndex + 1] || "",
+            parentId: c[darkIndex + 2] || ""
         };
     }).filter(f => f !== null);
 }
@@ -401,7 +426,12 @@ function validateFeedBundles(feeds) {
 }
 
 function findArticleFeed(article, feeds, feedsById) {
-    if (article.feedId) return feedsById.get(article.feedId);
+    if (article.feedId) {
+        const feed = feedsById.get(article.feedId);
+        if (feed || article.bundleId || !['TRUE', 'FALSE'].includes(article.feedId) || !article.originalRssUrl) {
+            return feed;
+        }
+    }
     const candidates = feeds.filter(candidate =>
         candidate.nameChecked === article.sourceTitle && candidate.lang === article.lang &&
         (!article.originalRssUrl || candidate.rssUrl === article.originalRssUrl)
@@ -414,12 +444,14 @@ function attachFeedMetadata(articles, feeds) {
     articles.forEach(article => {
         if (!article) return;
         const feed = findArticleFeed(article, feeds, feedsById);
-        if (!feed && !article.feedId) {
+        if (!feed && (!article.feedId || ['TRUE', 'FALSE'].includes(article.feedId))) {
             console.warn(`Cannot uniquely identify retained article source: ${article.sourceTitle}`);
         }
         if (feed) {
             article.feedId = feed.feedId;
             article.bundleId = feed.bundleId;
+            if (feed.logoUrl) article.sourceLogo = feed.logoUrl;
+            article.isDarkLogo = feed.isDarkLogo;
         }
     });
 }
@@ -542,7 +574,7 @@ function buildLatestFeed(articles) {
     return latest.slice(0, 1000);
 }
 
-async function getSourceLogo(feedContent, domain, sourceName) {
+async function getSourceLogo(feedContent, domain, sourceName, logoCache) {
     // 1. Check multiple RSS feed image metadata fields
     if (feedContent) {
         const rssLogo = (feedContent.image && feedContent.image.url) ||
@@ -556,6 +588,12 @@ async function getSourceLogo(feedContent, domain, sourceName) {
     }
 
     if (!domain) return null;
+    const cached = logoCache[domain];
+    if (cached && Number.isFinite(cached.checkedAt) &&
+        (typeof cached.url === 'string' || cached.url === null) &&
+        Date.now() >= cached.checkedAt && Date.now() - cached.checkedAt < LOGO_CACHE_INTERVAL) {
+        return cached.url;
+    }
 
     // 2. Try favicon/logo services in order
     const services = [
@@ -575,6 +613,7 @@ async function getSourceLogo(feedContent, domain, sourceName) {
                 httpsAgent: httpsAgent
             });
             console.log(`[LOGO] ${sourceName}: ${service.name}: ${service.url}`);
+            logoCache[domain] = { url: service.url, checkedAt: Date.now() };
             return service.url;
         } catch (e) {
             // try next service
@@ -582,6 +621,12 @@ async function getSourceLogo(feedContent, domain, sourceName) {
     }
 
     console.log(`[LOGO] ${sourceName}: all logo sources failed`);
+    if (cached && typeof cached.url === 'string' && cached.url) {
+        console.warn(`[LOGO] ${sourceName}: keeping the previous logo until the next check`);
+        logoCache[domain] = { url: cached.url, checkedAt: Date.now() };
+        return cached.url;
+    }
+    logoCache[domain] = { url: null, checkedAt: Date.now() };
     return null;
 }
 
@@ -593,6 +638,8 @@ async function run() {
     const sourcesDir = path.join(__dirname, 'sources');
     const cacheFile = path.join(__dirname, '.feed-cache', 'feeds.json');
     const feedCache = readCache(cacheFile);
+    const logoCacheFile = path.join(__dirname, '.feed-cache', 'logos.json');
+    const logoCache = readCache(logoCacheFile);
 
     try {
         const previousArticles = loadPreviousArticles(sourcesDir, 'stats.json', 'data.json');
@@ -653,9 +700,10 @@ async function run() {
 
         console.log("Fetching feed list from Google Sheets (TSV)...");
         const response = await axios.get(SHEET_TSV_URL + cacheBuster);
-        const rows = response.data.split(/\r?\n/).slice(1).filter(row => row.trim() !== '');
+        const [header, ...sheetRows] = response.data.split(/\r?\n/);
+        const rows = sheetRows.filter(row => row.trim() !== '');
 
-        const feeds = parseFeedRows(rows);
+        const feeds = parseFeedRows(rows, header);
         validateFeedBundles(feeds);
 
         // 3.1 RSS-HAKU
@@ -663,7 +711,7 @@ async function run() {
         for (const feed of rssFeeds) {
             try {
                 console.log(`[RSS] ${feed.nameChecked}: ${feed.rssUrl}`);
-                await processRSS(feed, allArticles, feedCache);
+                await processRSS(feed, allArticles, feedCache, logoCache);
                 await new Promise(r => setTimeout(r, 600));
             } catch (e) {
                 console.error(`RSS-virhe kohteessa ${feed.nameChecked}: ${e.message}`);
@@ -679,7 +727,9 @@ async function run() {
             if (!feedUrls.has(url)) delete feedCache[url];
         });
         writeCache(cacheFile, feedCache);
+        writeCache(logoCacheFile, logoCache);
 
+        attachFeedMetadata(previousArticles, feeds);
         allArticles.push(...retainFailedFeedArticles(previousArticles, failedFeedSources));
         // Articles retained from earlier runs may predate feed identifiers.
         attachFeedMetadata(allArticles, feeds);
@@ -714,7 +764,7 @@ async function run() {
         process.exit(1);
     }
 }
-async function processRSS(feed, allArticles, feedCache = {}) {
+async function processRSS(feed, allArticles, feedCache = {}, logoCache = {}) {
     const feedContent = await fetchFeed({
         url: feed.rssUrl, entries: feedCache, parser: createParser(), axios
     });
@@ -725,12 +775,14 @@ async function processRSS(feed, allArticles, feedCache = {}) {
     });
 
     // 2. Extract logo (multi-level fallback system)
-    let sourceLogo = null;
+    let sourceLogo = feed.logoUrl || null;
     try {
         // Try feed-specified link first, then article link, then RSS URL
-        const linkToParse = feedContent.link || (feedContent.items[0] && feedContent.items[0].link) || feed.rssUrl;
-        const domain = linkToParse ? new URL(linkToParse).hostname : null;
-        sourceLogo = await getSourceLogo(feedContent, domain, feed.nameChecked);
+        if (!sourceLogo) {
+            const linkToParse = feedContent.link || (feedContent.items[0] && feedContent.items[0].link) || feed.rssUrl;
+            const domain = linkToParse ? new URL(linkToParse).hostname : null;
+            sourceLogo = await getSourceLogo(feedContent, domain, feed.nameChecked, logoCache);
+        }
     } catch (e) {
         // If URL is invalid (e.g., just a path), don't crash the process
         console.log(`[WARNING] Logo fetch failed for ${feed.nameChecked}: ${e.message}`);

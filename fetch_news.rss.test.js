@@ -1,7 +1,69 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const axios = require('axios');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
 const { processRSS } = require('./fetch_news');
+const { readCache, writeCache } = require('./feed-cache');
+
+test('manual logos override feed images without making logo requests', async t => {
+    const xml = `<?xml version="1.0"?><rss version="2.0"><channel>
+        <title>Example</title><link>https://example.test/</link>
+        <image><url>https://example.test/rss.png</url><title>Example</title><link>https://example.test/</link></image>
+        <item><title>Article</title><link>https://example.test/article</link></item></channel></rss>`;
+    t.mock.method(axios, 'get', async () => ({ status: 200, headers: {}, data: xml }));
+    const head = t.mock.method(axios, 'head', async () => ({}));
+    const articles = [];
+    await processRSS({ rssUrl: 'https://example.test/feed', nameChecked: 'Example',
+        logoUrl: 'https://example.test/preferred.png' }, articles);
+    assert.equal(articles[0].sourceLogo, 'https://example.test/preferred.png');
+    assert.equal(head.mock.callCount(), 0);
+});
+
+test('automatic logos and missing logos are cached and rechecked after 30 days', async t => {
+    const xml = `<?xml version="1.0"?><rss version="2.0"><channel>
+        <title>Example</title><link>https://example.test/</link>
+        <item><title>Article</title><link>https://example.test/article</link></item></channel></rss>`;
+    t.mock.method(axios, 'get', async () => ({ status: 200, headers: {}, data: xml }));
+    let fail = false;
+    const head = t.mock.method(axios, 'head', async () => {
+        if (fail) throw new Error('Logo service unavailable');
+        return {};
+    });
+    const feed = { rssUrl: 'https://example.test/feed', nameChecked: 'Example' };
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'openmag-logo-cache-'));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    const cacheFile = path.join(dir, 'logos.json');
+    let cache = {};
+    const articles = [];
+    await processRSS(feed, articles, {}, cache);
+    writeCache(cacheFile, cache);
+    cache = readCache(cacheFile);
+    await processRSS(feed, articles, {}, cache);
+    assert.equal(head.mock.callCount(), 1);
+    assert.equal(articles[0].sourceLogo, articles[1].sourceLogo);
+    cache['example.test'].checkedAt = Date.now() - 29 * 24 * 60 * 60 * 1000;
+    await processRSS(feed, articles, {}, cache);
+    assert.equal(head.mock.callCount(), 1);
+    cache['example.test'].checkedAt = Date.now() - 30 * 24 * 60 * 60 * 1000;
+    fail = true;
+    await processRSS(feed, articles, {}, cache);
+    assert.equal(head.mock.callCount(), 7);
+    assert.equal(articles[3].sourceLogo, articles[0].sourceLogo);
+    delete cache['example.test'];
+    await processRSS(feed, articles, {}, cache);
+    writeCache(cacheFile, cache);
+    cache = readCache(cacheFile);
+    await processRSS(feed, articles, {}, cache);
+    assert.equal(head.mock.callCount(), 13);
+    assert.equal(articles[4].sourceLogo, null);
+    cache['example.test'].checkedAt = Date.now() - 30 * 24 * 60 * 60 * 1000;
+    fail = false;
+    await processRSS(feed, articles, {}, cache);
+    assert.equal(head.mock.callCount(), 14);
+    assert.ok(articles[6].sourceLogo);
+});
 
 test('RSS article images are not replaced by later author images', async t => {
     const xml = `<?xml version="1.0"?>
