@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-01T10:48:53.771Z
+**Generated:** 2026-12-02T02:05:54.379Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 35
-- **Fetch timestamp:** 2026-12-01T10:48:53.771Z
+- **Total errors reported:** 32
+- **Fetch timestamp:** 2026-12-02T02:05:54.379Z
 
 ## Errors by Type
 
@@ -12,15 +12,9 @@
 
 - **AI Now Institute**
   - Request failed with status code 403
-- **The Signal**
-  - Digital Preservation: Request failed with status code 429
-- **Timeless**
-  - Request failed with status code 429
 - **Communications of the ACM**
   - Request failed with status code 403
 - **Cultural Protection Fund | British Council**
-  - Request failed with status code 403
-- **Smithsonian Cultural Rescue Initiative**
   - Request failed with status code 403
 - **Endangered Archives Programme**
   - Feed response is empty or not text
@@ -28,8 +22,6 @@
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
-- **Euroopan unioni**
-  - Request failed with status code 429
 - **Forum Virium Helsinki**
   - Request failed with status code 403
 - **FragDenStaat**
@@ -54,6 +46,8 @@
   - Request failed with status code 403
 - **Martel Innovate**
   - Request failed with status code 403
+- **Oikeusministeriö | Tiedotteet ja uutiset**
+  - Request failed with status code 429
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
@@ -70,12 +64,12 @@
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
+- **International Council on Archives (ICA)**
+  - Request failed with status code 403
 - **Kansalliskirjasto**
   - Request failed with status code 403
 - **European Cultural Parliament**
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
-- **Suomen muinaismuistoyhdistys**
-  - certificate has expired
 - **Software Heritage**
   - unable to get local issuer certificate
 - **UN Women**
@@ -87,7 +81,6 @@
 - AI Now Institute
 - Communications of the ACM
 - Cultural Protection Fund | British Council
-- Smithsonian Cultural Rescue Initiative
 - eOppimiskeskus
 - EU AI Industrial Policy Monitor
 - Forum Virium Helsinki
@@ -103,6 +96,7 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
+- International Council on Archives (ICA)
 - Kansalliskirjasto
 - UN Women
 
@@ -110,7 +104,6 @@
 **Action:** May resolve automatically; monitor
 
 - European Cultural Parliament
-- Suomen muinaismuistoyhdistys
 - Software Heritage
 
 ---
