@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-02T02:05:54.379Z
+**Generated:** 2026-12-03T02:07:38.653Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 32
-- **Fetch timestamp:** 2026-12-02T02:05:54.379Z
+- **Total errors reported:** 29
+- **Fetch timestamp:** 2026-12-03T02:07:38.653Z
 
 ## Errors by Type
 
@@ -16,6 +16,8 @@
   - Request failed with status code 403
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
+- **dh+lib**
+  - timeout of 15000ms exceeded
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **eOppimiskeskus**
@@ -40,14 +42,8 @@
   - timeout of 15000ms exceeded
 - **LIBER Europe**
   - Request failed with status code 403
-- **UN Maps**
-  - timeout of 15000ms exceeded
 - **Mission Economics by Mariana Mazzucato**
   - Request failed with status code 403
-- **Martel Innovate**
-  - Request failed with status code 403
-- **Oikeusministeriö | Tiedotteet ja uutiset**
-  - Request failed with status code 429
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
@@ -63,8 +59,6 @@
 - **European Heritage Hub**
   - Request failed with status code 403
 - **Global Solutions Initiative**
-  - Request failed with status code 403
-- **International Council on Archives (ICA)**
   - Request failed with status code 403
 - **Kansalliskirjasto**
   - Request failed with status code 403
@@ -89,14 +83,12 @@
 - Internet Governance Forum (IGF)
 - LIBER Europe
 - Mission Economics by Mariana Mazzucato
-- Martel Innovate
 - Public Policy Archives — Association of Research Libraries
 - Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)
 - Tech and Social Cohesion
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- International Council on Archives (ICA)
 - Kansalliskirjasto
 - UN Women
 
