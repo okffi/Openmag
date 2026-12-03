@@ -105,5 +105,6 @@ requires revalidation, while `no-store`, `private`, and `Vary: *` prevent
 storing it. If no HTTP freshness lifetime is provided, RSS `sy:updatePeriod`
 and `sy:updateFrequency` can delay the next request. Where the HTTP lifetime
 and RSS interval conflict, HTTP freshness takes precedence. The workflow runs
-every three hours, which also limits how often scheduled refreshes can happen.
+hourly, which also limits how often scheduled refreshes can happen. GitHub may
+delay or skip scheduled runs when it is busy, so actual runs can be less frequent.
 The updater does not currently support WebSub or `sy:updateBase`.
