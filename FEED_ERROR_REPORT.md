@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-06T08:02:18.402Z
+**Generated:** 2026-12-06T17:28:51.184Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 30
-- **Fetch timestamp:** 2026-12-06T08:02:18.402Z
+- **Total errors reported:** 40
+- **Fetch timestamp:** 2026-12-06T17:28:51.184Z
 
 ## Errors by Type
 
@@ -20,11 +20,19 @@
   - Feed response is empty or not text
 - **eOppimiskeskus**
   - Request failed with status code 403
-- **EUvsDisinfo**
+- **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
+- **Euroopan unioni**
+  - Request failed with status code 429
+- **FNG Research**
+  - timeout of 15000ms exceeded
 - **Forum Virium Helsinki**
   - Request failed with status code 403
+- **FragDenStaat**
+  - read ECONNRESET
 - **Global Investigative Journalism Network**
+  - Request failed with status code 403
+- **Growing the Commons**
   - Request failed with status code 403
 - **European Heritage Tribune**
   - getaddrinfo ENOTFOUND heritagetribune.eu
@@ -34,13 +42,31 @@
   - timeout of 15000ms exceeded
 - **Suomen Rooman-instituutti**
   - timeout of 15000ms exceeded
+- **Informaatiotutkimus**
+  - timeout of 15000ms exceeded
+- **Kosmopolis**
+  - timeout of 15000ms exceeded
+- **Kulttuuripolitiikan tutkimuksen vuosikirja**
+  - timeout of 15000ms exceeded
+- **Kulttuurintutkimus**
+  - timeout of 15000ms exceeded
+- **Poliittinen talous**
+  - timeout of 15000ms exceeded
+- **Tiedepolitiikka**
+  - timeout of 15000ms exceeded
 - **LIBER Europe**
   - Request failed with status code 403
-- **Oikeusministeriö | Tiedotteet ja uutiset**
-  - Request failed with status code 429
+- **Mission Economics by Mariana Mazzucato**
+  - Request failed with status code 403
+- **Pelitutkimuksen vuosikirja**
+  - timeout of 15000ms exceeded
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
+- **Politiikasta**
+  - timeout of 15000ms exceeded
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
+  - Request failed with status code 403
+- **Tech and Social Cohesion**
   - Request failed with status code 403
 - **CIVICUS News**
   - Request failed with status code 307
@@ -52,22 +78,16 @@
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
-- **International Council on Archives (ICA)**
-  - Request failed with status code 403
-- **International Federation of Library Associations and Institutions (IFLA)**
-  - Request failed with status code 403
 - **Kansalliskirjasto**
   - Request failed with status code 403
 - **European Cultural Parliament**
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
-- **OCCRP Announcements**
-  - timeout of 15000ms exceeded
-- **OCCRP Features**
+- **Suomen muinaismuistoyhdistys**
   - timeout of 15000ms exceeded
 - **Software Heritage**
   - unable to get local issuer certificate
-- **OCHA**
-  - Feed response is empty or not text
+- **Tiedonjulkistamisen neuvottelukunta**
+  - timeout of 15000ms exceeded
 - **UN Women**
   - Request failed with status code 403
 
@@ -78,18 +98,19 @@
 - Communications of the ACM
 - Cultural Protection Fund | British Council
 - eOppimiskeskus
-- EUvsDisinfo
+- EU AI Industrial Policy Monitor
 - Forum Virium Helsinki
 - Global Investigative Journalism Network
+- Growing the Commons
 - Internet Governance Forum (IGF)
 - LIBER Europe
+- Mission Economics by Mariana Mazzucato
 - Public Policy Archives — Association of Research Libraries
 - Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)
+- Tech and Social Cohesion
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- International Council on Archives (ICA)
-- International Federation of Library Associations and Institutions (IFLA)
 - Kansalliskirjasto
 - UN Women
 
