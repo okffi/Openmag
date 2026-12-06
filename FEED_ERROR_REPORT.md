@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-06T17:28:51.184Z
+**Generated:** 2026-12-06T23:39:31.777Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 40
-- **Fetch timestamp:** 2026-12-06T17:28:51.184Z
+- **Total errors reported:** 31
+- **Fetch timestamp:** 2026-12-06T23:39:31.777Z
 
 ## Errors by Type
 
@@ -22,10 +22,6 @@
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
-- **Euroopan unioni**
-  - Request failed with status code 429
-- **FNG Research**
-  - timeout of 15000ms exceeded
 - **Forum Virium Helsinki**
   - Request failed with status code 403
 - **FragDenStaat**
@@ -42,28 +38,16 @@
   - timeout of 15000ms exceeded
 - **Suomen Rooman-instituutti**
   - timeout of 15000ms exceeded
-- **Informaatiotutkimus**
-  - timeout of 15000ms exceeded
-- **Kosmopolis**
-  - timeout of 15000ms exceeded
-- **Kulttuuripolitiikan tutkimuksen vuosikirja**
-  - timeout of 15000ms exceeded
-- **Kulttuurintutkimus**
-  - timeout of 15000ms exceeded
-- **Poliittinen talous**
-  - timeout of 15000ms exceeded
-- **Tiedepolitiikka**
-  - timeout of 15000ms exceeded
 - **LIBER Europe**
   - Request failed with status code 403
 - **Mission Economics by Mariana Mazzucato**
   - Request failed with status code 403
-- **Pelitutkimuksen vuosikirja**
+- **Nordregio**
   - timeout of 15000ms exceeded
+- **Oikeusministeriö | Tiedotteet ja uutiset**
+  - Request failed with status code 429
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
-- **Politiikasta**
-  - timeout of 15000ms exceeded
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
   - Request failed with status code 403
 - **Tech and Social Cohesion**
@@ -78,16 +62,14 @@
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
+- **International Council on Archives (ICA)**
+  - Request failed with status code 403
 - **Kansalliskirjasto**
   - Request failed with status code 403
 - **European Cultural Parliament**
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
-- **Suomen muinaismuistoyhdistys**
-  - timeout of 15000ms exceeded
 - **Software Heritage**
   - unable to get local issuer certificate
-- **Tiedonjulkistamisen neuvottelukunta**
-  - timeout of 15000ms exceeded
 - **UN Women**
   - Request failed with status code 403
 
@@ -111,6 +93,7 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
+- International Council on Archives (ICA)
 - Kansalliskirjasto
 - UN Women
 
