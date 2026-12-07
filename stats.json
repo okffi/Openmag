@@ -1,6 +1,6 @@
 {
   "__meta": {
-    "last_updated": "7.12.2026 klo 1.28.21"
+    "last_updated": "7.12.2026 klo 10.30.40"
   },
   "bundle:INV-EN-c08641a6": {
     "file": "bundle_494e562d454e2d6330383634316136.json",
@@ -3784,6 +3784,28 @@
       }
     ]
   },
+  "bundle:NOR-EN-f02d6beb": {
+    "file": "bundle_4e4f522d454e2d6630326436626562.json",
+    "count": 8,
+    "category": "Science + Knowledge",
+    "description": "Nordic research institute for regional development and planning",
+    "lang": "en",
+    "scope": "Nordic + Baltic countries",
+    "name": "Nordregio",
+    "websiteUrl": "https://nordregio.org/",
+    "variants": [
+      {
+        "id": "NOR-EN-f02d6beb",
+        "name": "Nordregio",
+        "lang": "en",
+        "scope": "Nordic + Baltic countries",
+        "category": "Science + Knowledge",
+        "websiteUrl": "https://nordregio.org/",
+        "original": true,
+        "count": 8
+      }
+    ]
+  },
   "bundle:OIK-FI-d48a998e": {
     "file": "bundle_4f494b2d46492d6434386139393865.json",
     "count": 20,
@@ -3911,28 +3933,6 @@
         "websiteUrl": "https://okfn.de/en/",
         "original": false,
         "count": 33
-      }
-    ]
-  },
-  "bundle:OPE-SV-629fdd5b": {
-    "file": "bundle_4f50452d53562d3632396664643562.json",
-    "count": 10,
-    "category": "Digital policy + Rights",
-    "description": "En rättvis, fri och öppen framtid.",
-    "lang": "sv",
-    "scope": "Nordic + Baltic countries",
-    "name": "Open Knowledge Sweden",
-    "websiteUrl": "https://okfn.se",
-    "variants": [
-      {
-        "id": "OPE-SV-629fdd5b",
-        "name": "Open Knowledge Sweden",
-        "lang": "sv",
-        "scope": "Nordic + Baltic countries",
-        "category": "Digital policy + Rights",
-        "websiteUrl": "https://okfn.se",
-        "original": true,
-        "count": 10
       }
     ]
   },
@@ -6002,7 +6002,7 @@
   },
   "bundle:DEM-EN-f952878e": {
     "file": "bundle_44454d2d454e2d6639353238373865.json",
-    "count": 31,
+    "count": 28,
     "category": "Democracy + Society",
     "description": "Democracy Now! is an independent daily TV & radio news program, hosted by award-winning journalists Amy Goodman and Juan González. We provide daily global news headlines, in-depth interviews and investigative reports without any advertisements or government funding. Our programming shines a spotlight on corporate and government abuses of power and lifts up the stories of ordinary people working to make change in extraordinary times. Democracy Now! is live weekdays at 8am ET and available 24/7 through our website and podcasts.",
     "lang": "en",
@@ -6018,7 +6018,7 @@
         "category": "Democracy + Society",
         "websiteUrl": "https://www.democracynow.org/",
         "original": true,
-        "count": 31
+        "count": 28
       }
     ]
   },
@@ -6171,28 +6171,6 @@
         "scope": "World",
         "category": "Digital policy + Rights",
         "websiteUrl": "https://www.eff.org",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:EFF-FI-1b4d04c0": {
-    "file": "bundle_4546462d46492d3162346430346330.json",
-    "count": 10,
-    "category": "Digital policy + Rights",
-    "description": "Electronic Frontier Finland - Effi ry:n kotisivut",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "EFFI.org:n uusimmat artikkelit",
-    "websiteUrl": "https://effi.org",
-    "variants": [
-      {
-        "id": "EFF-FI-1b4d04c0",
-        "name": "EFFI.org:n uusimmat artikkelit",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Digital policy + Rights",
-        "websiteUrl": "https://effi.org",
         "original": true,
         "count": 10
       }
@@ -9356,25 +9334,47 @@
       }
     ]
   },
-  "bundle:NOR-EN-f02d6beb": {
-    "file": "bundle_4e4f522d454e2d6630326436626562.json",
-    "count": 8,
-    "category": "Science + Knowledge",
-    "description": "Nordic research institute for regional development and planning",
-    "lang": "en",
+  "bundle:OPE-SV-629fdd5b": {
+    "file": "bundle_4f50452d53562d3632396664643562.json",
+    "count": 10,
+    "category": "Digital policy + Rights",
+    "description": "En rättvis, fri och öppen framtid.",
+    "lang": "sv",
     "scope": "Nordic + Baltic countries",
-    "name": "Nordregio",
-    "websiteUrl": "https://nordregio.org/",
+    "name": "Open Knowledge Sweden",
+    "websiteUrl": "https://okfn.se",
     "variants": [
       {
-        "id": "NOR-EN-f02d6beb",
-        "name": "Nordregio",
-        "lang": "en",
+        "id": "OPE-SV-629fdd5b",
+        "name": "Open Knowledge Sweden",
+        "lang": "sv",
         "scope": "Nordic + Baltic countries",
-        "category": "Science + Knowledge",
-        "websiteUrl": "https://nordregio.org/",
+        "category": "Digital policy + Rights",
+        "websiteUrl": "https://okfn.se",
         "original": true,
-        "count": 8
+        "count": 10
+      }
+    ]
+  },
+  "bundle:EFF-FI-1b4d04c0": {
+    "file": "bundle_4546462d46492d3162346430346330.json",
+    "count": 10,
+    "category": "Digital policy + Rights",
+    "description": "Electronic Frontier Finland - Effi ry:n kotisivut",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "EFFI.org:n uusimmat artikkelit",
+    "websiteUrl": "https://effi.org",
+    "variants": [
+      {
+        "id": "EFF-FI-1b4d04c0",
+        "name": "EFFI.org:n uusimmat artikkelit",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Digital policy + Rights",
+        "websiteUrl": "https://effi.org",
+        "original": true,
+        "count": 10
       }
     ]
   },

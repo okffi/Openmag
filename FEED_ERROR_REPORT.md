@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-06T23:39:31.777Z
+**Generated:** 2026-12-07T08:42:48.310Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 31
-- **Fetch timestamp:** 2026-12-06T23:39:31.777Z
+- **Total errors reported:** 32
+- **Fetch timestamp:** 2026-12-07T08:42:48.310Z
 
 ## Errors by Type
 
@@ -42,10 +42,10 @@
   - Request failed with status code 403
 - **Mission Economics by Mariana Mazzucato**
   - Request failed with status code 403
-- **Nordregio**
-  - timeout of 15000ms exceeded
 - **Oikeusministeriö | Tiedotteet ja uutiset**
   - Request failed with status code 429
+- **Open Knowledge Sweden**
+  - timeout of 15000ms exceeded
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
@@ -58,6 +58,8 @@
   - Request failed with status code 307
 - **Digime**
   - Request failed with status code 403
+- **EFFI.org**
+  - n uusimmat artikkelit: timeout of 15000ms exceeded
 - **European Heritage Hub**
   - Request failed with status code 403
 - **Global Solutions Initiative**
