@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-07T23:12:27.154Z
+**Generated:** 2026-12-08T08:29:33.946Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
 - **Total errors reported:** 33
-- **Fetch timestamp:** 2026-12-07T23:12:27.154Z
+- **Fetch timestamp:** 2026-12-08T08:29:33.946Z
 
 ## Errors by Type
 
@@ -44,8 +44,6 @@
   - Request failed with status code 403
 - **Mission Economics by Mariana Mazzucato**
   - Request failed with status code 403
-- **Next Generation Internet**
-  - timeout of 15000ms exceeded
 - **Oikeusministeriö | Tiedotteet ja uutiset**
   - Request failed with status code 429
 - **Public Policy Archives — Association of Research Libraries**
@@ -76,6 +74,8 @@
   - unable to get local issuer certificate
 - **UN Women**
   - Request failed with status code 403
+- **Open Access and Digital Scholarship Blog**
+  - read ECONNRESET
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
