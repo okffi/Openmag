@@ -88,6 +88,10 @@
     "parent": "Americas",
     "children": []
   },
+  "Canada": {
+    "parent": "Americas",
+    "children": []
+  },
   "Europe": {
     "parent": "World",
     "children": [
@@ -111,7 +115,8 @@
   "Americas": {
     "parent": "World",
     "children": [
-      "United States"
+      "United States",
+      "Canada"
     ]
   },
   "Africa": {
