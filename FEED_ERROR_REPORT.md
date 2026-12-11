@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-11T06:11:18.694Z
+**Generated:** 2026-12-11T23:54:23.692Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 34
-- **Fetch timestamp:** 2026-12-11T06:11:18.694Z
+- **Total errors reported:** 32
+- **Fetch timestamp:** 2026-12-11T23:54:23.692Z
 
 ## Errors by Type
 
@@ -16,16 +16,12 @@
   - Request failed with status code 403
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
-- **dh+lib**
-  - timeout of 15000ms exceeded
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **eOppimiskeskus**
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
-- **Euroopan unioni**
-  - Request failed with status code 429
 - **Forum Virium Helsinki**
   - Request failed with status code 403
 - **FragDenStaat**
