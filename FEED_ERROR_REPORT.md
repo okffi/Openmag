@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-11T23:54:23.692Z
+**Generated:** 2026-12-12T15:06:41.159Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 32
-- **Fetch timestamp:** 2026-12-11T23:54:23.692Z
+- **Total errors reported:** 33
+- **Fetch timestamp:** 2026-12-12T15:06:41.159Z
 
 ## Errors by Type
 
@@ -14,6 +14,8 @@
   - Request failed with status code 403
 - **Communications of the ACM**
   - Request failed with status code 403
+- **CoP CC on Participatory and Deliberative Democracy**
+  - read ECONNRESET
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
 - **Endangered Archives Programme**
