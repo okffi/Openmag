@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-13T06:11:23.121Z
+**Generated:** 2026-12-13T22:06:55.555Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 34
-- **Fetch timestamp:** 2026-12-13T06:11:23.121Z
+- **Total errors reported:** 41
+- **Fetch timestamp:** 2026-12-13T22:06:55.555Z
 
 ## Errors by Type
 
@@ -34,12 +34,18 @@
   - Request failed with status code 403
 - **European Heritage Tribune**
   - getaddrinfo ENOTFOUND heritagetribune.eu
+- **information labs**
+  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
 - **Internet Governance Forum (IGF)**
   - Request failed with status code 403
 - **The Finnish Institute in Rome**
   - timeout of 15000ms exceeded
 - **Suomen Rooman-instituutti**
   - timeout of 15000ms exceeded
+- **Knowledge Rights 21**
+  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
+- **Taide- ja kulttuurivirasto**
+  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
 - **LIBER Europe**
   - Request failed with status code 403
 - **Mission Economics by Mariana Mazzucato**
@@ -48,25 +54,31 @@
   - Request failed with status code 404
 - **Oikeusministeriö | Tiedotteet ja uutiset**
   - Request failed with status code 429
+- **OpenForum Europe**
+  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
+- **Open Technology Research**
+  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
   - Request failed with status code 403
 - **Tech and Social Cohesion**
   - Request failed with status code 403
-- **Blue Shield National Committee News**
-  -  
+- **Cooperazione Internazionale Sud Sud**
+  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
 - **CIVICUS News**
   - Request failed with status code 307
 - **CIVICUS Op-Eds**
   - Request failed with status code 307
+- **CREATe**
+  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
 - **Digime**
   - Request failed with status code 403
 - **European Heritage Hub**
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
-- **International Council on Archives (ICA)**
+- **Human Rights Watch News**
   - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
@@ -74,6 +86,8 @@
   - Request failed with status code 403
 - **European Cultural Parliament**
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
+- **MuseumNext**
+  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
 - **Software Heritage**
   - unable to get local issuer certificate
 - **UN Women**
@@ -99,7 +113,7 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- International Council on Archives (ICA)
+- Human Rights Watch News
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - UN Women
