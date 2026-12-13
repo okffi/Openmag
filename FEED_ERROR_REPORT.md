@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-12T15:06:41.159Z
+**Generated:** 2026-12-13T06:11:23.121Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 33
-- **Fetch timestamp:** 2026-12-12T15:06:41.159Z
+- **Total errors reported:** 34
+- **Fetch timestamp:** 2026-12-13T06:11:23.121Z
 
 ## Errors by Type
 
@@ -14,8 +14,6 @@
   - Request failed with status code 403
 - **Communications of the ACM**
   - Request failed with status code 403
-- **CoP CC on Participatory and Deliberative Democracy**
-  - read ECONNRESET
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
 - **Endangered Archives Programme**
@@ -24,6 +22,8 @@
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
+- **Euroopan unioni**
+  - Request failed with status code 429
 - **Forum Virium Helsinki**
   - Request failed with status code 403
 - **FragDenStaat**
@@ -54,6 +54,8 @@
   - Request failed with status code 403
 - **Tech and Social Cohesion**
   - Request failed with status code 403
+- **Blue Shield National Committee News**
+  -  
 - **CIVICUS News**
   - Request failed with status code 307
 - **CIVICUS Op-Eds**
