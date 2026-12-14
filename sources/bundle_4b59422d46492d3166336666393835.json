@@ -20,7 +20,7 @@
   },
   {
     "title": "Microsoft IIS -verkkopalvelimessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-46?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/microsoft-iis-verkkopalvelimessa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-12-11T06:30:06.000Z",
     "content": "Microsoft on julkaissut poikkeuksellisen päivityksen IIS-verkkopalvelimen aktiivisesti hyväksikäytettyyn haavoittuvuuteen. Tunnistautumaton etähyökkääjä voi ohittaa sovelluksen pääsynrajoitukset ja suorittaa koodia palvelimella, joissa on käytössä ASP.NET Forms -tunnistautuminen. Kyberturvallisuuskeskus suosittelee päivittämään IIS-palvelimet ja käynnistämään ne uudelleen välittömästi, myös jos NemesIIS-korjaus (CVE-2026-142748) on jo asennettu. Uusi myös ASP.NET machine key -avaimet kaikilla palvelimilla, jotka ovat olleet internetiin näkyvissä ennen päivitysten asentamista.",
     "snippet": "Microsoft on julkaissut poikkeuksellisen päivityksen IIS-verkkopalvelimen aktiivisesti hyväksikäytettyyn haavoittuvuuteen. Tunnistautumaton etähyökkääjä voi ohittaa sovelluksen pääsynrajoitukset ja",
@@ -39,7 +39,7 @@
   },
   {
     "title": "Microsoft .NET Frameworkin kriittistä NemesIIS-haavoittuvuutta käytetään hyökkäyksissä, tietomurtoja myös Suomessa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/varoitukset/varoitus-2026-2?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/varoitukset/microsoft-net-frameworkin-kriittista-nemesiis-haavoittuvuutta-kaytetaan-hyokkayksissa-tietomurtoja-myos-suomessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-12-10T13:02:25.000Z",
     "content": "Kyberturvallisuuskeskus on saanut useita ilmoituksia Microsoft .NET Frameworkin kriittisen haavoittuvuuden aktiivisesta hyväksikäytöstä Suomessa. Haavoittuvuuden avulla tunnistautumaton hyökkääjä voi suorittaa haluamaansa koodia IIS-palvelimella. Hyväksikäyttöä on havaittu laajasti eri puolilla maailmaa ja Suomessa. Kehotamme organisaatioita asentamaan Microsoftin joulukuun .NET Framework -tietoturvapäivitykset viipymättä ja tarkastamaan, onko haavoittuvia palvelimia jo käytetty tietomurtoihin.",
     "snippet": "Kyberturvallisuuskeskus on saanut useita ilmoituksia Microsoft .NET Frameworkin kriittisen haavoittuvuuden aktiivisesta hyväksikäytöstä Suomessa. Haavoittuvuuden avulla tunnistautumaton hyökkääjä voi",
@@ -58,7 +58,7 @@
   },
   {
     "title": "Cisco Secure Email Gateway -tuotteessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-45?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-secure-email-gateway-tuotteessa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-12-10T10:40:11.000Z",
     "content": "Cisco on julkaissut korjauksen Cisco Secure Email Gateway -sähköpostin suojauslaitteen kriittiseen haavoittuvuuteen. Tunnistautumaton etähyökkääjä voi käyttää haavoittuvuutta suorittaakseen komentoja laitteen käyttöjärjestelmässä pääkäyttäjän (root) oikeuksin. Hyökkäykseen riittää muokattu sähköpostiviesti, joka kulkee laitteen läpi. Ciscon mukaan haavoittuvuutta hyväksikäytetään aktiivisesti. Kyberturvallisuuskeskus suosittelee varmistamaan välittömästi, että laitteen Anti-Spam-moottori on päivitetty korjattuun versioon, ja tarkistamaan, onko laitteeseen jo murtauduttu.",
     "snippet": "Cisco on julkaissut korjauksen Cisco Secure Email Gateway -sähköpostin suojauslaitteen kriittiseen haavoittuvuuteen. Tunnistautumaton etähyökkääjä voi käyttää haavoittuvuutta suorittaakseen komentoja",
@@ -77,7 +77,7 @@
   },
   {
     "title": "F5 BIG-IP APM -tuotteessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-44?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/f5-big-ip-apm-tuotteessa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-12-10T08:32:37.000Z",
     "content": "F5 on julkaissut korjaukset BIG-IP Access Policy Manager (APM) -pääsynhallintatuotteen kriittiseen haavoittuvuuteen (CVE-2026-145717). Haavoittuvuuden avulla tunnistautumaton etähyökkääjä voi suorittaa koodia BIG-IP-laitteella, jos APM on käytössä ja siihen on määritetty VDI-profiili (Virtual Desktop Infrastructure). F5:n mukaan haavoittuvuutta on hyväksikäytetty. Kyberturvallisuuskeskus suosittelee asentamaan korjaukset välittömästi ja tarkistamaan, onko laitteeseen jo murtauduttu.",
     "snippet": "F5 on julkaissut korjaukset BIG-IP Access Policy Manager (APM) -pääsynhallintatuotteen kriittiseen haavoittuvuuteen (CVE-2026-145717). Haavoittuvuuden avulla tunnistautumaton etähyökkääjä voi",
@@ -115,7 +115,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus Microsoft .NET Frameworkissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-43?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-microsoft-net-frameworkissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-12-09T06:32:57.000Z",
     "content": "Microsoft on julkaissut joulukuun tietoturvapäivitysten yhteydessä korjauksen .NET Frameworkin kriittiseen haavoittuvuuteen (CVE-2026-142748, \"NemesIIS\"). Tunnistautumaton hyökkääjä voi suorittaa haluamaansa koodia palvelimella lähettämällä sille yhden muokatun HTTP-pyynnön. Kyberturvallisuuskeskus suosittelee asentamaan päivitykset välittömästi ja aloittamaan internetiin näkyvistä IIS-palvelimista, kuten Exchange-, SharePoint- ja WSUS-palvelimista. Uusi myös ASP.NET machine key -avaimet kaikilla palvelimilla, jotka ovat olleet internetiin näkyvissä ennen päivitysten asentamista.",
     "snippet": "Microsoft on julkaissut joulukuun tietoturvapäivitysten yhteydessä korjauksen .NET Frameworkin kriittiseen haavoittuvuuteen (CVE-2026-142748, \"NemesIIS\"). Tunnistautumaton hyökkääjä voi suorittaa",
@@ -134,7 +134,7 @@
   },
   {
     "title": "TeamViewer-tuotteissa kriittinen haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-42?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/teamviewer-tuotteissa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-12-08T07:46:09.000Z",
     "content": "TeamViewer on julkaissut tietoturvapäivitykset TeamViewer-asiakasohjelmien kriittiseen haavoittuvuusketjuun. Haavoittuvuusketjun avulla tunnistautumaton etähyökkääjä voi suorittaa koodia haavoittuvalla laitteella ilman käyttäjän toimia. Kyberturvallisuuskeskus suosittelee päivittämään TeamViewer-asennukset välittömästi tai pysäyttämään TeamViewer-sovellukset ja -palvelut siihen asti, kunnes päivitys on tehty.",
     "snippet": "TeamViewer on julkaissut tietoturvapäivitykset TeamViewer-asiakasohjelmien kriittiseen haavoittuvuusketjuun. Haavoittuvuusketjun avulla tunnistautumaton etähyökkääjä voi suorittaa koodia",
@@ -191,7 +191,7 @@
   },
   {
     "title": "Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/shibboleth-opensaml-kirjastossa-kriittinen-tunnistautumisen-ohittava-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-12-01T10:42:45.000Z",
     "content": "Shibboleth Service Provider tunnistautumispalvelun OpenSAML-kirjastossa on havaittu tunnistautumisen ohittamisen mahdollistava kriittinen haavoittuvuus. Kyberturvallisuuskeskus suosittelee että Shibboleth OpenSAML-kirjastoa käyttävien tunnistautumispalveluiden ylläpitäjät päivittävät välittömästi palvelun uusimpaan versioon.",
     "snippet": "Shibboleth Service Provider tunnistautumispalvelun OpenSAML-kirjastossa on havaittu tunnistautumisen ohittamisen mahdollistava kriittinen haavoittuvuus. Kyberturvallisuuskeskus suosittelee että",
@@ -229,7 +229,7 @@
   },
   {
     "title": "GL.iNetin pilvipalveluun kohdistunut toimitusketjuhyökkäys, altistanut käyttäjien laitteet haitalliselle koodille",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-40?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/glinetin-pilvipalveluun-kohdistunut-toimitusketjuhyokkays-altistanut-kayttajien-laitteet-haitalliselle-koodille?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-11-23T08:29:30.000Z",
     "content": "GL.iNetin GoodCloud-etähallintapalveluun on kohdistunut toimitusketjuhyökkäys ja tätä on hyödynnetty haittaohjelmien asentamiseen GL.iNet-reitittimiin ja -KVM-laitteisiin.  Kyberturvallisuuskeskus suosittelee, että GL.iNet-laitteiden omistajat tarkistavat laitteensa haittaohjelmien varalta, asentavat mallikohtaisen vakaan tietoturvapäivityksen ja kytkevät GoodCloud-pilvihallinnan pois päältä, jos sitä ei välttämättä tarvita.",
     "snippet": "GL.iNetin GoodCloud-etähallintapalveluun on kohdistunut toimitusketjuhyökkäys ja tätä on hyödynnetty haittaohjelmien asentamiseen GL.iNet-reitittimiin ja -KVM-laitteisiin. Kyberturvallisuuskeskus",
@@ -267,7 +267,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus NGINX-tuotteiden HTTP/2-toteutuksissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-39?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-nginx-tuotteiden-http2-toteutuksissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-11-18T16:52:32.000Z",
     "content": "F5 julkaisi päivitykset 10 haavoittuvuuteen NGINX-palvelintuotteen yleisesti käytössä olevissa toiminnoissa. Vakavin haavoittuvuuksista mahdollistaa hyökkääjälle koodin suorittamisen kohdejärjestelmässä lähettämällä tietyllä tavalla muotoiltuja HTTP/2-paketteja. Tuotteiden käyttäjiä kehotetaan päivittämään korjattuihin versioihin viipymättä, tai poistamaan HTTP/2-protokollan käytöstä kunnes päivitykset voidaan asentaa.",
     "snippet": "F5 julkaisi päivitykset 10 haavoittuvuuteen NGINX-palvelintuotteen yleisesti käytössä olevissa toiminnoissa. Vakavin haavoittuvuuksista mahdollistaa hyökkääjälle koodin suorittamisen",
@@ -286,7 +286,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia OpenJDK:ssa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-38?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-openjdkssa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-11-18T08:45:54.000Z",
     "content": "Oracle ja OpenJDK ovat julkaisseet päivitykset 11 haavoittuvuuteen, jotka koskevat tuettuja Java-versioita. Haavoittuvuuksista vakavimmat voivat mahdollistaa hyökkääjälle mielivaltaisten komentojen suorittamisen etäkäyttöisesti kohdejärjestelmässä. Java-ajoalustat tulee päivittää välittömästi korjattuun ohjelmistoversioon, tai ottaa käyttöön haavoittuvuuden rajoituskeinoja.",
     "snippet": "Oracle ja OpenJDK ovat julkaisseet päivitykset 11 haavoittuvuuteen, jotka koskevat tuettuja Java-versioita. Haavoittuvuuksista vakavimmat voivat mahdollistaa hyökkääjälle mielivaltaisten komentojen",
@@ -438,7 +438,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia PHP:ssa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-37?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-phpssa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-10-21T07:06:08.000Z",
     "content": "PHP on julkaissut korjauspäivitykset kahteen kriittiseen haavoittuvuuteen, jotka koskevat kaikkia julkaistuja PHP-versioita. Haavoittuvuutta hyväksikäyttämällä hyökkääjä voi mahdollisesti suorittaa etänä mielivaltaisia komentaja palvelimella ja ottaa sen täysin hallintaansa. Kaikki PHP:tä käyttävät sovellukset tulee päivittää välittömästi korjattuun ohjelmistoversioon. Haavoittuvuuksien hyväksikäyttöä on havaittu maailmalla.",
     "snippet": "PHP on julkaissut korjauspäivitykset kahteen kriittiseen haavoittuvuuteen, jotka koskevat kaikkia julkaistuja PHP-versioita. Haavoittuvuutta hyväksikäyttämällä hyökkääjä voi mahdollisesti suorittaa",
@@ -514,7 +514,7 @@
   },
   {
     "title": "Cisco Secure Email Gateway -tuotteessa kriittinen hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuus-2026-36?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-secure-email-gateway-tuotteessa-kriittinen-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-10-14T18:26:22.000Z",
     "content": "Cisco Secure Email Gatewayn -tuotteessa on kriittinen hyväksikäytetty haavoittuvuus, jonka avulla hyökkääjä voi suorittaa komentoja laitteen käyttöjärjestelmässä pääkäyttäjän oikeuksilla.",
     "snippet": "Cisco Secure Email Gatewayn -tuotteessa on kriittinen hyväksikäytetty haavoittuvuus, jonka avulla hyökkääjä voi suorittaa komentoja laitteen käyttöjärjestelmässä pääkäyttäjän oikeuksilla.",
@@ -533,7 +533,7 @@
   },
   {
     "title": "Ivanti Connect Secure -tuotteissa hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-35?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/ivanti-connect-secure-tuotteissa-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-10-13T18:37:18.000Z",
     "content": "Ivanti on julkaissut haavoittuvuuspäivityksen Ivanti Connect Secure -tuotteen haavoittuvuuteen CVE-2026-104935. Haavoittuvuutta  käytetään aktiivisesti hyväksi. Organisaatioiden tulee päivittää tuote viimeistään nyt ja tarkastaa, ettei hyväksikäyttöä ole tapahtunut.",
     "snippet": "Ivanti on julkaissut haavoittuvuuspäivityksen Ivanti Connect Secure -tuotteen haavoittuvuuteen CVE-2026-104935. Haavoittuvuutta käytetään aktiivisesti hyväksi. Organisaatioiden tulee päivittää tuote",
@@ -571,7 +571,7 @@
   },
   {
     "title": "Citrix Netscaler ADC ja Gateway -tuotteessa kriittinen haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-34?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/citrix-netscaler-adc-ja-gateway-tuotteessa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-10-09T05:03:34.000Z",
     "content": "Citrix on julkaissut Netscaler ADC ja Gateway -tuotteeseen kriittisen haavoittuvuuden, joka mahdollistaa etäkoodin suorittamisen tai palvelunestohyökkäyksen, mikäli laite on määritetty toimimaan SAML-palveluntarjoajana (SP) tai identiteetintarjoajana (IdP) tietyissä ohjelmistoversioissa. Organisaatioiden tulisi asentaa valmistajan julkaisemat korjauspäivitykset viipymättä.",
     "snippet": "Citrix on julkaissut Netscaler ADC ja Gateway -tuotteeseen kriittisen haavoittuvuuden, joka mahdollistaa etäkoodin suorittamisen tai palvelunestohyökkäyksen, mikäli laite on määritetty toimimaan",
@@ -590,7 +590,7 @@
   },
   {
     "title": "Atlassian-tuotteissa kriittinen hyväksikäytetty tiedostojenlukuhaavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-33?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/atlassian-tuotteissa-kriittinen-hyvaksikaytetty-tiedostojenlukuhaavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-10-08T12:53:14.000Z",
     "content": "Atlanssian-tuotteissa on kriittinen hyväksikäytetty haavoittuvuus, jonka avulla hyökkääjä voi lukea Atlassian-sovelluksen hakemistossa sijaitsevia tiedostoja ilman tunnistautumista.",
     "snippet": "Atlanssian-tuotteissa on kriittinen hyväksikäytetty haavoittuvuus, jonka avulla hyökkääjä voi lukea Atlassian-sovelluksen hakemistossa sijaitsevia tiedostoja ilman tunnistautumista.",
@@ -628,7 +628,7 @@
   },
   {
     "title": "FortiMail -tuotteissa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-32?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/fortimail-tuotteissa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-10-02T05:03:35.000Z",
     "content": "Fortinet on julkaissut tiedotteen FortiMail-sähköpostiturvatuotteita koskevasta kriittisestä haavoittuvuudesta, jonka hyväksikäyttö voi mahdollistaa mielivaltaisten tiedostojen kirjoittamisen kohdejärjestelmään ilman tunnistautumista. Tuotetta käyttävien tulisi asentaa valmistajan julkaisema korjauspäivitys viipymättä. Aktiivista haavoittuvuuden hyväksikäyttöä on havaittu.",
     "snippet": "Fortinet on julkaissut tiedotteen FortiMail-sähköpostiturvatuotteita koskevasta kriittisestä haavoittuvuudesta, jonka hyväksikäyttö voi mahdollistaa mielivaltaisten tiedostojen kirjoittamisen",
@@ -685,7 +685,7 @@
   },
   {
     "title": "Cisco Catalyst SD-WAN Manager -tuotteessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-31?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-catalyst-sd-wan-manager-tuotteessa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-09-30T14:01:45.000Z",
     "content": "Cisco on julkaissut Catalyst SD-WAN Manager -tuotteeseen kriittisen haavoittuvuuden, joka mahdollistaa järjestelmän etähallinnan ilman tunnistautumista ylläpitäjän oikeuksilla. Organisaatioiden tulisi asentaa valmistajan julkaisema korjauspäivitys viipymättä.",
     "snippet": "Cisco on julkaissut Catalyst SD-WAN Manager -tuotteeseen kriittisen haavoittuvuuden, joka mahdollistaa järjestelmän etähallinnan ilman tunnistautumista ylläpitäjän oikeuksilla. Organisaatioiden tulisi",
@@ -723,7 +723,7 @@
   },
   {
     "title": "Citrix Netscaler ADC & Gateway -tuotteissa useita kriittisiä haavoittuvuuksia",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-30?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/citrix-netscaler-adc-gateway-tuotteissa-useita-kriittisia-haavoittuvuuksia?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-09-27T17:21:12.000Z",
     "content": "Citrix on julkaissut Netscaler ADC ja Gateway -tuotteisiin useita kriittisiä haavoittuvuuksia, jotka mahdollistavat etäkoodin ajamisen, todennuksen ohittamisen, saatavuuskatkoksen taikka muun arvaamattoman toiminnan ympäristössä. Organisaatioiden tulisi asentaa valmistajan julkaisemat korjauspäivitykset viipymättä.",
     "snippet": "Citrix on julkaissut Netscaler ADC ja Gateway -tuotteisiin useita kriittisiä haavoittuvuuksia, jotka mahdollistavat etäkoodin ajamisen, todennuksen ohittamisen, saatavuuskatkoksen taikka muun",
@@ -761,7 +761,7 @@
   },
   {
     "title": "Aktiivisesti hyväksikäytetty kriittinen haavoittuvuus Check Pointin hallintapalvelimissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-29?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/aktiivisesti-hyvaksikaytetty-kriittinen-haavoittuvuus-check-pointin-hallintapalvelimissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-09-22T18:33:26.000Z",
     "content": "Check Pointin Security Management Server -tuotteissa on kriittinen haavoittuvuus, jonka avulla tunnistautumaton etähyökkääjä voi ladata ja suorittaa mielivaltaisia komentosarjoja haavoittuvassa järjestelmässä. Check Pointin mukaan haavoittuvuutta hyväksikäytetään aktiivisesti, ja hyökkäyksiä on havaittu muutamia asiakkaita vastaan. Haavoittuvuuteen on saatavilla korjaavia päivityksiä.",
     "snippet": "Check Pointin Security Management Server -tuotteissa on kriittinen haavoittuvuus, jonka avulla tunnistautumaton etähyökkääjä voi ladata ja suorittaa mielivaltaisia komentosarjoja haavoittuvassa",
@@ -780,7 +780,7 @@
   },
   {
     "title": "Aktiivisesti hyväksikäytetty kriittinen haavoittuvuus F5 BIG-IP Acces Policy Manager - tuotteessa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-28?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/aktiivisesti-hyvaksikaytetty-kriittinen-haavoittuvuus-f5-big-ip-acces-policy-manager-tuotteessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-09-22T14:36:14.000Z",
     "content": "F5 BIG-IP Access Policy Manager (APM) -tuotteessa on kriittinen haavoittuvuus, joka mahdollistaa tunnistautumattoman etähyökkääjän mielivaltaisen koodin suorittamisen. Haavoittuvuus on hyödynnettävissä, kun virtuaalipalvelimelle on määritetty sekä APM access policy että OAuth-profiili. F5 on vahvistanut, että haavoittuvuutta on hyväksikäytetty. F5 suosittelee asentamaan haavoittuvuuden korjaavan engineering hotfix -päivityksen mahdollisimman pian.",
     "snippet": "F5 BIG-IP Access Policy Manager (APM) -tuotteessa on kriittinen haavoittuvuus, joka mahdollistaa tunnistautumattoman etähyökkääjän mielivaltaisen koodin suorittamisen. Haavoittuvuus on",
@@ -818,7 +818,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus Cisco Identity Services Engine -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-27?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-cisco-identity-services-engine-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-09-17T12:10:12.000Z",
     "content": "Cisco Identity Services Engine (ISE) - ja Cisco ISE Passive Identity Connector (ISE-PIC) -tuotteissa on havaittu kriittinen haavoittuvuus, jonka avulla tunnistautumaton hyökkääjä voi ohittaa laitteen hallintaliittymän kirjautumisen. Ciscon mukaan haavoittuvuutta hyväksikäytetään aktiivisesti.  Haavoittuvuuteen on saatavilla korjaavat ohjelmistopäivitykset. Cisco suosittelee asentamaan päivitykset viipymättä.",
     "snippet": "Cisco Identity Services Engine (ISE) - ja Cisco ISE Passive Identity Connector (ISE-PIC) -tuotteissa on havaittu kriittinen haavoittuvuus, jonka avulla tunnistautumaton hyökkääjä voi ohittaa laitteen",
@@ -837,7 +837,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus Cisco Secure Email Gateway -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-26?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-cisco-secure-email-gateway-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-09-15T05:26:58.000Z",
     "content": "Cisco Secure Email Gateway -tuotteissa on kriittinen haavoittuvuus, jonka osalta on havaittu hyväksikäyttöä. Haavoittuvuuden avulla tunnistautumaton etähyökkääjä voi suorittaa mielivaltaisia SQL-lauseita ja komentoja laitteen käyttöjärjestelmässä pääkäyttäjäoikeuksin.",
     "snippet": "Cisco Secure Email Gateway -tuotteissa on kriittinen haavoittuvuus, jonka osalta on havaittu hyväksikäyttöä. Haavoittuvuuden avulla tunnistautumaton etähyökkääjä voi suorittaa mielivaltaisia",
@@ -856,7 +856,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus GitLab Community Edition- ja Enterprise Edition -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-25?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-gitlab-community-edition-ja-enterprise-edition-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-09-14T06:44:59.000Z",
     "content": "GitLab Community Edition (CE) ja Enterprise Edition (EE) -tuotteissa on kriittinen hakemistopolun läpikulkuun liittyvä haavoittuvuus. Korjaava versiopäivitys tulee asentaa mahdollisimman pian. Haavoittuvuuden hyväksikäytön mahdollistava PoC-koodi on julkisesti saatavilla ja haavoittuvuuden aktiivisesta hyväksikäytöstä on tiettävästi havaintoja.",
     "snippet": "GitLab Community Edition (CE) ja Enterprise Edition (EE) -tuotteissa on kriittinen hakemistopolun läpikulkuun liittyvä haavoittuvuus. Korjaava versiopäivitys tulee asentaa mahdollisimman pian.",
@@ -951,7 +951,7 @@
   },
   {
     "title": "Cisco-tuotteissa kriittisiä haavoittuvuuksia",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-24?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-tuotteissa-kriittisia-haavoittuvuuksia?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-09-03T08:07:30.000Z",
     "content": "Cisco on julkaissut tiedotteet Cisco Nexus 9000 -kytkimiin ja Cisco-reitittimien IOS XR -ohjelmistoihin liittyvistä kriittisiksi luokitelluista haavoittuvuuksista. Cisco on julkaissut ohjelmistopäivitykset, joissa haavoittuvuudet ovat korjattu.\n\nLisäksi Cisco julkaisi IP-puhelimiin ja sähköpostiohjelmistoon liittyviä haavoittuvuuksia.",
     "snippet": "Cisco on julkaissut tiedotteet Cisco Nexus 9000 -kytkimiin ja Cisco-reitittimien IOS XR -ohjelmistoihin liittyvistä kriittisiksi luokitelluista haavoittuvuuksista. Cisco on julkaissut",
@@ -1046,7 +1046,7 @@
   },
   {
     "title": "Citrix Netscaler ADC ja Gateway -tuotteissa kriittisiä haavoittuvuuksia",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-23?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/citrix-netscaler-adc-ja-gateway-tuotteissa-kriittisia-haavoittuvuuksia?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-08-19T13:33:47.000Z",
     "content": "Citrix on julkaissut Netscaler ADC ja Gateway -tuotteisiin useita kriittisiä haavoittuvuuksia, jotka mahdollistavat todennuksen ohittamisen, saatavuuskatkoksen taikka muun arvaamattoman toiminnan ympäristössä. Organisaatioiden tulisi asentaa valmistajan julkaisemat korjauspäivitykset viipymättä.",
     "snippet": "Citrix on julkaissut Netscaler ADC ja Gateway -tuotteisiin useita kriittisiä haavoittuvuuksia, jotka mahdollistavat todennuksen ohittamisen, saatavuuskatkoksen taikka muun arvaamattoman toiminnan",
@@ -1141,7 +1141,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia Metabase-ohjelmistossa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-22?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-metabase-ohjelmistossa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-08-11T07:59:04.000Z",
     "content": "Metabase on julkaissut korjauspäivityksen kriittiseen, aktiivisesti hyväksikäytettyyn nollapäivähaavoittuvuuteen. Haavoittuvuus mahdollistaa tunnistautumattoman hyökkääjän suorittaa SQL-injektiohyökkäyksen etänä.",
     "snippet": "Metabase on julkaissut korjauspäivityksen kriittiseen, aktiivisesti hyväksikäytettyyn nollapäivähaavoittuvuuteen. Haavoittuvuus mahdollistaa tunnistautumattoman hyökkääjän suorittaa",
@@ -1217,7 +1217,7 @@
   },
   {
     "title": "N-able N-Central-palvelimessa vakava ja aktiivisesti hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-21?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/n-able-n-central-palvelimessa-vakava-ja-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-08-02T09:56:01.000Z",
     "content": "N-able N-central julkaisi haavoittuvuustiedotteen N-central-ohjelmistoa koskien. Kaikki N-central-versiot ovat haavoittuvia. N-able on julkaissut 6.8.2026 uuden korjauspäivityksen N-central 2026.3 (2026.3.1.10) versioon, joka korjaa käyttäjän todennuksen ohituksen vaihtoehtoisen reitin tai kanavan kautta. Haavoittuvuuden hyväksikäyttöä on havaittu. Päivitä ohjelmisto välittömästi.",
     "snippet": "N-able N-central julkaisi haavoittuvuustiedotteen N-central-ohjelmistoa koskien. Kaikki N-central-versiot ovat haavoittuvia. N-able on julkaissut 6.8.2026 uuden korjauspäivityksen N-central 2026.3",
@@ -1255,7 +1255,7 @@
   },
   {
     "title": "VMware ESX ja vCenter -tuotteissa kriittisiä haavoittuvuuksia",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-20?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/vmware-esx-ja-vcenter-tuotteissa-kriittisia-haavoittuvuuksia?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-07-29T12:56:58.000Z",
     "content": "VMware on julkaissut ESX- ja vCenter-tuotteisiin useita kriittisiä haavoittuvuuksia, jotka voivat mahdollistaa luvattoman pääsyn järjestelmiin sekä koodin suorittamisen korotetuilla oikeuksilla. Organisaatioiden tulisi asentaa valmistajan julkaisemat korjauspäivitykset viipymättä.",
     "snippet": "VMware on julkaissut ESX- ja vCenter-tuotteisiin useita kriittisiä haavoittuvuuksia, jotka voivat mahdollistaa luvattoman pääsyn järjestelmiin sekä koodin suorittamisen korotetuilla oikeuksilla.",
@@ -1274,7 +1274,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus NGINX-tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-19?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-nginx-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-07-29T11:35:38.000Z",
     "content": "F5:n heinäkuussa korjaamasta kriittisestä NGINX-haavoittuvuudesta (CVE-2026-42533) on julkaistu toimiva hyväksikäyttökoodi, mikä kasvattaa merkittävästi riskiä haavoittuvuuden aktiiviseen hyväksikäyttöön. Käyttöoikeudettoman hyökkääjän etäkoodin suorituksen mahdollistava haavoittuvuus koskee useita NGINX-tuotteita. Tuotteiden käyttäjiä kehotetaan päivittämään korjattuihin versioihin viipymättä.",
     "snippet": "F5:n heinäkuussa korjaamasta kriittisestä NGINX-haavoittuvuudesta (CVE-2026-42533) on julkaistu toimiva hyväksikäyttökoodi, mikä kasvattaa merkittävästi riskiä haavoittuvuuden aktiiviseen",
@@ -1331,7 +1331,7 @@
   },
   {
     "title": "WordPress -tuotteessa kriittinen haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-18?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/wordpress-tuotteessa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-07-19T12:27:11.000Z",
     "content": "WordPress julkaisi korjaukset kahteen haavoittuvuuteen, joiden ketjuttaminen (wp2shell) mahdollistaa etäkoodin suorittamisen haavoittuvissa WordPress-asennuksissa ilman tunnistautumista. Haavoittuvuutta hyväksikäyttämällä on toteutettu useita onnistuneita tietomurtoja myös Suomessa, joten haavoittuvuudelle alttiille palvelimille tulee korjauksen välittömän asentamisen lisäksi myös suorittaa tutkinta todennäköisen tapahtuneen tietomurron varalta.",
     "snippet": "WordPress julkaisi korjaukset kahteen haavoittuvuuteen, joiden ketjuttaminen (wp2shell) mahdollistaa etäkoodin suorittamisen haavoittuvissa WordPress-asennuksissa ilman tunnistautumista.",
@@ -1388,7 +1388,7 @@
   },
   {
     "title": "Linux kernel 6.0 - 7.1 versioissa kriittinen haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-17?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/linux-kernel-60-71-versioissa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-07-02T18:10:45.000Z",
     "content": "Tietoturvatutkija on julkaissut Linux Kernelissä olevan haavoittuvuuden nimeltä IPV6_FRAG_ESCAPE. Haavoittuvuuden hyväksikäytön mahdollistava proof-of-concept-koodi on julkisesti saatavilla. Proof-of-concept koskee Linux kernel 6.12-versiota, joka on käytössä muun muassa AlmaLinux 10:ssä, CentOS Stream 10:ssä ja Red Hat Enterprise Linux 10:ssä. AlmaLinux-ohjelmiston osalta on olemassa päivitys tai mitigointikeino.\n\nHaavoittuvia kernel-versioita ovat 6.12 lisäksi myös 6.0 - 7.1 versiot.",
     "snippet": "Tietoturvatutkija on julkaissut Linux Kernelissä olevan haavoittuvuuden nimeltä IPV6_FRAG_ESCAPE. Haavoittuvuuden hyväksikäytön mahdollistava proof-of-concept-koodi on julkisesti saatavilla.",
@@ -1483,7 +1483,7 @@
   },
   {
     "title": "Check Point VPN -tuotteissa aktiivisesti hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-16?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/check-point-vpn-tuotteissa-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-06-09T12:29:05.000Z",
     "content": "Check Point julkaisi korjauspaketin Remote Access VPN, Mobile Access ja Spark Firewall -tuotteisiin joka korjaa kriittisen tunnistautumisen ohituksen mahdollistavan haavoittuvuuden CVE-2026-50751. Haavoittuvuuden hyväksikäyttöä on jo havaittu, joten haavoittuvuudelle alttiille laitteille tulee korjauksen asentamisen lisäksi myös suorittaa tutkinta mahdollisen tapahtuneen tietomurron varalta.",
     "snippet": "Check Point julkaisi korjauspaketin Remote Access VPN, Mobile Access ja Spark Firewall -tuotteisiin joka korjaa kriittisen tunnistautumisen ohituksen mahdollistavan haavoittuvuuden CVE-2026-50751.",
@@ -1540,7 +1540,7 @@
   },
   {
     "title": "Drupal Coressa kriittinen ja aktiivisesti hyväksikäytetty SQL-injektion mahdollistava haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-15?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/drupal-coressa-kriittinen-ja-aktiivisesti-hyvaksikaytetty-sql-injektion-mahdollistava-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-05-22T07:26:35.000Z",
     "content": "Drupal-julkaisualustassa on havaittu kriittinen, SQL-injektion mahdollistava haavoittuvuus. Drupal on julkaissut haavoittuvuuden korjaavan päivityksen ja organisaatioita suositellaan välittömästi päivittämään Drupal haavoittuvuuden korjaamiseksi.",
     "snippet": "Drupal-julkaisualustassa on havaittu kriittinen, SQL-injektion mahdollistava haavoittuvuus. Drupal on julkaissut haavoittuvuuden korjaavan päivityksen ja organisaatioita suositellaan välittömästi",
@@ -1654,7 +1654,7 @@
   },
   {
     "title": "Cisco Catalyst SD-WAN -tuotteissa aktiivisesti hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-14?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-catalyst-sd-wan-tuotteissa-aktiivisesti-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-05-14T18:54:25.000Z",
     "content": "Cisco Catalyst SD-WAN -tuotteisiin on julkaistu kriittinen haavoittuvuus, jota hyväksikäyttämällä hyökkääjä voi ohittaa kirjautumisen laitteelle. Haavoittuuvuuden hyväksikäyttöä on havaittu.",
     "snippet": "Cisco Catalyst SD-WAN -tuotteisiin on julkaistu kriittinen haavoittuvuus, jota hyväksikäyttämällä hyökkääjä voi ohittaa kirjautumisen laitteelle. Haavoittuuvuuden hyväksikäyttöä on havaittu.",
@@ -1711,7 +1711,7 @@
   },
   {
     "title": "Vakavia haavoittuvuuksia cPanel- ja WHM-hallintaohjelmistossa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-13?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/vakavia-haavoittuvuuksia-cpanel-ja-whm-hallintaohjelmistossa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-05-08T19:13:22.000Z",
     "content": "Kyberturvallisuuskeskus on saanut tiedon cPanel- ja WHM-ohjelmistojen uusista haavoittuvuuksista, jotka vaarantavat ohjelmistoa suorittavan tietojenkäsittely-ympäristön. Päivitys on julkaistu perjantai-iltana 8.5. ja sen asentamista suositellaan välittömästi.",
     "snippet": "Kyberturvallisuuskeskus on saanut tiedon cPanel- ja WHM-ohjelmistojen uusista haavoittuvuuksista, jotka vaarantavat ohjelmistoa suorittavan tietojenkäsittely-ympäristön. Päivitys on julkaistu",
@@ -1749,7 +1749,7 @@
   },
   {
     "title": "Ivanti Endpoint Manager Mobile (EPMM) -tuotteessa vakava hyväksikäytetty haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-12?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/ivanti-endpoint-manager-mobile-epmm-tuotteessa-vakava-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-05-07T15:14:00.000Z",
     "content": "Ivanti Endpoint Manager Mobile (EPMM) tuotteessa on useita vakavia haavoittuvuuksia. Yhden haavoittuvuuden hyväksikäyttöä on havaittu rajatulla osalla Ivantin asiakkaita.",
     "snippet": "Ivanti Endpoint Manager Mobile (EPMM) tuotteessa on useita vakavia haavoittuvuuksia. Yhden haavoittuvuuden hyväksikäyttöä on havaittu rajatulla osalla Ivantin asiakkaita.",
@@ -1787,7 +1787,7 @@
   },
   {
     "title": "Palo Alto PAN-OS järjestelmässä kriittinen haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-11?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/palo-alto-pan-os-jarjestelmassa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-05-06T09:57:05.000Z",
     "content": "Palo Alto Networksin PAN-OS-ohjelmiston User-ID Authentication Portal -palvelussa on havaittu kriittinen puskurin ylivuotohaavoittuvuus, jonka avulla todentamaton hyökkääjä voi lähettämällä erityisesti muotoiltuja verkkopaketteja suorittaa mielivaltaista koodia pääkäyttäjän oikeuksilla. Haavoittuvuus koskee PA ja VM -sarjan palomuureja. \n",
     "snippet": "Palo Alto Networksin PAN-OS-ohjelmiston User-ID Authentication Portal -palvelussa on havaittu kriittinen puskurin ylivuotohaavoittuvuus, jonka avulla todentamaton hyökkääjä voi lähettämällä",
@@ -1825,7 +1825,7 @@
   },
   {
     "title": "Vakava haavoittuvuus Linux-kernelissä",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-10?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/vakava-haavoittuvuus-linux-kernelissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-04-30T09:40:21.000Z",
     "content": "\"Copy Fail\" -haavoittuvuuden hyväksikäyttäminen vaatii pelkästään tavallisen paikallisen käyttäjätilin. Haavoittuvuutta hyväksikäyttämällä paikallisen käyttäjän tililtä voidaan ajaa haitallista koodia ilman tarvittavia käyttöoikeuksia. Haavoittuvuus koskee valtaosaa 2017-vuoden jälkeen julkaistuista Linux-jakeluista. Myös toinen samantyyppinen, Dirty Frag -nimellä tunnettu haavoittuvuus on löytynyt.",
     "snippet": "\"Copy Fail\" -haavoittuvuuden hyväksikäyttäminen vaatii pelkästään tavallisen paikallisen käyttäjätilin. Haavoittuvuutta hyväksikäyttämällä paikallisen käyttäjän tililtä voidaan ajaa haitallista koodia",
@@ -1844,7 +1844,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus cPanel ja WHM -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-09?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-cpanel-ja-whm-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-04-30T08:14:50.000Z",
     "content": "cPanel ja WHM -tuotteissa on julkaistu kriittinen haavoittuvuus, jota hyödyntämällä autentikoimattoman hyökkääjän on mahdollista saada admin-/root-tason oikeudet hallintapaneeliin. Haavoittuvuuden hyväksikäyttöä on nähty Suomessa ja maailmalla. Päivitä haavoittuvat järjestelmät välittömästi.",
     "snippet": "cPanel ja WHM -tuotteissa on julkaistu kriittinen haavoittuvuus, jota hyödyntämällä autentikoimattoman hyökkääjän on mahdollista saada admin-/root-tason oikeudet hallintapaneeliin. Haavoittuvuuden",
@@ -1977,7 +1977,7 @@
   },
   {
     "title": "FortiClient EMS -tuotteen haavoittuvuus altistaa murrolle",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-08?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/forticlient-ems-tuotteen-haavoittuvuus-altistaa-murrolle?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-04-04T08:57:14.000Z",
     "content": "FortiClient EMS -tuotteessa olevaa haavoittuvuutta hyväksikäytetään aktiivisesti. Tuotteesta löytynyt haavoittuvuus mahdollistaa laitteen murtamisen ja hallintaanoton. Haavoittuvuuteen on saatavilla korjaus, jonka asentamista suosittelemme välittömästi.",
     "snippet": "FortiClient EMS -tuotteessa olevaa haavoittuvuutta hyväksikäytetään aktiivisesti. Tuotteesta löytynyt haavoittuvuus mahdollistaa laitteen murtamisen ja hallintaanoton. Haavoittuvuuteen on saatavilla",
@@ -2015,7 +2015,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus axios JavaScript -paketin npm-jakelussa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-07?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-axios-javascript-paketin-npm-jakelussa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-03-31T14:09:00.000Z",
     "content": "Npm-jakelun kautta levitetyssä axios-paketissa oli muutaman tunnin ajan haitallinen riippuvuus. Haitallinen riippuvuuvs johti takaoven asentumiseen järjestelmään. Paketin jakelu on korjattu, mutta haitallisen version asentaneet järjestelmät voivat olla yhä murrettuja.",
     "snippet": "Npm-jakelun kautta levitetyssä axios-paketissa oli muutaman tunnin ajan haitallinen riippuvuus. Haitallinen riippuvuuvs johti takaoven asentumiseen järjestelmään. Paketin jakelu on korjattu, mutta",
@@ -2034,7 +2034,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus F5 BIG-IP APM -pääsynhallintajärjestelmässä",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-06?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-f5-big-ip-apm-paasynhallintajarjestelmassa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-03-31T07:25:00.000Z",
     "content": "F5 BIG-IP APM -tuotteessa on havaittu kriittinen haavoittuvuus, mikä mahdollistaa hyökkääjän suorittamaan etäkoodia ilman todennusta. Haavoittuvuutta hyväksikäytetään aktiivisesti. Kaikkia tuotetta käyttäviä suositellaan päivittämään ohjelmisto korjattuun versioon ja tarkastamaan oma verkkoympäristö ohjeiden mukaisesti hyväksikäytön varalta.",
     "snippet": "F5 BIG-IP APM -tuotteessa on havaittu kriittinen haavoittuvuus, mikä mahdollistaa hyökkääjän suorittamaan etäkoodia ilman todennusta. Haavoittuvuutta hyväksikäytetään aktiivisesti. Kaikkia tuotetta",
@@ -2072,7 +2072,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus Citrix NetScaler ADC ja NetScaler Gateway -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-05?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-citrix-netscaler-adc-ja-netscaler-gateway-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-03-23T10:05:10.000Z",
     "content": "Citrix on julkaissut korjauspäivityksen vakavaan haavoittuvuuteen NetScaler ADC ja NetScaler Gateway -tuotteissa. Haavoittuvuus mahdollistaa muistin ylikirjoituksen haavoittuvassa järjestelmässä. Haavoittuva järjestelmä on syytä päivittää välittömästi.",
     "snippet": "Citrix on julkaissut korjauspäivityksen vakavaan haavoittuvuuteen NetScaler ADC ja NetScaler Gateway -tuotteissa. Haavoittuvuus mahdollistaa muistin ylikirjoituksen haavoittuvassa järjestelmässä.",
@@ -2243,7 +2243,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia Cisco Catalyst SD-WAN -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-04?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-cisco-catalyst-sd-wan-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-02-25T18:43:06.000Z",
     "content": "Cisco Catalyst SD-WAN -tuotteisiin julkaistu kriittisiä haavoittuvuuksia, joita hyväksikäyttämällä hyökkääjä voi ohittaa kirjautumisen laitteella, korottaa käyttöoikeutensa pääkäyttäjätasolle ja ottaa laitteen haltuunsa. Kyberturvallisuuskeskus kehoittaa tuotteita käyttäviä tahoja tunnistamaan haavoittuvat laitteet omasta verkkoympäristöstä, kerämään riittävät tiedot ja snapshotit haavoittuvista laitteista, päivittämään laitteet uusimpaan versioon ja suorittamaan uhkanmetsästystä ympäristöstä hyväksikäytön varalta.",
     "snippet": "Cisco Catalyst SD-WAN -tuotteisiin julkaistu kriittisiä haavoittuvuuksia, joita hyväksikäyttämällä hyökkääjä voi ohittaa kirjautumisen laitteella, korottaa käyttöoikeutensa pääkäyttäjätasolle ja ottaa",
@@ -2395,7 +2395,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia Ivanti Endpoint Manager Mobile (EPMM) -tuotteessa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-03?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-ivanti-endpoint-manager-mobile-epmm-tuotteessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-01-29T20:52:01.000Z",
     "content": "Ivanti on julkaissut Endpoint Manager Mobile (EPMM) -tuotteeseen päivityksiä, joilla korjataan kaksi kriittistä haavoittuvuutta (CVE-2026-1281 ja CVE-2026-1340). Haavoittuvuuksia hyväksikäyttämällä hyökkääjä voi suorittaa komentoja laitteella etänä ilman tunnistautumista. Haavoittuvuuden hyväksikäyttöä on havaittu globaalisti.",
     "snippet": "Ivanti on julkaissut Endpoint Manager Mobile (EPMM) -tuotteeseen päivityksiä, joilla korjataan kaksi kriittistä haavoittuvuutta (CVE-2026-1281 ja CVE-2026-1340). Haavoittuvuuksia hyväksikäyttämällä",
@@ -2433,7 +2433,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus FortiOS, FortiManager, FortiProxy ja FortiAnalyzer tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-02?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-fortios-fortimanager-fortiproxy-ja-fortianalyzer-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-01-28T16:39:12.000Z",
     "content": "Fortinet on julkaissut tiedotteen aktiivisesti hyväksikäytetystä haavoittuvuudesta, joka koskee FortiOs, FortiManager, FortiProxy ja  FortiAnalyzer tuotteita, jos niissä on aktivoituna Forticloud SSO autentikointi toiminnallisuus. Jos hyökkääjällä on FortiCloud tili ja rekisteröity laite, on hänen mahdollista kirjautua laitteille, jotka ovat rekisteröity toiselle tilille. Haavoittuvuutta on käytetty aktiivisesti hyväksi ja hyväksikäytöstä on havaintoja myös Suomessa.",
     "snippet": "Fortinet on julkaissut tiedotteen aktiivisesti hyväksikäytetystä haavoittuvuudesta, joka koskee FortiOs, FortiManager, FortiProxy ja FortiAnalyzer tuotteita, jos niissä on aktivoituna Forticloud SSO",
@@ -2566,7 +2566,7 @@
   },
   {
     "title": "Haavoittuvuus MongoDB-tietokantaohjelmistossa mahdollistaa luottamuksellisen tiedon paljastumisen",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-01?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-mongodb-tietokantaohjelmistossa-mahdollistaa-luottamuksellisen-tiedon-paljastumisen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2026-01-02T15:48:27.000Z",
     "content": "MongoDB-tietokantaohjelmiston haavoittuvuus johtaa mahdollisesti luottamuksellisen tiedon vuotamiseen ja haavoittuvuuden hyväksikäyttö on mahdollista ilman tunnistautumista. Käytännössä kaikki versiot ovat haavoittuvia ja haavoittuvuuden aktiivisesta hyväksikäytöstä on viitteitä. Korjaava päivitys on saatavilla ja sen asennusta suositellaan välittömästi.",
     "snippet": "MongoDB-tietokantaohjelmiston haavoittuvuus johtaa mahdollisesti luottamuksellisen tiedon vuotamiseen ja haavoittuvuuden hyväksikäyttö on mahdollista ilman tunnistautumista. Käytännössä kaikki versiot",
@@ -2642,7 +2642,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus Cisco Secure Email Gateway ja Secure Email and Web Manager -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-25?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-cisco-secure-email-gateway-ja-secure-email-and-web-manager-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-12-18T08:58:46.000Z",
     "content": "Cisco on julkaissut tiedotteen aktiivisesti hyväksikäytetystä haavoittuvuudesta, joka koskee Cisco Secure Email Gateway ja Secure Email and Web manager -tuotteitaan. Haavoittuus mahdollistaa mielivaltaisten komentojen ajamisen järjestelmässä root-tason oikeuksilla. Hyväksikäyttöä on havaittu myös Suomessa.",
     "snippet": "Cisco on julkaissut tiedotteen aktiivisesti hyväksikäytetystä haavoittuvuudesta, joka koskee Cisco Secure Email Gateway ja Secure Email and Web manager -tuotteitaan. Haavoittuus mahdollistaa",
@@ -2661,7 +2661,7 @@
   },
   {
     "title": "TOTOLINK X5000R (AX1800) -kotireitittimen haavoittuvuus mahdollistaa haittakoodin suorittamisen kotiverkossa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-24?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/totolink-x5000r-ax1800-kotireitittimen-haavoittuvuus-mahdollistaa-haittakoodin-suorittamisen-kotiverkossa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-12-16T07:53:39.000Z",
     "content": "TOTOLINK X5000R -kotireitittimestä on löytynyt haavoittuvuus, joka mahdollistaa tietyissä olosuhteissa laitteen täyden kaappaamisen. Kirjoitushetkellä haavoittuvuuteen ei ole tiedossa virallista korjausta. Suosittelemme laitteen poistamista verkoista, kunnes haavoittuvuus on korjattu.",
     "snippet": "TOTOLINK X5000R -kotireitittimestä on löytynyt haavoittuvuus, joka mahdollistaa tietyissä olosuhteissa laitteen täyden kaappaamisen. Kirjoitushetkellä haavoittuvuuteen ei ole tiedossa virallista",
@@ -2756,7 +2756,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus Reactin React Server Components -toiminnallisuudessa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-23?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-reactin-react-server-components-toiminnallisuudessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-12-04T08:18:05.000Z",
     "content": "React-kirjaston React Server Components -toiminnallisuudessa on havaittu haavoittuvuus, jonka avulla todentamaton hyökkääjä voi suorittaa mielivaltaista koodia kohdelaitteella.  Haavoittuvuutta käytetään aktiivisesti hyväksi, minkä vuoksi on välttämätöntä asentaa päivitykset viipymättä ja tarkastaa organisaatioiden käyttämien tuotteiden tilanne haavoittuvuuden osalta. Mikäli haavoittuvia ohjelmistoja ei ole vielä paikattu, on syytä olettaa tietomurron tapahtuneen.",
     "snippet": "React-kirjaston React Server Components -toiminnallisuudessa on havaittu haavoittuvuus, jonka avulla todentamaton hyökkääjä voi suorittaa mielivaltaista koodia kohdelaitteella. Haavoittuvuutta",
@@ -2908,7 +2908,7 @@
   },
   {
     "title": "Kriittinen ja hyväksikäytetty haavoittuvuus Fortinet FortiWeb -tuotteessa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-22?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-ja-hyvaksikaytetty-haavoittuvuus-fortinet-fortiweb-tuotteessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-11-15T09:35:16.000Z",
     "content": "Fortinet julkaisi haavoittuvuustiedotteen FortiWeb-tuotteisiin vaikuttavasta haavoittuvuudesta, joka voi mahdollistaa todentamattoman hyökkääjän suorittaa ylläpitokomentoja järjestelmässä erikseen muokattujen HTTP- tai HTTPS-pyyntöjen avulla. Fortinet sekä useat muut toimijat ovat havainneet haavoittuvuutta hyväksikäytettävän aktiivisesti tietomurtojen yrityksissä.",
     "snippet": "Fortinet julkaisi haavoittuvuustiedotteen FortiWeb-tuotteisiin vaikuttavasta haavoittuvuudesta, joka voi mahdollistaa todentamattoman hyökkääjän suorittaa ylläpitokomentoja järjestelmässä erikseen",
@@ -3212,7 +3212,7 @@
   },
   {
     "title": "Redis-ohjelmistossa vakava haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-21?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/redis-ohjelmistossa-vakava-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-10-08T10:02:46.000Z",
     "content": "Redis-ohjelmiston vakava haavoittuvuus altistaa järjestelmän tietomurrolle ja mielivaltaisen koodin suorittamiselle. Haavoittuvuus koskee kaikkia Redis-ohjelmiston versioita. Ohjelmisto on laajasti käytetty ja sen vakiokonfiguraatio on haavoittuva. Suosittelemme haavoittuvien instanssien paikantamista ja päivittämistä välittömästi.",
     "snippet": "Redis-ohjelmiston vakava haavoittuvuus altistaa järjestelmän tietomurrolle ja mielivaltaisen koodin suorittamiselle. Haavoittuvuus koskee kaikkia Redis-ohjelmiston versioita. Ohjelmisto on laajasti",
@@ -3326,7 +3326,7 @@
   },
   {
     "title": "Haavoittuvuuksia Cisco IOS ja IOS XE -laitteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-20?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuuksia-cisco-ios-ja-ios-xe-laitteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-09-26T08:27:34.000Z",
     "content": "Cisco on julkaissut korjauspäivitykset 14 vakavaan haavoittuvuuteen eri IOS-tuoteperheen tuotteissa. Haavoittuvuuksista vakavin mahdollistaa muun muassa mielivaltaisen koodin ajamisen etänä ilman kirjautumista.",
     "snippet": "Cisco on julkaissut korjauspäivitykset 14 vakavaan haavoittuvuuteen eri IOS-tuoteperheen tuotteissa. Haavoittuvuuksista vakavin mahdollistaa muun muassa mielivaltaisen koodin ajamisen etänä ilman",
@@ -3345,7 +3345,7 @@
   },
   {
     "title": "Kriittisiä Cisco ASA- ja FTD-haavoittuvuuksia käytetään hyväksi hyökkäyksissä",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-19?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-cisco-asa-ja-ftd-haavoittuvuuksia-kaytetaan-hyvaksi-hyokkayksissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-09-26T07:14:14.000Z",
     "content": "Cisco on julkaissut korjauspäivitykset kolmeen vakavaan haavoittuvuuteen Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) -tuotteissa. Haavoittuvuudet mahdollistavat muun muassa mielivaltaisen koodin ajamisen etänä. Haavoittuvuuksia käytetään aktiivisesti hyväksi. Haavoittuva järjestelmä on syytä päivittää välittömästi ja tutkia tuotteet mahdollisten tietomurtojen varalta. Pelkkä päivittäminen ei riitä hyökkäyskoodin poistamiseen järjestelmistä.",
     "snippet": "Cisco on julkaissut korjauspäivitykset kolmeen vakavaan haavoittuvuuteen Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) -tuotteissa. Haavoittuvuudet",
@@ -3611,7 +3611,7 @@
   },
   {
     "title": "Citrix NetScaler ADC ja NetScaler Gateway -tuotteissa kriittinen haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-18?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/citrix-netscaler-adc-ja-netscaler-gateway-tuotteissa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-08-26T15:36:58.000Z",
     "content": "Citrix on julkaissut korjauspäivitykset kolmeen vakavaan haavoittuvuuteen NetScaler ADC ja NetScaler Gateway -tuotteissa. Haavoittuvuudet mahdollistavat muun muassa mielivaltaisen koodin ajamisen etänä ja palvelunestotilan aiheuttamisen. Haavoittuvuuksia käytetään aktiivisesti hyväksi ja haavoittuva järjestelmä on syytä päivittää välittömästi.",
     "snippet": "Citrix on julkaissut korjauspäivitykset kolmeen vakavaan haavoittuvuuteen NetScaler ADC ja NetScaler Gateway -tuotteissa. Haavoittuvuudet mahdollistavat muun muassa mielivaltaisen koodin ajamisen",
@@ -3763,7 +3763,7 @@
   },
   {
     "title": "SonicWall Gen 7 -palomuurien SSLVPN-haavoittuvuutta hyväksikäytetään tietomurroissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-17?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/sonicwall-gen-7-palomuurien-sslvpn-haavoittuvuutta-hyvaksikaytetaan-tietomurroissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-08-06T05:36:39.000Z",
     "content": "Viime päivien aikana SonicWall Gen 7 -palomuurituotteisiin liittyen on havaittu merkittävä määrä onnistuneita tietomurtoja sekä niiden yrityksiä eri tietoturvatoimijoiden raportoimana. Joissakin tapauksissa onnistuneita tietomurtoja on havaittu myös ajantasaisissa laitteissa. Toistaiseksi ei ole tiedossa, onko näissä tapauksissa kyseessä uusi nollapäivähaavoittuvuus vai aiemmin julkaistujen haavoittuvuuksien uudenlainen hyväksikäyttö. Päivitys 7.8.2025: Sonicwallin päivitetyn tiedotteen mukaan tähän liittyvää nollapäivähaavoittuvuutta ei ole löytynyt.",
     "snippet": "Viime päivien aikana SonicWall Gen 7 -palomuurituotteisiin liittyen on havaittu merkittävä määrä onnistuneita tietomurtoja sekä niiden yrityksiä eri tietoturvatoimijoiden raportoimana. Joissakin",
@@ -3915,7 +3915,7 @@
   },
   {
     "title": "Kriittinen ja hyväksikäytetty SQL Injektio haavoittuvuus Fortinet FortiWeb palvelussa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-16?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-ja-hyvaksikaytetty-sql-injektio-haavoittuvuus-fortinet-fortiweb-palvelussa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-07-14T08:18:38.000Z",
     "content": "Fortinet on julkaissut päivityksen FortiWebin kriittiseen haavoittuvuuteen, joka sallii todentamattoman hyökkääjän suorittaa SQL-komentoja muotoiltujen HTTP- tai HTTPS-pyyntöjen kautta. Haavoittuvuuden hyödyntämiskeino on nyt saatavilla ja sitä käytetään laajasti.",
     "snippet": "Fortinet on julkaissut päivityksen FortiWebin kriittiseen haavoittuvuuteen, joka sallii todentamattoman hyökkääjän suorittaa SQL-komentoja muotoiltujen HTTP- tai HTTPS-pyyntöjen kautta.",
@@ -3972,7 +3972,7 @@
   },
   {
     "title": "Käynnissä oleva hyökkäyskampanja hyödyntää Microsoft 365:n Direct Send -ominaisuutta kalasteluviestien lähettämiseen",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-15?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kaynnissa-oleva-hyokkayskampanja-hyodyntaa-microsoft-365n-direct-send-ominaisuutta-kalasteluviestien-lahettamiseen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-07-08T09:43:25.000Z",
     "content": "Microsoft 365 Direct Send -ominaisuus on haavoittuvuus, minkä avulla monitoimilaitteet, tulostimet tai sovellukset voivat lähettää sähköpostia tunnistautumattomana suoraan Microsoft 365 -ympäristöön. Tietoturvatutkijat ovat havainneet, että uhkatoimijat käyttävät tätä ominaisuutta väärentääkseen sisäisten käyttäjien sähköpostiosoitetta ja lähettääkseen kalastelusähköpostiviestejä vaarantamatta heidän tilejään. Kun uhkatoimijalla on tiedossa verkkotunnus ja vastaanottajan sähköpostiosoite, tämä voi lähettää väärennettyjä sähköposteja, jotka näyttävät olevan peräisin organisaation sisältä. Tällaisten viestien lähettäminen ei edellytä tunnistautumista M365 -palveluun. Yksinkertaisuus tekee Direct Sendistä houkuttelevan ja vaivattoman tavan tietojenkalastelukampanjoille. Huomioithan että, Direct Send -ominaisuus on erikseen otettava pois käytöstä.",
     "snippet": "Microsoft 365 Direct Send -ominaisuus on haavoittuvuus, minkä avulla monitoimilaitteet, tulostimet tai sovellukset voivat lähettää sähköpostia tunnistautumattomana suoraan Microsoft 365 -ympäristöön.",
@@ -4029,7 +4029,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia Cisco Identity Services Engine- ja Cisco ISE Passive Identity Connector -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-14?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-cisco-identity-services-engine-ja-cisco-ise-passive-identity-connector-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-06-26T07:49:21.000Z",
     "content": "Cisco Identity Services Enginen (ISE) ja Cisco ISE Passive Identity Connectorin (ISE-PIC) -tuotteissa on havaittu kaksi kriittistä haavoittuvuutta, joita hyväksikäyttämällä hyökkääjä voi etänä suorittaa komentoja käyttöjärjestelmässä pääkäyttäjän (root) oikeuksin ilman tunnistautumista. Haavoittuvuuksiin on saatavilla korjaava päivitys, joka suositellaan asentamaan välittömästi. ",
     "snippet": "Cisco Identity Services Enginen (ISE) ja Cisco ISE Passive Identity Connectorin (ISE-PIC) -tuotteissa on havaittu kaksi kriittistä haavoittuvuutta, joita hyväksikäyttämällä hyökkääjä voi etänä",
@@ -4067,7 +4067,7 @@
   },
   {
     "title": "Kriittinen ja hyväksikäytetty haavoittuvuus NetScaler ADC ja NetScaler Gateway -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-13?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-ja-hyvaksikaytetty-haavoittuvuus-netscaler-adc-ja-netscaler-gateway-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-06-26T06:40:42.000Z",
     "content": "Citrix on julkaissut NetScaler ADC ja NetScaler Gateway -tuotteissa olevaan kriittiseen haavoittuvuuteen CVE-2025-6543 korjauksen. Haavoittuvuutta hyödyntämällä hyökkääjä saa tuotteen siirtymään palvelunestotilaan. Haavoittuvuuden hyväksikäyttöä on jo havaittu ja sen korjaava päivitys on syytä asentaa viipymättä.",
     "snippet": "Citrix on julkaissut NetScaler ADC ja NetScaler Gateway -tuotteissa olevaan kriittiseen haavoittuvuuteen CVE-2025-6543 korjauksen. Haavoittuvuutta hyödyntämällä hyökkääjä saa tuotteen siirtymään",
@@ -4143,7 +4143,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus Veeam Backup & Replication -tuotteessa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-12?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-veeam-backup-replication-tuotteessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-06-18T12:04:07.000Z",
     "content": "Veeam Backup &amp; Replication -tuotteeeseen on julkaistu haavoittuvuuksia, joista yksi on kriittinen ja mahdollistaa koodin suorittamisen etänä varmuuskopiointipalvelimella todennetulla toimialueen käyttäjätunnuksella. Haavoittuvuuksiin on saatavilla korjaava pävitys, järjestelmien päivittämistä suositellaan välittömästi.",
     "snippet": "Veeam Backup & Replication -tuotteeeseen on julkaistu haavoittuvuuksia, joista yksi on kriittinen ja mahdollistaa koodin suorittamisen etänä varmuuskopiointipalvelimella todennetulla toimialueen",
@@ -4162,7 +4162,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus NetScaler ADC ja NetScaler Gateway -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-11?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-netscaler-adc-ja-netscaler-gateway-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-06-18T07:31:51.000Z",
     "content": "Citrix on julkaissut korjauspäivitykset kahteen vakavaan haavoittuvuuteen NetScaler ADC ja NetScaler Gateway -tuotteissa. Haavoittuvuudet mahdollistavat muun muassa käyttöoikeuksien kiertämisen sekä oikeudettoman pääsyn järjestelmämuistiin. Haavoittuva järjestelmä on syytä päivittää välittömästi ja haavoittuvuudelle mahdollisesti alttiina olleet järjestelmät tutkia murron varalta.",
     "snippet": "Citrix on julkaissut korjauspäivitykset kahteen vakavaan haavoittuvuuteen NetScaler ADC ja NetScaler Gateway -tuotteissa. Haavoittuvuudet mahdollistavat muun muassa käyttöoikeuksien kiertämisen sekä",
@@ -4580,7 +4580,7 @@
   },
   {
     "title": "Kriittinen aktiivisesti hyväksikäytetty haavoittuvuus SAP NetWeaver-komponentissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-10?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-aktiivisesti-hyvaksikaytetty-haavoittuvuus-sap-netweaver-komponentissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-04-30T11:10:24.000Z",
     "content": "SAP NetWeaver-ohjelmistokomponentista löydetty haavoittuvuus on kriittinen ja mahdollistaa uhkatoimijalle järjestelmän haltuunoton. Haavoittuvuutta on hyväksikäytetty aktiivisesti ja havaintoja haavoittuvuuden avulla tehdyistä murroista on myös Suomesta. Haavoittuva järjestelmä on syytä päivittää välittömästi ja haavoittuvuudelle mahdollisesti alttiina olleet järjestelmät tutkia murron varalta.",
     "snippet": "SAP NetWeaver-ohjelmistokomponentista löydetty haavoittuvuus on kriittinen ja mahdollistaa uhkatoimijalle järjestelmän haltuunoton. Haavoittuvuutta on hyväksikäytetty aktiivisesti ja havaintoja",
@@ -4751,7 +4751,7 @@
   },
   {
     "title": "Ivanti Connect Secure -haavoittuvuuden hyväksikäyttöä havaittu vanhemmissa versioissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-09?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/ivanti-connect-secure-haavoittuvuuden-hyvaksikayttoa-havaittu-vanhemmissa-versioissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-04-03T14:24:04.000Z",
     "content": "Ivanti Connect Secure -tuotteen haavoittuvuutta (CVE-2025-22457) on käytetty hyväksi helmikuun päivityksiä vanhemmissa versioissa. Päivitykset tai vanhentuneen 9.x version käytöstä poistaminen on syytä tehdä nopealla aikataululla.",
     "snippet": "Ivanti Connect Secure -tuotteen haavoittuvuutta (CVE-2025-22457) on käytetty hyväksi helmikuun päivityksiä vanhemmissa versioissa. Päivitykset tai vanhentuneen 9.x version käytöstä poistaminen on",
@@ -4789,7 +4789,7 @@
   },
   {
     "title": "Kuberneteksen ingress-nginx controller -komponentissa useita haavoittuvuuksia",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-08?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kuberneteksen-ingress-nginx-controller-komponentissa-useita-haavoittuvuuksia?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-03-25T06:50:26.000Z",
     "content": "Kuberneteksen ingress-nginx controller -komponentista on löydetty neljä haavoittuvuutta joista yksi on erityisen kriittinen. Kriittistä haavoittuvuutta (CVE-2025-1974) hyväksikäyttämällä hyökkääjä voi suorittaa mielivaltaista koodia etänä ilman tunnistautumista haavoittuvissa Kubernetes klustereissa. Hyökkääjä voi päästä käsiksi myös kaikkiin Kubernetes klusterin salaisuuksiin. Haavoittuvat Kubernetes-instanssit tulisi päivittää mahdollisimman pian.",
     "snippet": "Kuberneteksen ingress-nginx controller -komponentista on löydetty neljä haavoittuvuutta joista yksi on erityisen kriittinen. Kriittistä haavoittuvuutta (CVE-2025-1974) hyväksikäyttämällä hyökkääjä voi",
@@ -5017,7 +5017,7 @@
   },
   {
     "title": "Vakava haavoittuvuus Palo Alton PAN-OS järjestelmässä",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-07?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/vakava-haavoittuvuus-palo-alton-pan-os-jarjestelmassa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-02-14T08:43:08.000Z",
     "content": "Palo Alton PAN-OS järjestelmässä on havaittu vakava haavoittuvuus, jota hyväksikäyttämällä hyökkääjä voi ohittaa tunnistautumisen ja suorittaa tiettyjä PHP-skriptejä. Haavoittuvuuden hyväksikäytöstä on jo viitteitä, joten on suositeltavaa asentaa korjaava päivitys ja selvittää onko hyväksikäyttöä jo tapahtunut.",
     "snippet": "Palo Alton PAN-OS järjestelmässä on havaittu vakava haavoittuvuus, jota hyväksikäyttämällä hyökkääjä voi ohittaa tunnistautumisen ja suorittaa tiettyjä PHP-skriptejä. Haavoittuvuuden hyväksikäytöstä",
@@ -5093,7 +5093,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia Ivanti Connect Secure ja Ivanti Policy Secure",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-06?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-ivanti-connect-secure-ja-ivanti-policy-secure?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-02-12T08:55:10.000Z",
     "content": "Ivanti on julkaisut tietoturvapäivitykset, joista Ivanti Connect Secure ja Ivanti Policy Secure haavoittuvuuksia hyväksikäyttämällä hyökkääjä voi suorittaa mielivaltaisia koodia komentoja haavoittuvalla laitteella.",
     "snippet": "Ivanti on julkaisut tietoturvapäivitykset, joista Ivanti Connect Secure ja Ivanti Policy Secure haavoittuvuuksia hyväksikäyttämällä hyökkääjä voi suorittaa mielivaltaisia koodia komentoja",
@@ -5245,7 +5245,7 @@
   },
   {
     "title": "Sonicwall SMA1000 laitteiden hallintakäyttöliittymässä kriittinen haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-05?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/sonicwall-sma1000-laitteiden-hallintakayttoliittymassa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-01-23T10:45:52.000Z",
     "content": "Kriittinen haavoittuvuus SonicWall SMA1000 -laitteiden Appliance Management Console (AMC) ja Central Management Console (CMC) -hallintakäyttöliittymissä mahdollistaa hyökkääjälle mielivaltaisten komentojen suorittamisen etänä ilman autentikointia. Haavoittuvuuden hyväksikäyttöä on mahdollisesti havaittu. Käyttäjiä kehotetaan päivittämään laitteiden ohjelmisto välittömästi.",
     "snippet": "Kriittinen haavoittuvuus SonicWall SMA1000 -laitteiden Appliance Management Console (AMC) ja Central Management Console (CMC) -hallintakäyttöliittymissä mahdollistaa hyökkääjälle mielivaltaisten",
@@ -5283,7 +5283,7 @@
   },
   {
     "title": "Kriittinen rsync-haavoittuvuus vaatii välitöntä korjausta",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-04?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-rsync-haavoittuvuus-vaatii-valitonta-korjausta?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-01-16T11:13:46.000Z",
     "content": "Rsync-palvelussa on julkaistu kriittinen haavoittuvuus. Pinonylivuotohaavoittuvuus (CVE-2024-12084) antaa hyökkääjille mahdollisuuden suorittaa mielivaltaista koodia kohdepalvelussa. Päivitä rsync välittömästi.",
     "snippet": "Rsync-palvelussa on julkaistu kriittinen haavoittuvuus. Pinonylivuotohaavoittuvuus (CVE-2024-12084) antaa hyökkääjille mahdollisuuden suorittaa mielivaltaista koodia kohdepalvelussa. Päivitä rsync",
@@ -5321,7 +5321,7 @@
   },
   {
     "title": "Fortinetin FortiOS ja FortiProxy -tuotteissa kriittinen haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-03?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/fortinetin-fortios-ja-fortiproxy-tuotteissa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-01-15T08:30:08.000Z",
     "content": "Fortinet on julkaissut päivityksiä kriittiseen haavoittuvuuteen FortiOS ja FortiProxy -tuotteissaan. Haavoittuvuutta hyväksikäyttämällä hyökkääjän on mahdollista saavuttaa superadmin-tason oikeudet järjestelmässä. Fortinet on kertonut, että haavoittuvuutta hyväksikäytetään aktiivisesti. Fortinet on julkaissut 14.1 myös muita päivityksiä eri tuoteperheisiinsä.",
     "snippet": "Fortinet on julkaissut päivityksiä kriittiseen haavoittuvuuteen FortiOS ja FortiProxy -tuotteissaan. Haavoittuvuutta hyväksikäyttämällä hyökkääjän on mahdollista saavuttaa superadmin-tason oikeudet",
@@ -5359,7 +5359,7 @@
   },
   {
     "title": "Ivanti Connect Secure -haavoittuvuuden hyväksikäyttöä havaittu",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-02?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/ivanti-connect-secure-haavoittuvuuden-hyvaksikayttoa-havaittu?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-01-08T21:26:07.000Z",
     "content": "Ivanti julkaisi kaksi uutta haavoittuvuutta Ivanti Connect Secure, Ivanti Policy Secure ja ZTA Gateway-tuotteisiinsa. Päivitys tulee suorittaa välittömästi, sillä Ivanti Connect Secure -tuotteessa olevan haavoittuvuuden (CVE-2025-0282) hyväksikäyttöä on jo havaittu.",
     "snippet": "Ivanti julkaisi kaksi uutta haavoittuvuutta Ivanti Connect Secure, Ivanti Policy Secure ja ZTA Gateway-tuotteisiinsa. Päivitys tulee suorittaa välittömästi, sillä Ivanti Connect Secure -tuotteessa",
@@ -5397,7 +5397,7 @@
   },
   {
     "title": "SonicWall julkaisi päivityksiä palomuureissa havaittuihin kriittisiin haavoittuvuuksiin",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2025-01?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/sonicwall-julkaisi-paivityksia-palomuureissa-havaittuihin-kriittisiin-haavoittuvuuksiin?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2025-01-08T09:23:12.000Z",
     "content": "SonicWall julkaisi palomuurituotteisiinsa viisi uutta haavoittuvuutta, joiden avulla hyökkkääjä voi ohittaa tunnistatumisen sekä voi suorittaa haluamiaan komentoja kohteina olevilla laitteilla. Haavoittuvat ohjelmistot tulee päivittää viipymättä ja lisäksi on selvitettävä, onko mahdollista haavoittuvuuden hyväksikäyttöä jo tapahtunut sekä estettävä mahdollisesti jo vaarantuneiden tunnusten hyväksikäyttö.",
     "snippet": "SonicWall julkaisi palomuurituotteisiinsa viisi uutta haavoittuvuutta, joiden avulla hyökkkääjä voi ohittaa tunnistatumisen sekä voi suorittaa haluamiaan komentoja kohteina olevilla laitteilla.",
@@ -5530,7 +5530,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia Ivanti Cloud Services (CSA) -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-26?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-ivanti-cloud-services-csa-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-12-11T09:55:00.000Z",
     "content": "Ivantin Cloud Services Application (CSA) -tuotteissa on julkaistu kolme kriittisiä haavoittuvuutta. Haavoittuvuuksia hyväksikäyttämällä hyökkääjät voivat suorittaa haluamiaan komentoja kohdeorganisaatioiden laitteilla. Päivitykset on syytä tehdä välittömästi.\n",
     "snippet": "Ivantin Cloud Services Application (CSA) -tuotteissa on julkaistu kolme kriittisiä haavoittuvuutta. Haavoittuvuuksia hyväksikäyttämällä hyökkääjät voivat suorittaa haluamiaan komentoja",
@@ -5815,7 +5815,7 @@
   },
   {
     "title": "Fortinetin FortiManager-tuotteessa kriittinen haavoittuvuus",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-25?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/fortinetin-fortimanager-tuotteessa-kriittinen-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-10-23T16:28:14.000Z",
     "content": "Fortinet on julkaissut korjauksia kriittiseen FortiManager-tuotteen haavoittuvuuteen. Haavoittuvuutta käytetään aktiivisesti hyväksi, joten on suositeltavaa asentaa korjaava päivitys viipymättä ja selvittää onko hyväksikäyttöä jo tapahtunut.",
     "snippet": "Fortinet on julkaissut korjauksia kriittiseen FortiManager-tuotteen haavoittuvuuteen. Haavoittuvuutta käytetään aktiivisesti hyväksi, joten on suositeltavaa asentaa korjaava päivitys viipymättä ja",
@@ -5910,7 +5910,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia Palo Alto Networks Expeditionissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-24?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-palo-alto-networks-expeditionissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-10-10T12:00:25.000Z",
     "content": "Palo Alto Networks on julkaissut kriittisiä haavoittuvuuksia Palo Alto Networks Expedition -siirtotyökalussa.\nHaavoittuvuuden avulla hyökkääjä voi saada haltuun palomuurien järjestelmänvalvojan tilit ja paljastaa arkaluontoisia tietoja, kuten käyttäjänimiä, selväkielisiä salasanoja ja PAN-OS-palomuurien API-avaimia.",
     "snippet": "Palo Alto Networks on julkaissut kriittisiä haavoittuvuuksia Palo Alto Networks Expedition -siirtotyökalussa. Haavoittuvuuden avulla hyökkääjä voi saada haltuun palomuurien järjestelmänvalvojan tilit",
@@ -6043,7 +6043,7 @@
   },
   {
     "title": "CUPS-tulostusjärjestelmän haavoittuvuudet mahdollistavat mielivaltaisen koodin suorittamisen",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-23?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cups-tulostusjarjestelman-haavoittuvuudet-mahdollistavat-mielivaltaisen-koodin-suorittamisen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-09-27T11:38:32.000Z",
     "content": "CUPS-tulostusjärjestelmässä on useita haavoittuvuuksia, jotka voivat johtaa mielivaltaisen koodin suorittamiseen etänä ilman tunnistautumista. Organisaatioiden on suositeltavaa poistaa cups-browsed-palvelu käytöstä ja seurata tulevia päivityksiä.",
     "snippet": "CUPS-tulostusjärjestelmässä on useita haavoittuvuuksia, jotka voivat johtaa mielivaltaisen koodin suorittamiseen etänä ilman tunnistautumista. Organisaatioiden on suositeltavaa poistaa",
@@ -6176,7 +6176,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia VMware vCenter Serverissä",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-22?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-vmware-vcenter-serverissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-09-18T08:24:29.000Z",
     "content": "VMware vCenter Server-ohjelmistosta on löydetty kaksi kriittistä haavoittuvuutta, joita hyväksikäyttämällä hyökkääjän on mahdollista saada itselleen ohjelmistoa pyörittävän palvelimen täysi hallinta. Valmistaja on julkaissut korjaavat päivitykset, jotka on syytä asentaa mahdollisimman pian.",
     "snippet": "VMware vCenter Server-ohjelmistosta on löydetty kaksi kriittistä haavoittuvuutta, joita hyväksikäyttämällä hyökkääjän on mahdollista saada itselleen ohjelmistoa pyörittävän palvelimen täysi hallinta.",
@@ -6195,7 +6195,7 @@
   },
   {
     "title": "Red Hat OpenShift Container Platform 4: kriittisiä haavoittuvuuksia",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-21?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/red-hat-openshift-container-platform-4-kriittisia-haavoittuvuuksia?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-09-17T08:33:44.000Z",
     "content": "Red Hat OpenShiftistä on löydetty kaksi kriittistä haavoittuvuutta. Haavoittuvuudet mahdollistavat mielivaltaisen koodin suorittamisen ja OpenShiftiä suorittavien noodien kaappaamisen. Haavoittuvuuksia vastaan on olemassa rajoituskeinot, jotka on syytä suorittaa viipymättä.",
     "snippet": "Red Hat OpenShiftistä on löydetty kaksi kriittistä haavoittuvuutta. Haavoittuvuudet mahdollistavat mielivaltaisen koodin suorittamisen ja OpenShiftiä suorittavien noodien kaappaamisen.",
@@ -6252,7 +6252,7 @@
   },
   {
     "title": "SonicWall SSLVPN haavoittuvuutta hyväksikäytetään aktiivisesti",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-20?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/sonicwall-sslvpn-haavoittuvuutta-hyvaksikaytetaan-aktiivisesti?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-09-09T12:53:15.000Z",
     "content": "SonicWall SSLVPN -tuotteen haavoittuvuutta CVE-2024-40766 on havaittu hyväksikäytettävän aktiivisesti kiristyshaittaohjelmahyökkäyksissä. Haavoittuvat ohjelmistot tulee päivittää viipymättä ja selvittää onko mahdollista haavoittuvuuden hyväksikäyttöä jo tapahtunut sekä estää mahdollisesti jo vaarantuneiden tunnusten hyväksikäyttö.",
     "snippet": "SonicWall SSLVPN -tuotteen haavoittuvuutta CVE-2024-40766 on havaittu hyväksikäytettävän aktiivisesti kiristyshaittaohjelmahyökkäyksissä. Haavoittuvat ohjelmistot tulee päivittää viipymättä ja",
@@ -6347,7 +6347,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus LiteSpeed Cache WordPress -lisäosassa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-19?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-litespeed-cache-wordpress-lisaosassa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-08-22T07:37:17.000Z",
     "content": "LiteSpeed Cache WordPress -lisäosasta on löydetty kriittinen haavoittuvuus. Haavoittuvuuden hyväksikäyttö mahdollistaa hyökkääjälle pääsyn järjestelmään luomalla uusia käyttäjätunnuksia ilman tunnistautumista.",
     "snippet": "LiteSpeed Cache WordPress -lisäosasta on löydetty kriittinen haavoittuvuus. Haavoittuvuuden hyväksikäyttö mahdollistaa hyökkääjälle pääsyn järjestelmään luomalla uusia käyttäjätunnuksia ilman",
@@ -6575,7 +6575,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus Cisco Secure Email Gatewayssa (ent. IronPort)",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-18?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-cisco-secure-email-gatewayssa-ent-ironport?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-07-18T06:25:33.000Z",
     "content": "Cisco Secure Email Gatewaysta (entinen IronPort) on löytynyt kriittinen haavoittuvuus. Haavoittuvuuden hyväksikäyttö mahdollistaa hyökkääjälle haitallisen koodin suorittamisen laitteen käyttöjärjestelmässä.",
     "snippet": "Cisco Secure Email Gatewaysta (entinen IronPort) on löytynyt kriittinen haavoittuvuus. Haavoittuvuuden hyväksikäyttö mahdollistaa hyökkääjälle haitallisen koodin suorittamisen laitteen",
@@ -6670,7 +6670,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus OpenSSH-ohjelmistossa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-17?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-openssh-ohjelmistossa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-07-01T10:07:39.000Z",
     "content": "OpenSSH-ohjelmistosta löytynyt kriittinen haavoittuvuus mahdollistaa allaolevan järjestelmän täyden haltuunoton etänä ilman tunnistautumista. Haltuunotto on tähän mennessä todennettu glibc-pohjaisilla Linux-järjestelmillä sekä FreeBSD-järjestelmillä. Kyberturvallisuuskeskuksella ei ole tiedossa haavan aktiivista hyväksikäyttöä.",
     "snippet": "OpenSSH-ohjelmistosta löytynyt kriittinen haavoittuvuus mahdollistaa allaolevan järjestelmän täyden haltuunoton etänä ilman tunnistautumista. Haltuunotto on tähän mennessä todennettu glibc-pohjaisilla",
@@ -6803,7 +6803,7 @@
   },
   {
     "title": "Kriittisiä haavoittuvuuksia Adobe FrameMaker Publishing, Adobe Commerce ja Magento alustoissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-16?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittisia-haavoittuvuuksia-adobe-framemaker-publishing-adobe-commerce-ja-magento-alustoissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-06-13T10:26:36.000Z",
     "content": "Adobe on julkaissut kriittisiä tietoturvapäivityksiä Adobe FrameMaker Publishing, Adobe Commerce ja Magento -ohjelmistoihin. Onnistunut hyväksikäyttö voi johtaa mielivaltaisen koodin suorittamiseen, tietoturvasuojauksien ohitukseen ja käyttöoikeuksien laajenemiseen. Jos käytössänne on Adoben FrameMaker Publishing palvelin, Adobe Commerce ja Magento -verkkokauppa-alusta, kehoitamme päivittämään Adobe -ohjelmistojen tietoturvapäivitykset viipymättä.",
     "snippet": "Adobe on julkaissut kriittisiä tietoturvapäivityksiä Adobe FrameMaker Publishing, Adobe Commerce ja Magento -ohjelmistoihin. Onnistunut hyväksikäyttö voi johtaa mielivaltaisen koodin suorittamiseen,",
@@ -6917,7 +6917,7 @@
   },
   {
     "title": "Vakava haavoittuvuus Check Point Quantum Gateway -tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-15?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/vakava-haavoittuvuus-check-point-quantum-gateway-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-05-29T13:46:26.000Z",
     "content": "Check Point Quantum Gateway palomuurituotteissa on löydetty haavoittuvuus, jota on havaittu hyväksikäytettävän rajattuun asiakaskuntaan kohdistuvissa hyökkäysyrityksissä. Valmistaja on julkaissut korjaavan ohjelmistopäivityksen sekä ohjeita päivityksen suorittamiseen. Päivitys tulee ottaa käyttöön viipymättä ja varmistaa ettei onnistuneesta hyväksikäytöstä ole havaintoja. Haavoittuvuudelle on julkinen hyväksikäyttömenetelmä, joten ohjelmistojen päivittäminen tulee priorisoida korkeimmalle mahdolliselle tasolle.",
     "snippet": "Check Point Quantum Gateway palomuurituotteissa on löydetty haavoittuvuus, jota on havaittu hyväksikäytettävän rajattuun asiakaskuntaan kohdistuvissa hyökkäysyrityksissä. Valmistaja on julkaissut",
@@ -7221,7 +7221,7 @@
   },
   {
     "title": "Useita vakavia haavoittuvuuksia Cisco ASA ja FTD-tuotteissa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-14?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/useita-vakavia-haavoittuvuuksia-cisco-asa-ja-ftd-tuotteissa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-04-24T20:05:36.000Z",
     "content": "Cisco Adaptive Security Appliance ja Firepower Threat Defense tuotteissa on havaittu haavoittuvuuksia, joita on käytetty osana valtiollisen toimijan suorittamia kyberhyökkäyksiä. Valmistaja on julkaissut korjaavat ohjelmistopäivitykset sekä ohjeita mahdollisen tietomurron havaitsemiseksi.",
     "snippet": "Cisco Adaptive Security Appliance ja Firepower Threat Defense tuotteissa on havaittu haavoittuvuuksia, joita on käytetty osana valtiollisen toimijan suorittamia kyberhyökkäyksiä. Valmistaja on",
@@ -7316,7 +7316,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus Palo Alton GlobalProtect -tuotteessa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2024-12?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-palo-alton-globalprotect-tuotteessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-04-12T08:26:41.000Z",
     "content": "Palo Alton PAN-OS-järjestelmän GlobalProtect-ominaisuuden haavoittuvuus mahdollistaa järjestelmän täyden haltuunoton etänä ilman tunnistautumista. Valmistaja on julkaissut ensimmäiset korjaavat päivitykset 14.4. Haavoittuvuutta hyväksikäytetään aktiivisesti ja haavoittuvuuden korjaavat päivitykset on syytä suorittaa välittömästi.",
     "snippet": "Palo Alton PAN-OS-järjestelmän GlobalProtect-ominaisuuden haavoittuvuus mahdollistaa järjestelmän täyden haltuunoton etänä ilman tunnistautumista. Valmistaja on julkaissut ensimmäiset korjaavat",
@@ -7487,7 +7487,7 @@
   },
   {
     "title": "Kriittinen haavoittuvuus Linux-jakeluissa XZ Utils -tiedonpakkausohjelmistossa",
-    "link": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/haavoittuvuus-2024-10?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+    "link": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/kriittinen-haavoittuvuus-linux-jakeluissa-xz-utils-tiedonpakkausohjelmistossa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
     "pubDate": "2024-03-29T21:24:32.000Z",
     "content": "Linux-jakeluiden XZ Utils -tiedostonpakkausohjelman 5.6.0 ja 5.6.1 versiot sisältävät haitallista koodia, joka sallii luvattoman pääsyn luoden takaportin järjestelmään. Haitallinen koodi on käytössä useissa Linux-jakeluissa. Valmistaja suosittelee ottamaan käyttöön vanhemman version (5.4.6) XZ Utils -tiedostonpakkausohjelmasta tai poistamaan sen käytöstä kokonaan, sillä korjaavaa ohjelmistopäivitystä ei ole vielä julkaistu.",
     "snippet": "Linux-jakeluiden XZ Utils -tiedostonpakkausohjelman 5.6.0 ja 5.6.1 versiot sisältävät haitallista koodia, joka sallii luvattoman pääsyn luoden takaportin järjestelmään. Haitallinen koodi on käytössä",
