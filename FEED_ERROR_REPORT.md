@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-14T10:15:08.166Z
+**Generated:** 2026-12-15T08:00:29.714Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 33
-- **Fetch timestamp:** 2026-12-14T10:15:08.166Z
+- **Total errors reported:** 41
+- **Fetch timestamp:** 2026-12-15T08:00:29.714Z
 
 ## Errors by Type
 
@@ -24,6 +24,8 @@
   - Request failed with status code 403
 - **Euroopan unioni**
   - Request failed with status code 429
+- **EUscreen**
+  - timeout of 15000ms exceeded
 - **Forum Virium Helsinki**
   - Request failed with status code 403
 - **FragDenStaat**
@@ -54,6 +56,8 @@
   - Request failed with status code 403
 - **Tech and Social Cohesion**
   - Request failed with status code 403
+- **WiNoDa Knowledge Lab**
+  - timeout of 15000ms exceeded
 - **CIVICUS News**
   - Request failed with status code 307
 - **CIVICUS Op-Eds**
@@ -64,7 +68,7 @@
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
-- **Human Rights Watch News**
+- **International Council on Archives (ICA)**
   - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
@@ -72,6 +76,18 @@
   - Request failed with status code 403
 - **European Cultural Parliament**
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
+- **OCCRP Announcements**
+  - timeout of 15000ms exceeded
+- **OCCRP Features**
+  - timeout of 15000ms exceeded
+- **OCCRP**
+  - timeout of 15000ms exceeded
+- **OCCRP Investigations**
+  - timeout of 15000ms exceeded
+- **OCCRP Stories About News**
+  - timeout of 15000ms exceeded
+- **OCCRP Scoops**
+  - timeout of 15000ms exceeded
 - **Software Heritage**
   - unable to get local issuer certificate
 - **UN Women**
@@ -97,7 +113,7 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- Human Rights Watch News
+- International Council on Archives (ICA)
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - UN Women
