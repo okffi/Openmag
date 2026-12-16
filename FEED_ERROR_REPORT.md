@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-15T08:00:29.714Z
+**Generated:** 2026-12-16T04:03:28.375Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 41
-- **Fetch timestamp:** 2026-12-15T08:00:29.714Z
+- **Total errors reported:** 43
+- **Fetch timestamp:** 2026-12-16T04:03:28.375Z
 
 ## Errors by Type
 
@@ -22,9 +22,7 @@
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
-- **Euroopan unioni**
-  - Request failed with status code 429
-- **EUscreen**
+- **FNG Research**
   - timeout of 15000ms exceeded
 - **Forum Virium Helsinki**
   - Request failed with status code 403
@@ -42,6 +40,18 @@
   - timeout of 15000ms exceeded
 - **Suomen Rooman-instituutti**
   - timeout of 15000ms exceeded
+- **Informaatiotutkimus**
+  - timeout of 15000ms exceeded
+- **Kosmopolis**
+  - timeout of 15000ms exceeded
+- **Kulttuuripolitiikan tutkimuksen vuosikirja**
+  - timeout of 15000ms exceeded
+- **Kulttuurintutkimus**
+  - timeout of 15000ms exceeded
+- **Poliittinen talous**
+  - timeout of 15000ms exceeded
+- **Tiedepolitiikka**
+  - timeout of 15000ms exceeded
 - **LIBER Europe**
   - Request failed with status code 403
 - **Mission Economics by Mariana Mazzucato**
@@ -50,14 +60,16 @@
   - Request failed with status code 404
 - **Oikeusministeriö | Tiedotteet ja uutiset**
   - Request failed with status code 429
+- **Pelitutkimuksen vuosikirja**
+  - timeout of 15000ms exceeded
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
+- **Politiikasta**
+  - timeout of 15000ms exceeded
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
   - Request failed with status code 403
 - **Tech and Social Cohesion**
   - Request failed with status code 403
-- **WiNoDa Knowledge Lab**
-  - timeout of 15000ms exceeded
 - **CIVICUS News**
   - Request failed with status code 307
 - **CIVICUS Op-Eds**
@@ -76,20 +88,12 @@
   - Request failed with status code 403
 - **European Cultural Parliament**
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
-- **OCCRP Announcements**
-  - timeout of 15000ms exceeded
-- **OCCRP Features**
-  - timeout of 15000ms exceeded
-- **OCCRP**
-  - timeout of 15000ms exceeded
-- **OCCRP Investigations**
-  - timeout of 15000ms exceeded
-- **OCCRP Stories About News**
-  - timeout of 15000ms exceeded
-- **OCCRP Scoops**
+- **Suomen muinaismuistoyhdistys**
   - timeout of 15000ms exceeded
 - **Software Heritage**
   - unable to get local issuer certificate
+- **Tiedonjulkistamisen neuvottelukunta**
+  - timeout of 15000ms exceeded
 - **UN Women**
   - Request failed with status code 403
 
