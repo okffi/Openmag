@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-17T03:31:05.571Z
+**Generated:** 2026-12-17T11:16:08.201Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
 - **Total errors reported:** 33
-- **Fetch timestamp:** 2026-12-17T03:31:05.571Z
+- **Fetch timestamp:** 2026-12-17T11:16:08.201Z
 
 ## Errors by Type
 
@@ -16,8 +16,8 @@
   - Request failed with status code 403
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
-- **Smithsonian Cultural Rescue Initiative**
-  - Request failed with status code 520
+- **Defend Democracy**
+  - Hostname/IP does not match certificate's altnames: Host: defenddemocracy.eu. is not in the cert's al
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **eOppimiskeskus**
@@ -64,8 +64,8 @@
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
-- **International Council on Archives (ICA)**
-  - Request failed with status code 403
+- **University of Helsinki**
+  - Request failed with status code 503
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
 - **Kansalliskirjasto**
@@ -97,7 +97,6 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- International Council on Archives (ICA)
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - UN Women
@@ -105,6 +104,7 @@
 ## 🔒 SSL Certificate Issues
 **Action:** May resolve automatically; monitor
 
+- Defend Democracy
 - European Cultural Parliament
 - Software Heritage
 
