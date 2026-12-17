@@ -1,29 +1,33 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-17T11:16:08.201Z
+**Generated:** 2026-12-17T17:27:16.408Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 33
-- **Fetch timestamp:** 2026-12-17T11:16:08.201Z
+- **Total errors reported:** 37
+- **Fetch timestamp:** 2026-12-17T17:27:16.408Z
 
 ## Errors by Type
 
 ### RSS
 
+- **Global Voices Advox**
+  - timeout of 15000ms exceeded
 - **AI Now Institute**
   - Request failed with status code 403
 - **Communications of the ACM**
   - Request failed with status code 403
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
-- **Defend Democracy**
-  - Hostname/IP does not match certificate's altnames: Host: defenddemocracy.eu. is not in the cert's al
+- **dh+lib**
+  - connect ECONNREFUSED 45.55.81.11:443
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **eOppimiskeskus**
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
+- **CCC Event Blog**
+  - Request failed with status code 502
 - **Forum Virium Helsinki**
   - Request failed with status code 403
 - **FragDenStaat**
@@ -65,7 +69,11 @@
 - **Global Solutions Initiative**
   - Request failed with status code 403
 - **University of Helsinki**
-  - Request failed with status code 503
+  - Request failed with status code 404
+- **Human Rights Watch News**
+  - Request failed with status code 403
+- **International Council on Archives (ICA)**
+  - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
 - **Kansalliskirjasto**
@@ -97,6 +105,8 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
+- Human Rights Watch News
+- International Council on Archives (ICA)
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - UN Women
@@ -104,7 +114,6 @@
 ## 🔒 SSL Certificate Issues
 **Action:** May resolve automatically; monitor
 
-- Defend Democracy
 - European Cultural Parliament
 - Software Heritage
 
