@@ -1,25 +1,27 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-18T08:41:10.126Z
+**Generated:** 2026-12-18T16:05:35.608Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 47
-- **Fetch timestamp:** 2026-12-18T08:41:10.126Z
+- **Total errors reported:** 50
+- **Fetch timestamp:** 2026-12-18T16:05:35.608Z
 
 ## Errors by Type
 
 ### RSS
 
+- **Global Voices Advox**
+  - timeout of 15000ms exceeded
 - **AI Now Institute**
   - Request failed with status code 403
 - **Communications of the ACM**
   - Request failed with status code 403
-- **Center for Internet and Society**
-  - timeout of 15000ms exceeded
-- **Centre Internet et Société**
-  - timeout of 15000ms exceeded
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
+- **Smithsonian Cultural Rescue Initiative**
+  - Request failed with status code 520
+- **dh+lib**
+  - timeout of 15000ms exceeded
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **eOppimiskeskus**
@@ -66,6 +68,8 @@
   - Request failed with status code 404
 - **Oikeusministeriö | Tiedotteet ja uutiset**
   - Request failed with status code 429
+- **Open Knowledge Sweden**
+  - timeout of 15000ms exceeded
 - **Pelitutkimuksen vuosikirja**
   - timeout of 15000ms exceeded
 - **Public Policy Archives — Association of Research Libraries**
@@ -77,7 +81,7 @@
 - **Tech and Social Cohesion**
   - Request failed with status code 403
 - **Villa Karo**
-  - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
+  - Request failed with status code 404
 - **CIVICUS News**
   - Request failed with status code 307
 - **CIVICUS Op-Eds**
@@ -90,6 +94,8 @@
   - Request failed with status code 403
 - **University of Helsinki**
   - Request failed with status code 404
+- **International Council on Archives (ICA)**
+  - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
 - **Kansalliskirjasto**
@@ -125,6 +131,7 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
+- International Council on Archives (ICA)
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - UN Women
