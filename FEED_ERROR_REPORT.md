@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-20T22:44:01.631Z
+**Generated:** 2026-12-21T02:29:48.096Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
 - **Total errors reported:** 36
-- **Fetch timestamp:** 2026-12-20T22:44:01.631Z
+- **Fetch timestamp:** 2026-12-21T02:29:48.096Z
 
 ## Errors by Type
 
@@ -22,8 +22,6 @@
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
-- **Euroopan unioni**
-  - Request failed with status code 429
 - **Forum Virium Helsinki**
   - Request failed with status code 403
   - Request failed with status code 403
@@ -71,6 +69,8 @@
   - Request failed with status code 403
 - **University of Helsinki**
   - Request failed with status code 404
+- **International Council on Archives (ICA)**
+  - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
 - **Kansalliskirjasto**
@@ -102,6 +102,7 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
+- International Council on Archives (ICA)
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - UN Women
