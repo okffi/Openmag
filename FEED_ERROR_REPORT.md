@@ -1,208 +1,89 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-21T20:34:00.250Z
+**Generated:** 2026-12-22T02:56:33.928Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 99
-- **Fetch timestamp:** 2026-12-21T20:34:00.250Z
+- **Total errors reported:** 39
+- **Fetch timestamp:** 2026-12-22T02:56:33.928Z
 
 ## Errors by Type
 
 ### RSS
 
-- **Investigations – ACDC**
-  - timeout of 15000ms exceeded
-- **Global Voices Advox**
-  - timeout of 15000ms exceeded
 - **AI Now Institute**
   - Request failed with status code 403
 - **Communications of the ACM**
   - Request failed with status code 403
-- **Centrum Balticum**
-  - Request failed with status code 415
-- **CODATA**
-  - Request failed with status code 415
+- **CoP CC on Participatory and Deliberative Democracy**
+  - Request failed with status code 503
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
-- **European Cultural Foundation**
-  - Request failed with status code 415
-- **Smithsonian Cultural Rescue Initiative**
-  - Request failed with status code 520
-- **Culture Action Europe News**
-  - Request failed with status code 415
-- **Datafied Life Collaboratory**
-  - Request failed with status code 415
 - **ACM**
   - Digital Government: Research and Practice: Request failed with status code 403
   - Journal on Computing and Cultural Heritage: Request failed with status code 403
-- **Docomomo Suomi Finland ry**
-  - Request failed with status code 415
 - **Endangered Archives Programme**
   - Feed response is empty or not text
-- **Effekt**
-  - Request failed with status code 415
-- **ELKA**
-  - Request failed with status code 415
-- **Centre for Research on Energy and Clean Air**
-  - Request failed with status code 415
 - **eOppimiskeskus**
+  - Request failed with status code 403
+- **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
 - **Euroopan unioni**
   - Request failed with status code 429
-- **EUvsDisinfo**
-  - Request failed with status code 403
-- **Fingo**
-  -  
-- **Finnish Cultural Institute for the Benelux**
-  - timeout of 15000ms exceeded
-- **Suomen Benelux-instituutti**
-  - timeout of 15000ms exceeded
-- **European Centre for the Safeguarding of Living Heritage**
-  - socket hang up
 - **Forum Virium Helsinki**
   - Request failed with status code 403
   - Request failed with status code 403
-- **The Foreign Policy Centre**
-  - Request failed with status code 415
-- **Future Law Lab**
-  - socket hang up
-- **Green European Foundation**
-  - timeout of 15000ms exceeded
+- **FragDenStaat**
+  - read ECONNRESET
 - **Global Investigative Journalism Network**
+  - Request failed with status code 403
+- **Growing the Commons**
   - Request failed with status code 403
 - **European Heritage Tribune**
   - getaddrinfo ENOTFOUND heritagetribune.eu
-- **UNESCO | Intangible Cultural Heritage**
-  - read ECONNRESET
-- **ICOM Finland**
-  - timeout of 15000ms exceeded
-- **information labs**
-  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
-- **Suomen kulttuuri- ja tiedeinstituutit**
-  - timeout of 15000ms exceeded
-- **Internet Archive Switzerland**
-  - timeout of 15000ms exceeded
 - **Internet Governance Forum (IGF)**
   - Request failed with status code 403
 - **The Finnish Institute in Rome**
   - timeout of 15000ms exceeded
 - **Suomen Rooman-instituutti**
   - timeout of 15000ms exceeded
-- **Knowledge Rights 21**
-  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
-- **Kuvasto**
-  - timeout of 15000ms exceeded
-- **Taide- ja kulttuurivirasto**
-  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
 - **LIBER Europe**
   - Request failed with status code 403
-- **Luovat ry**
-  - timeout of 15000ms exceeded
-- **Museoliitto**
-  - Request failed with status code 415
+- **Mission Economics by Mariana Mazzucato**
+  - Request failed with status code 403
 - **University of Copenhagen**
   - Request failed with status code 404
-- **Next Generation Internet**
-  - timeout of 15000ms exceeded
 - **Oikeusministeriö | Tiedotteet ja uutiset**
   - Request failed with status code 429
-- **Open Knowledge Sweden**
-  - timeout of 15000ms exceeded
-- **OpenForum Europe**
-  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
-- **Open Technology Research**
-  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
-- **Pedaali**
-  - Request failed with status code 415
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
   - Request failed with status code 403
-- **Rauhankasvatusinstituutti**
-  - Request failed with status code 415
-- **Suomen kirjastoseura**
-  - Request failed with status code 415
-- **Kirjastolehti**
-  - Request failed with status code 415
-- **UN Women**
-  -  
+- **Tech and Social Cohesion**
   - Request failed with status code 403
-- **V2_ Lab for the Unstable Media**
-  - socket hang up
 - **Villa Karo**
   - Request failed with status code 404
-- **Wikimedia Sverige**
-  - Request failed with status code 415
-- **Cooperazione Internazionale Sud Sud**
-  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
 - **CIVICUS News**
   - Request failed with status code 307
 - **CIVICUS Op-Eds**
   - Request failed with status code 307
-- **Colonial Collections**
-  - Request failed with status code 415
-- **Consortium Koloniale Collecties**
-  - Request failed with status code 415
-- **CREATe**
-  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
 - **Digime**
   - Request failed with status code 403
 - **Digital meets Culture**
   - timeout of 15000ms exceeded
-- **Dittmar & Indrenius Attorneys Ltd.**
-  -  
-- **Eurooppalainen Suomi**
-  - Request failed with status code 415
-- **Europa Nostra | News**
-  - socket hang up
 - **European Heritage Hub**
   - Request failed with status code 403
-- **Finnish Institute in the Middle East**
-  - Request failed with status code 415
-- **Suomen Lähi-idän instituutti**
-  - Request failed with status code 415
 - **Global Solutions Initiative**
   - Request failed with status code 403
 - **University of Helsinki**
   - Request failed with status code 404
-- **UNESCO Chair on Intangible Cultural Heritage (ICH) in Public and Global Governance**
-  - Request failed with status code 415
-- **International Committee of the Red Cross**
-  - Request failed with status code 403
-- **International Federation of Library Associations and Institutions (IFLA)**
-  - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
-- **Internet Archive Europe**
-  - Request failed with status code 415
-- **JOKES**
-  - Request failed with status code 415
 - **Kansalliskirjasto**
   - Request failed with status code 403
-- **Kaospilot**
-  - Request failed with status code 415
 - **European Cultural Parliament**
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
-- **MuseumNext**
-  - Feed not recognized as RSS 1 or 2. (HTTP 202, content type: text/html, first element: html)
-- **Svenska litteratursällskapet i Finland**
-  -  
-- **Sveriges Museer**
-  - Request failed with status code 415
-- **Tjekdet**
-  - socket hang up
-- **Tutkivan journalismin yhdistys –tutkiva.fi**
-  - Request failed with status code 415
-- **Tulevaisuuden tutkimuksen seura ry**
-  - Request failed with status code 415
-- **OCHA**
-  - Feed response is empty or not text
-- **YK-nuoret**
-  - Request failed with status code 415
-- **Ykspilkkuviis.fi**
-  - Request failed with status code 415
-- **Nexa Center for Internet & Society**
-  - timeout of 15000ms exceeded
+- **UN Women**
+  - Request failed with status code 403
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
@@ -212,21 +93,22 @@
 - Cultural Protection Fund | British Council
 - ACM
 - eOppimiskeskus
-- EUvsDisinfo
+- EU AI Industrial Policy Monitor
 - Forum Virium Helsinki
 - Global Investigative Journalism Network
+- Growing the Commons
 - Internet Governance Forum (IGF)
 - LIBER Europe
+- Mission Economics by Mariana Mazzucato
 - Public Policy Archives — Association of Research Libraries
 - Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)
-- UN Women
+- Tech and Social Cohesion
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- International Committee of the Red Cross
-- International Federation of Library Associations and Institutions (IFLA)
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
+- UN Women
 
 ## 🔒 SSL Certificate Issues
 **Action:** May resolve automatically; monitor
