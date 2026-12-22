@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-22T10:39:52.351Z
+**Generated:** 2026-12-22T18:12:20.777Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
 - **Total errors reported:** 39
-- **Fetch timestamp:** 2026-12-22T10:39:52.351Z
+- **Fetch timestamp:** 2026-12-22T18:12:20.777Z
 
 ## Errors by Type
 
@@ -15,20 +15,19 @@
 - **Communications of the ACM**
   - Request failed with status code 403
 - **CoP CC on Participatory and Deliberative Democracy**
-  - Request failed with status code 503
+  - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
-- **ACM**
-  - Digital Government: Research and Practice: Request failed with status code 403
-  - Journal on Computing and Cultural Heritage: Request failed with status code 403
+- **Smithsonian Cultural Rescue Initiative**
+  - Request failed with status code 520
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **eOppimiskeskus**
   - Request failed with status code 403
-- **EU Space Policy**
-  - Request failed with status code 429
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
+- **Euroopan unioni**
+  - Request failed with status code 429
 - **Forum Virium Helsinki**
   - Request failed with status code 403
   - Request failed with status code 403
@@ -76,6 +75,8 @@
   - Request failed with status code 403
 - **University of Helsinki**
   - Request failed with status code 404
+- **International Council on Archives (ICA)**
+  - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
 - **Kansalliskirjasto**
@@ -91,7 +92,6 @@
 - AI Now Institute
 - Communications of the ACM
 - Cultural Protection Fund | British Council
-- ACM
 - eOppimiskeskus
 - EU AI Industrial Policy Monitor
 - Forum Virium Helsinki
@@ -106,6 +106,7 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
+- International Council on Archives (ICA)
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - UN Women
