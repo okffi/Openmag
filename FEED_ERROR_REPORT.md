@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-22T02:56:33.928Z
+**Generated:** 2026-12-22T10:39:52.351Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
 - **Total errors reported:** 39
-- **Fetch timestamp:** 2026-12-22T02:56:33.928Z
+- **Fetch timestamp:** 2026-12-22T10:39:52.351Z
 
 ## Errors by Type
 
@@ -25,10 +25,10 @@
   - Feed response is empty or not text
 - **eOppimiskeskus**
   - Request failed with status code 403
+- **EU Space Policy**
+  - Request failed with status code 429
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
-- **Euroopan unioni**
-  - Request failed with status code 429
 - **Forum Virium Helsinki**
   - Request failed with status code 403
   - Request failed with status code 403
