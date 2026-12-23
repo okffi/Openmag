@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-23T19:18:40.248Z
+**Generated:** 2026-12-23T23:58:07.072Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 40
-- **Fetch timestamp:** 2026-12-23T19:18:40.248Z
+- **Total errors reported:** 41
+- **Fetch timestamp:** 2026-12-23T23:58:07.072Z
 
 ## Errors by Type
 
@@ -20,8 +20,6 @@
   - Request failed with status code 403
 - **Endangered Archives Programme**
   - Feed response is empty or not text
-- **Effekt**
-  - timeout of 15000ms exceeded
 - **eOppimiskeskus**
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
@@ -49,6 +47,8 @@
   - Request failed with status code 403
 - **University of Copenhagen**
   - Request failed with status code 404
+- **Next Generation Internet**
+  - timeout of 15000ms exceeded
 - **Oikeusministeriö | Tiedotteet ja uutiset**
   - Request failed with status code 429
 - **Public Policy Archives — Association of Research Libraries**
@@ -57,6 +57,8 @@
   - Request failed with status code 403
 - **Tech and Social Cohesion**
   - Request failed with status code 403
+- **Blue Shield National Committee News**
+  -  
 - **Villa Karo**
   - Request failed with status code 404
 - **CIVICUS News**
