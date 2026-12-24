@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-24T06:31:36.130Z
+**Generated:** 2026-12-24T15:08:11.307Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 38
-- **Fetch timestamp:** 2026-12-24T06:31:36.130Z
+- **Total errors reported:** 41
+- **Fetch timestamp:** 2026-12-24T15:08:11.307Z
 
 ## Errors by Type
 
@@ -18,6 +18,8 @@
   - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
+- **dh+lib**
+  - timeout of 15000ms exceeded
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **eOppimiskeskus**
@@ -75,10 +77,14 @@
   - Request failed with status code 403
 - **Kansalliskirjasto**
   - Request failed with status code 403
+- **Kielipankki**
+  - timeout of 15000ms exceeded
 - **European Cultural Parliament**
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
 - **Technology – POLITICO**
   - Request failed with status code 403
+- **Software Heritage**
+  - unable to get local issuer certificate
 - **Tiedonjulkistamisen neuvottelukunta**
   - certificate has expired
 - **UN Women**
@@ -113,6 +119,7 @@
 **Action:** May resolve automatically; monitor
 
 - European Cultural Parliament
+- Software Heritage
 - Tiedonjulkistamisen neuvottelukunta
 
 ---
