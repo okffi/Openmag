@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-24T20:54:10.799Z
+**Generated:** 2026-12-25T01:38:03.219Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 41
-- **Fetch timestamp:** 2026-12-24T20:54:10.799Z
+- **Total errors reported:** 40
+- **Fetch timestamp:** 2026-12-25T01:38:03.219Z
 
 ## Errors by Type
 
@@ -75,8 +75,6 @@
   - Request failed with status code 403
 - **University of Helsinki**
   - Request failed with status code 404
-- **Human Rights Watch News**
-  - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
 - **Kansalliskirjasto**
@@ -110,7 +108,6 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- Human Rights Watch News
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - Technology – POLITICO
