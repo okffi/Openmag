@@ -1,15 +1,17 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-25T01:38:03.219Z
+**Generated:** 2026-12-25T09:20:37.922Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 40
-- **Fetch timestamp:** 2026-12-25T01:38:03.219Z
+- **Total errors reported:** 41
+- **Fetch timestamp:** 2026-12-25T09:20:37.922Z
 
 ## Errors by Type
 
 ### RSS
 
+- **Global Voices Advox**
+  - timeout of 15000ms exceeded
 - **AI Now Institute**
   - Request failed with status code 403
 - **Communications of the ACM**
@@ -18,16 +20,12 @@
   - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
 - **Cultural Protection Fund | British Council**
   - Request failed with status code 403
-- **dh+lib**
-  - timeout of 15000ms exceeded
 - **Endangered Archives Programme**
   - Feed response is empty or not text
 - **eOppimiskeskus**
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
-- **Euroopan unioni**
-  - Request failed with status code 429
 - **Forum Virium Helsinki**
   - Request failed with status code 403
   - Request failed with status code 403
@@ -45,6 +43,8 @@
   - timeout of 15000ms exceeded
 - **Suomen Rooman-instituutti**
   - timeout of 15000ms exceeded
+- **JSN**
+  - Request failed with status code 502
 - **LIBER Europe**
   - Request failed with status code 403
 - **Mission Economics by Mariana Mazzucato**
@@ -83,6 +83,8 @@
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
 - **Technology – POLITICO**
   - Request failed with status code 403
+- **Software Heritage**
+  - unable to get local issuer certificate
 - **Tiedonjulkistamisen neuvottelukunta**
   - certificate has expired
 - **UN Women**
@@ -117,6 +119,7 @@
 **Action:** May resolve automatically; monitor
 
 - European Cultural Parliament
+- Software Heritage
 - Tiedonjulkistamisen neuvottelukunta
 
 ---
