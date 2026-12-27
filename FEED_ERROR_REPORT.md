@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-27T15:37:46.494Z
+**Generated:** 2026-12-27T20:55:45.511Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 40
-- **Fetch timestamp:** 2026-12-27T15:37:46.494Z
+- **Total errors reported:** 39
+- **Fetch timestamp:** 2026-12-27T20:55:45.511Z
 
 ## Errors by Type
 
@@ -20,6 +20,8 @@
   - Request failed with status code 403
 - **Endangered Archives Programme**
   - Feed response is empty or not text
+- **ELKA**
+  - Request failed with status code 509
 - **eOppimiskeskus**
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
@@ -45,8 +47,6 @@
   - Request failed with status code 403
 - **Mission Economics by Mariana Mazzucato**
   - Request failed with status code 403
-- **Global Network of Internet and Society Centers NoC**
-  - timeout of 15000ms exceeded
 - **University of Copenhagen**
   - Request failed with status code 404
 - **Oikeusministeriö | Tiedotteet ja uutiset**
@@ -73,8 +73,6 @@
   - Request failed with status code 403
 - **University of Helsinki**
   - Request failed with status code 404
-- **International Council on Archives (ICA)**
-  - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
 - **Kansalliskirjasto**
@@ -108,7 +106,6 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- International Council on Archives (ICA)
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - Technology – POLITICO
