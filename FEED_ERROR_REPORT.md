@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-26T21:09:31.483Z
+**Generated:** 2026-12-27T01:07:33.362Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
 - **Total errors reported:** 39
-- **Fetch timestamp:** 2026-12-26T21:09:31.483Z
+- **Fetch timestamp:** 2026-12-27T01:07:33.362Z
 
 ## Errors by Type
 
