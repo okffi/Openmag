@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-27T20:55:45.511Z
+**Generated:** 2026-12-28T01:30:52.590Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 39
-- **Fetch timestamp:** 2026-12-27T20:55:45.511Z
+- **Total errors reported:** 42
+- **Fetch timestamp:** 2026-12-28T01:30:52.590Z
 
 ## Errors by Type
 
@@ -26,6 +26,8 @@
   - Request failed with status code 403
 - **EU AI Industrial Policy Monitor**
   - Request failed with status code 403
+- **Euroopan unioni**
+  - Request failed with status code 429
 - **Forum Virium Helsinki**
   - Request failed with status code 403
   - Request failed with status code 403
@@ -75,12 +77,16 @@
   - Request failed with status code 404
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
+- **Internet Society**
+  - timeout of 15000ms exceeded
 - **Kansalliskirjasto**
   - Request failed with status code 403
 - **European Cultural Parliament**
   - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
 - **Technology – POLITICO**
   - Request failed with status code 403
+- **Software Heritage**
+  - unable to get local issuer certificate
 - **Tiedonjulkistamisen neuvottelukunta**
   - certificate has expired
 - **UN Women**
@@ -115,6 +121,7 @@
 **Action:** May resolve automatically; monitor
 
 - European Cultural Parliament
+- Software Heritage
 - Tiedonjulkistamisen neuvottelukunta
 
 ---
