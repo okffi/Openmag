@@ -1,6 +1,136 @@
 {
   "__meta": {
-    "last_updated": "28.12.2026 klo 11.56.36"
+    "last_updated": "28.12.2026 klo 22.53.41"
+  },
+  "bundle:EUR-EN-1c61d663": {
+    "file": "bundle_4555522d454e2d3163363164363633.json",
+    "count": 60,
+    "category": "Democracy + Society",
+    "description": "European Union | Featured news",
+    "lang": "fi",
+    "scope": "Europe",
+    "name": "Euroopan unioni",
+    "websiteUrl": "https://european-union.europa.eu/index_fi",
+    "variants": [
+      {
+        "id": "EUR-FI-384041bc",
+        "name": "Euroopan unioni",
+        "lang": "fi",
+        "scope": "Europe",
+        "category": "Democracy + Society",
+        "websiteUrl": "https://european-union.europa.eu/index_fi",
+        "original": false,
+        "count": 30
+      },
+      {
+        "id": "EUR-EN-1c61d663",
+        "name": "European Union",
+        "lang": "en",
+        "scope": "Europe",
+        "category": "Democracy + Society",
+        "websiteUrl": "https://european-union.europa.eu",
+        "original": true,
+        "count": 30
+      }
+    ]
+  },
+  "bundle:OIK-FI-c5935340": {
+    "file": "bundle_4f494b2d46492d6335393335333430.json",
+    "count": 40,
+    "category": "Democracy + Society",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Oikeusministeriö | Tiedotteet ja uutiset",
+    "websiteUrl": "https://oikeusministerio.fi/etusivu",
+    "variants": [
+      {
+        "id": "OIK-FI-c5935340",
+        "name": "Oikeusministeriö | Tiedotteet ja uutiset",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Democracy + Society",
+        "websiteUrl": "https://oikeusministerio.fi/etusivu",
+        "original": true,
+        "count": 20
+      },
+      {
+        "id": "MIN-EN-2c15dc2a",
+        "name": "Ministry of Justice | Finland | News",
+        "lang": "en",
+        "scope": "Finland",
+        "category": "Democracy + Society",
+        "websiteUrl": "https://oikeusministerio.fi/en/frontpage",
+        "original": false,
+        "count": 20
+      }
+    ]
+  },
+  "bundle:AVA-FI-7a5afeba": {
+    "file": "bundle_4156412d46492d3761356166656261.json",
+    "count": 10,
+    "category": "Culture + Creative work",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Avate Audiovisuaalisen alan tekijät ry",
+    "websiteUrl": "https://avate.fi",
+    "variants": [
+      {
+        "id": "AVA-FI-7a5afeba",
+        "name": "Avate Audiovisuaalisen alan tekijät ry",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Culture + Creative work",
+        "websiteUrl": "https://avate.fi",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:UNW-FI-bd2e618d": {
+    "file": "bundle_554e572d46492d6264326536313864.json",
+    "count": 12,
+    "category": "World Affairs",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "UN Women",
+    "websiteUrl": "https://unwomen.fi/kategoria/uutiset/",
+    "variants": [
+      {
+        "id": "UNW-FI-bd2e618d",
+        "name": "UN Women",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "World Affairs",
+        "websiteUrl": "https://unwomen.fi/kategoria/uutiset/",
+        "original": true,
+        "count": 12
+      }
+    ]
+  },
+  "bundle:AIF-FI-9c5f2dbe": {
+    "file": "bundle_4149462d46492d3963356632646265.json",
+    "count": 10,
+    "category": "Data + Technology",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "AI Finland",
+    "websiteUrl": "https://aifinland.fi/",
+    "variants": [
+      {
+        "id": "AIF-FI-9c5f2dbe",
+        "name": "AI Finland",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Data + Technology",
+        "websiteUrl": "https://aifinland.fi/",
+        "original": true,
+        "count": 10
+      }
+    ]
   },
   "bundle:INV-EN-c08641a6": {
     "file": "bundle_494e562d454e2d6330383634316136.json",
@@ -46,28 +176,6 @@
       }
     ]
   },
-  "bundle:AIF-FI-9c5f2dbe": {
-    "file": "bundle_4149462d46492d3963356632646265.json",
-    "count": 10,
-    "category": "Data + Technology",
-    "description": "",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "AI Finland",
-    "websiteUrl": "https://aifinland.fi/",
-    "variants": [
-      {
-        "id": "AIF-FI-9c5f2dbe",
-        "name": "AI Finland",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Data + Technology",
-        "websiteUrl": "https://aifinland.fi/",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:AIR-EN-ba693fd7": {
     "file": "bundle_4149522d454e2d6261363933666437.json",
     "count": 20,
@@ -90,38 +198,6 @@
       }
     ]
   },
-  "bundle:ALG-DA-9e4475fc": {
-    "file": "bundle_414c472d44412d3965343437356663.json",
-    "count": 20,
-    "category": "Digital policy + Rights",
-    "description": "The ADD Project",
-    "lang": "en",
-    "scope": "Denmark",
-    "name": "Algorithms, data & democracy",
-    "websiteUrl": "https://algorithms.dk/",
-    "variants": [
-      {
-        "id": "ALG-EN-8fe3b926",
-        "name": "Algorithms, data & democracy",
-        "lang": "en",
-        "scope": "Denmark",
-        "category": "Digital policy + Rights",
-        "websiteUrl": "https://algorithms.dk/",
-        "original": false,
-        "count": 10
-      },
-      {
-        "id": "ALG-DA-9e4475fc",
-        "name": "Algoritmer, Data og Demokrati",
-        "lang": "da",
-        "scope": "Denmark",
-        "category": "Digital policy + Rights",
-        "websiteUrl": "https://algoritmer.org/",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:ALG-EN-9f5277d4": {
     "file": "bundle_414c472d454e2d3966353237376434.json",
     "count": 10,
@@ -140,6 +216,38 @@
         "category": "Digital policy + Rights",
         "websiteUrl": "https://algorithmwatch.org",
         "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:ALG-DA-9e4475fc": {
+    "file": "bundle_414c472d44412d3965343437356663.json",
+    "count": 20,
+    "category": "Digital policy + Rights",
+    "description": "Endnu en add Sites-side",
+    "lang": "da",
+    "scope": "Denmark",
+    "name": "Algoritmer, Data og Demokrati",
+    "websiteUrl": "https://algoritmer.org/",
+    "variants": [
+      {
+        "id": "ALG-DA-9e4475fc",
+        "name": "Algoritmer, Data og Demokrati",
+        "lang": "da",
+        "scope": "Denmark",
+        "category": "Digital policy + Rights",
+        "websiteUrl": "https://algoritmer.org/",
+        "original": true,
+        "count": 10
+      },
+      {
+        "id": "ALG-EN-8fe3b926",
+        "name": "Algorithms, data & democracy",
+        "lang": "en",
+        "scope": "Denmark",
+        "category": "Digital policy + Rights",
+        "websiteUrl": "https://algorithms.dk/",
+        "original": false,
         "count": 10
       }
     ]
@@ -648,28 +756,6 @@
       }
     ]
   },
-  "bundle:CEN-FR-a59a790f": {
-    "file": "bundle_43454e2d46522d6135396137393066.json",
-    "count": 10,
-    "category": "Digital policy + Rights",
-    "description": "Le CIS est un centre de recherche du CNRS",
-    "lang": "fr",
-    "scope": "France",
-    "name": "Centre Internet et Société",
-    "websiteUrl": "https://cis.cnrs.fr/",
-    "variants": [
-      {
-        "id": "CEN-FR-a59a790f",
-        "name": "Centre Internet et Société",
-        "lang": "fr",
-        "scope": "France",
-        "category": "Digital policy + Rights",
-        "websiteUrl": "https://cis.cnrs.fr/",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:EUR-EN-820a3a5a": {
     "file": "bundle_4555522d454e2d3832306133613561.json",
     "count": 30,
@@ -1132,28 +1218,6 @@
       }
     ]
   },
-  "bundle:DHL-EN-80b243b9": {
-    "file": "bundle_44484c2d454e2d3830623234336239.json",
-    "count": 11,
-    "category": "Cultural heritage",
-    "description": "where the digital humanities and librarianship meet",
-    "lang": "en",
-    "scope": "United States",
-    "name": "dh+lib",
-    "websiteUrl": "https://dhandlib.org",
-    "variants": [
-      {
-        "id": "DHL-EN-80b243b9",
-        "name": "dh+lib",
-        "lang": "en",
-        "scope": "United States",
-        "category": "Cultural heritage",
-        "websiteUrl": "https://dhandlib.org",
-        "original": true,
-        "count": 11
-      }
-    ]
-  },
   "bundle:DHN-EN-328070fd": {
     "file": "bundle_44484e2d454e2d3332383037306664.json",
     "count": 10,
@@ -1239,6 +1303,50 @@
         "websiteUrl": "https://disconnect.blog/",
         "original": true,
         "count": 15
+      }
+    ]
+  },
+  "bundle:ACM-XX-5cd5d444": {
+    "file": "bundle_41434d2d58582d3563643564343434.json",
+    "count": 7,
+    "category": "Democracy + Society",
+    "description": "Table of Contents for Digital Government: Research and Practice. List of articles from both the latest and ahead of print issues.",
+    "lang": "en",
+    "scope": "United States",
+    "name": "ACM: Digital Government: Research and Practice",
+    "websiteUrl": "https://dl.acm.org/loi/dgov?af=R",
+    "variants": [
+      {
+        "id": "ACM-XX-5cd5d444",
+        "name": "ACM: Digital Government: Research and Practice",
+        "lang": "en",
+        "scope": "United States",
+        "category": "Democracy + Society",
+        "websiteUrl": "https://dl.acm.org/loi/dgov?af=R",
+        "original": true,
+        "count": 7
+      }
+    ]
+  },
+  "bundle:ACM-XX-b3600cba": {
+    "file": "bundle_41434d2d58582d6233363030636261.json",
+    "count": 18,
+    "category": "Cultural heritage",
+    "description": "Table of Contents for Journal on Computing and Cultural Heritage . List of articles from both the latest and ahead of print issues.",
+    "lang": "en",
+    "scope": "United States",
+    "name": "ACM: Journal on Computing and Cultural Heritage",
+    "websiteUrl": "https://dl.acm.org/loi/jocch?af=R",
+    "variants": [
+      {
+        "id": "ACM-XX-b3600cba",
+        "name": "ACM: Journal on Computing and Cultural Heritage",
+        "lang": "en",
+        "scope": "United States",
+        "category": "Cultural heritage",
+        "websiteUrl": "https://dl.acm.org/loi/jocch?af=R",
+        "original": true,
+        "count": 18
       }
     ]
   },
@@ -1459,38 +1567,6 @@
         "websiteUrl": "https://eu-space.europa.eu/",
         "original": true,
         "count": 10
-      }
-    ]
-  },
-  "bundle:EUR-EN-1c61d663": {
-    "file": "bundle_4555522d454e2d3163363164363633.json",
-    "count": 60,
-    "category": "Democracy + Society",
-    "description": "European Union | Featured news",
-    "lang": "en",
-    "scope": "Europe",
-    "name": "European Union",
-    "websiteUrl": "https://european-union.europa.eu",
-    "variants": [
-      {
-        "id": "EUR-EN-1c61d663",
-        "name": "European Union",
-        "lang": "en",
-        "scope": "Europe",
-        "category": "Democracy + Society",
-        "websiteUrl": "https://european-union.europa.eu",
-        "original": true,
-        "count": 30
-      },
-      {
-        "id": "EUR-FI-384041bc",
-        "name": "Euroopan unioni",
-        "lang": "fi",
-        "scope": "Europe",
-        "category": "Democracy + Society",
-        "websiteUrl": "https://european-union.europa.eu/index_fi",
-        "original": false,
-        "count": 30
       }
     ]
   },
@@ -1762,38 +1838,6 @@
         "category": "Culture + Creative work",
         "websiteUrl": "https://finlandsinstitutet.se/fi/",
         "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:FIN-EN-66a5f575": {
-    "file": "bundle_46494e2d454e2d3636613566353735.json",
-    "count": 20,
-    "category": "Culture + Creative work",
-    "description": "",
-    "lang": "en",
-    "scope": "Belgium",
-    "name": "Finnish Cultural Institute for the Benelux",
-    "websiteUrl": "https://finncult.be",
-    "variants": [
-      {
-        "id": "FIN-EN-66a5f575",
-        "name": "Finnish Cultural Institute for the Benelux",
-        "lang": "en",
-        "scope": "Belgium",
-        "category": "Culture + Creative work",
-        "websiteUrl": "https://finncult.be",
-        "original": true,
-        "count": 10
-      },
-      {
-        "id": "SUO-FI-f988aaf4",
-        "name": "Suomen Benelux-instituutti",
-        "lang": "fi",
-        "scope": "Europe",
-        "category": "Culture + Creative work",
-        "websiteUrl": "https://finncult.be/fi/",
-        "original": false,
         "count": 10
       }
     ]
@@ -2300,28 +2344,6 @@
       }
     ]
   },
-  "bundle:SUO-FI-cdb73989": {
-    "file": "bundle_53554f2d46492d6364623733393839.json",
-    "count": 10,
-    "category": "Sustainability + Futures",
-    "description": "",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Suomen Ilmastopaneeli",
-    "websiteUrl": "https://ilmastopaneeli.fi",
-    "variants": [
-      {
-        "id": "SUO-FI-cdb73989",
-        "name": "Suomen Ilmastopaneeli",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Sustainability + Futures",
-        "websiteUrl": "https://ilmastopaneeli.fi",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:IDN-EN-ce01c126": {
     "file": "bundle_49444e2d454e2d6365303163313236.json",
     "count": 10,
@@ -2407,28 +2429,6 @@
         "websiteUrl": "https://informationlabs.org",
         "original": true,
         "count": 20
-      }
-    ]
-  },
-  "bundle:SUO-FI-7152360f": {
-    "file": "bundle_53554f2d46492d3731353233363066.json",
-    "count": 10,
-    "category": "Culture + Creative work",
-    "description": "",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Suomen kulttuuri- ja tiedeinstituutit",
-    "websiteUrl": "https://instituutit.fi",
-    "variants": [
-      {
-        "id": "SUO-FI-7152360f",
-        "name": "Suomen kulttuuri- ja tiedeinstituutit",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Culture + Creative work",
-        "websiteUrl": "https://instituutit.fi",
-        "original": true,
-        "count": 10
       }
     ]
   },
@@ -2718,28 +2718,6 @@
       }
     ]
   },
-  "bundle:KAN-FI-1262ed22": {
-    "file": "bundle_4b414e2d46492d3132363265643232.json",
-    "count": 12,
-    "category": "Cultural heritage",
-    "description": "",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Kansallisgalleria",
-    "websiteUrl": "https://kansallisgalleria.fi/",
-    "variants": [
-      {
-        "id": "KAN-FI-1262ed22",
-        "name": "Kansallisgalleria",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Cultural heritage",
-        "websiteUrl": "https://kansallisgalleria.fi/",
-        "original": true,
-        "count": 12
-      }
-    ]
-  },
   "bundle:KAN-FI-debb8706": {
     "file": "bundle_4b414e2d46492d6465626238373036.json",
     "count": 10,
@@ -2916,28 +2894,6 @@
       }
     ]
   },
-  "bundle:KUL-FI-ce9668c3": {
-    "file": "bundle_4b554c2d46492d6365393636386333.json",
-    "count": 12,
-    "category": "Culture + Creative work",
-    "description": "Kulttuuri- ja taidealan keskusjärjestö",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Kulta ry",
-    "websiteUrl": "https://kulttuurijataide.fi/",
-    "variants": [
-      {
-        "id": "KUL-FI-ce9668c3",
-        "name": "Kulta ry",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Culture + Creative work",
-        "websiteUrl": "https://kulttuurijataide.fi/",
-        "original": true,
-        "count": 12
-      }
-    ]
-  },
   "bundle:KUL-FI-aa19c397": {
     "file": "bundle_4b554c2d46492d6161313963333937.json",
     "count": 9,
@@ -2957,28 +2913,6 @@
         "websiteUrl": "https://kulttuuriperintokasvatus.fi",
         "original": true,
         "count": 9
-      }
-    ]
-  },
-  "bundle:KUV-FI-30b4dda8": {
-    "file": "bundle_4b55562d46492d3330623464646138.json",
-    "count": 10,
-    "category": "Digital policy + Rights",
-    "description": "Arvoa taiteelle",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Kuvasto",
-    "websiteUrl": "https://kuvasto.fi",
-    "variants": [
-      {
-        "id": "KUV-FI-30b4dda8",
-        "name": "Kuvasto",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Digital policy + Rights",
-        "websiteUrl": "https://kuvasto.fi",
-        "original": true,
-        "count": 10
       }
     ]
   },
@@ -3065,28 +2999,6 @@
         "scope": "Finland",
         "category": "Cultural heritage",
         "websiteUrl": "https://luonnonperintosaatio.fi/",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:LUO-FI-8de680ba": {
-    "file": "bundle_4c554f2d46492d3864653638306261.json",
-    "count": 10,
-    "category": "Culture + Creative work",
-    "description": "Luovan työn tekijät ja yrittäjät, Luovat ry",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Luovat ry",
-    "websiteUrl": "https://luovat.org",
-    "variants": [
-      {
-        "id": "LUO-FI-8de680ba",
-        "name": "Luovat ry",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Culture + Creative work",
-        "websiteUrl": "https://luovat.org",
         "original": true,
         "count": 10
       }
@@ -3400,28 +3312,6 @@
       }
     ]
   },
-  "bundle:GLO-EN-b3df9ab8": {
-    "file": "bundle_474c4f2d454e2d6233646639616238.json",
-    "count": 10,
-    "category": "Digital policy + Rights",
-    "description": "",
-    "lang": "en",
-    "scope": "World",
-    "name": "Global Network of Internet and Society Centers NoC",
-    "websiteUrl": "https://networkofcenters.net",
-    "variants": [
-      {
-        "id": "GLO-EN-b3df9ab8",
-        "name": "Global Network of Internet and Society Centers NoC",
-        "lang": "en",
-        "scope": "World",
-        "category": "Digital policy + Rights",
-        "websiteUrl": "https://networkofcenters.net",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:UNN-EN-ecb63d50": {
     "file": "bundle_554e4e2d454e2d6563623633643530.json",
     "count": 30,
@@ -3598,28 +3488,6 @@
       }
     ]
   },
-  "bundle:NEX-EN-9f696c64": {
-    "file": "bundle_4e45582d454e2d3966363936633634.json",
-    "count": 10,
-    "category": "Digital policy + Rights",
-    "description": "Internet of humans",
-    "lang": "en",
-    "scope": "Europe",
-    "name": "Next Generation Internet",
-    "websiteUrl": "https://ngi.eu",
-    "variants": [
-      {
-        "id": "NEX-EN-9f696c64",
-        "name": "Next Generation Internet",
-        "lang": "en",
-        "scope": "Europe",
-        "category": "Digital policy + Rights",
-        "websiteUrl": "https://ngi.eu",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:NLN-EN-ac80c44a": {
     "file": "bundle_4e4c4e2d454e2d6163383063343461.json",
     "count": 359,
@@ -3681,38 +3549,6 @@
         "scope": "Finland",
         "category": "Democracy + Society",
         "websiteUrl": "https://oikeusministerio.fi/kolumnit",
-        "original": true,
-        "count": 20
-      }
-    ]
-  },
-  "bundle:OIK-FI-c5935340": {
-    "file": "bundle_4f494b2d46492d6335393335333430.json",
-    "count": 40,
-    "category": "Democracy + Society",
-    "description": "",
-    "lang": "en",
-    "scope": "Finland",
-    "name": "Ministry of Justice | Finland | News",
-    "websiteUrl": "https://oikeusministerio.fi/en/frontpage",
-    "variants": [
-      {
-        "id": "MIN-EN-2c15dc2a",
-        "name": "Ministry of Justice | Finland | News",
-        "lang": "en",
-        "scope": "Finland",
-        "category": "Democracy + Society",
-        "websiteUrl": "https://oikeusministerio.fi/en/frontpage",
-        "original": false,
-        "count": 20
-      },
-      {
-        "id": "OIK-FI-c5935340",
-        "name": "Oikeusministeriö | Tiedotteet ja uutiset",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Democracy + Society",
-        "websiteUrl": "https://oikeusministerio.fi/etusivu",
         "original": true,
         "count": 20
       }
@@ -4254,28 +4090,6 @@
       }
     ]
   },
-  "bundle:FED-XX-7838273a": {
-    "file": "bundle_4645442d58582d3738333832373361.json",
-    "count": 10,
-    "category": "Digital policy + Rights",
-    "description": "Journal on internet regulation",
-    "lang": "en",
-    "scope": "Europe",
-    "name": "Internet Policy Review",
-    "websiteUrl": "https://policyreview.info/",
-    "variants": [
-      {
-        "id": "FED-XX-7838273a",
-        "name": "Internet Policy Review",
-        "lang": "en",
-        "scope": "Europe",
-        "category": "Digital policy + Rights",
-        "websiteUrl": "https://policyreview.info/",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:POL-FI-88f1b142": {
     "file": "bundle_504f4c2d46492d3838663162313432.json",
     "count": 10,
@@ -4405,28 +4219,6 @@
         "websiteUrl": "https://rauhankasvatus.fi",
         "original": true,
         "count": 10
-      }
-    ]
-  },
-  "bundle:RES-XX-028f0823": {
-    "file": "bundle_5245532d58582d3032386630383233.json",
-    "count": 12,
-    "category": "Journalism + Perspectives",
-    "description": "A continuous stream of the latest articles published from Rest of World",
-    "lang": "en",
-    "scope": "World",
-    "name": "Rest of World",
-    "websiteUrl": "https://restofworld.org",
-    "variants": [
-      {
-        "id": "RES-XX-028f0823",
-        "name": "Rest of World",
-        "lang": "en",
-        "scope": "World",
-        "category": "Journalism + Perspectives",
-        "websiteUrl": "https://restofworld.org",
-        "original": true,
-        "count": 12
       }
     ]
   },
@@ -4694,6 +4486,28 @@
       }
     ]
   },
+  "bundle:BLU-EN-264d906d": {
+    "file": "bundle_424c552d454e2d3236346439303664.json",
+    "count": 10,
+    "category": "Cultural heritage",
+    "description": "Protecting Cultural Heritage",
+    "lang": "en",
+    "scope": "World",
+    "name": "Blue Shield National Committee News",
+    "websiteUrl": "https://theblueshield.org/category/national-committee-news/",
+    "variants": [
+      {
+        "id": "BLU-EN-264d906d",
+        "name": "Blue Shield National Committee News",
+        "lang": "en",
+        "scope": "World",
+        "category": "Cultural heritage",
+        "websiteUrl": "https://theblueshield.org/category/national-committee-news/",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
   "bundle:BLU-EN-6dd226bb": {
     "file": "bundle_424c552d454e2d3664643232366262.json",
     "count": 10,
@@ -4718,7 +4532,7 @@
   },
   "bundle:THE-EN-d5428667": {
     "file": "bundle_5448452d454e2d6435343238363637.json",
-    "count": 50,
+    "count": 49,
     "category": "Journalism + Perspectives",
     "description": "",
     "lang": "en",
@@ -4734,7 +4548,7 @@
         "category": "Journalism + Perspectives",
         "websiteUrl": "https://theconversation.com/europe",
         "original": true,
-        "count": 50
+        "count": 49
       }
     ]
   },
@@ -4985,21 +4799,11 @@
     "count": 40,
     "category": "Democracy + Society",
     "description": "",
-    "lang": "en",
+    "lang": "fi",
     "scope": "Finland",
-    "name": "Ministry of Foreign Affairs | Current Affairs",
-    "websiteUrl": "https://um.fi/current-affairs",
+    "name": "Ulkoministeriö | Ajankohtaista",
+    "websiteUrl": "https://um.fi/ajankohtaista/",
     "variants": [
-      {
-        "id": "MIN-EN-778b3b92",
-        "name": "Ministry of Foreign Affairs | Current Affairs",
-        "lang": "en",
-        "scope": "Finland",
-        "category": "Democracy + Society",
-        "websiteUrl": "https://um.fi/current-affairs",
-        "original": false,
-        "count": 20
-      },
       {
         "id": "ULK-FI-a6d069c2",
         "name": "Ulkoministeriö | Ajankohtaista",
@@ -5008,6 +4812,16 @@
         "category": "Democracy + Society",
         "websiteUrl": "https://um.fi/ajankohtaista/",
         "original": true,
+        "count": 20
+      },
+      {
+        "id": "MIN-EN-778b3b92",
+        "name": "Ministry of Foreign Affairs | Current Affairs",
+        "lang": "en",
+        "scope": "Finland",
+        "category": "Democracy + Society",
+        "websiteUrl": "https://um.fi/current-affairs",
+        "original": false,
         "count": 20
       }
     ]
@@ -5031,28 +4845,6 @@
         "websiteUrl": "https://unric.org",
         "original": true,
         "count": 15
-      }
-    ]
-  },
-  "bundle:UNW-FI-bd2e618d": {
-    "file": "bundle_554e572d46492d6264326536313864.json",
-    "count": 12,
-    "category": "World Affairs",
-    "description": "",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "UN Women",
-    "websiteUrl": "https://unwomen.fi/kategoria/uutiset/",
-    "variants": [
-      {
-        "id": "UNW-FI-bd2e618d",
-        "name": "UN Women",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "World Affairs",
-        "websiteUrl": "https://unwomen.fi/kategoria/uutiset/",
-        "original": true,
-        "count": 12
       }
     ]
   },
@@ -5838,7 +5630,7 @@
   },
   "bundle:DEM-EN-f952878e": {
     "file": "bundle_44454d2d454e2d6639353238373865.json",
-    "count": 30,
+    "count": 33,
     "category": "Democracy + Society",
     "description": "Democracy Now! is an independent daily TV & radio news program, hosted by award-winning journalists Amy Goodman and Juan González. We provide daily global news headlines, in-depth interviews and investigative reports without any advertisements or government funding. Our programming shines a spotlight on corporate and government abuses of power and lifts up the stories of ordinary people working to make change in extraordinary times. Democracy Now! is live weekdays at 8am ET and available 24/7 through our website and podcasts.",
     "lang": "en",
@@ -5854,7 +5646,7 @@
         "category": "Democracy + Society",
         "websiteUrl": "https://www.democracynow.org/",
         "original": true,
-        "count": 30
+        "count": 33
       }
     ]
   },
@@ -6915,28 +6707,6 @@
         "scope": "Finland",
         "category": "Cultural heritage",
         "websiteUrl": "https://kotiseutuliitto.fi/",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:KUL-FI-bd817924": {
-    "file": "bundle_4b554c2d46492d6264383137393234.json",
-    "count": 10,
-    "category": "Culture + Creative work",
-    "description": "",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "Kulttilehdet",
-    "websiteUrl": "https://www.kulttilehdet.fi",
-    "variants": [
-      {
-        "id": "KUL-FI-bd817924",
-        "name": "Kulttilehdet",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Culture + Creative work",
-        "websiteUrl": "https://www.kulttilehdet.fi",
         "original": true,
         "count": 10
       }
@@ -8764,38 +8534,6 @@
       }
     ]
   },
-  "bundle:KAA-FI-474f1e56": {
-    "file": "bundle_4b41412d46492d3437346631653536.json",
-    "count": 20,
-    "category": "Science + Knowledge",
-    "description": "Hae opiskelemaan tulevaisuuden ammattiasi Kaakkois-Suomen Ammattikorkeakouluun, Xamkiin!",
-    "lang": "en",
-    "scope": "Finland",
-    "name": "South-Eastern Finland University of Applied Sciences Xamk",
-    "websiteUrl": "https://www.xamk.fi/en/",
-    "variants": [
-      {
-        "id": "SOU-EN-046fd2df",
-        "name": "South-Eastern Finland University of Applied Sciences Xamk",
-        "lang": "en",
-        "scope": "Finland",
-        "category": "Science + Knowledge",
-        "websiteUrl": "https://www.xamk.fi/en/",
-        "original": false,
-        "count": 10
-      },
-      {
-        "id": "KAA-FI-474f1e56",
-        "name": "Kaakkois-Suomen ammattikorkeakoulu Xamk",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Science + Knowledge",
-        "websiteUrl": "https://www.xamk.fi",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:SUO-FI-6000c951": {
     "file": "bundle_53554f2d46492d3630303063393531.json",
     "count": 10,
@@ -8994,6 +8732,170 @@
       }
     ]
   },
+  "bundle:CEN-FR-a59a790f": {
+    "file": "bundle_43454e2d46522d6135396137393066.json",
+    "count": 10,
+    "category": "Digital policy + Rights",
+    "description": "Le CIS est un centre de recherche du CNRS",
+    "lang": "fr",
+    "scope": "France",
+    "name": "Centre Internet et Société",
+    "websiteUrl": "https://cis.cnrs.fr/",
+    "variants": [
+      {
+        "id": "CEN-FR-a59a790f",
+        "name": "Centre Internet et Société",
+        "lang": "fr",
+        "scope": "France",
+        "category": "Digital policy + Rights",
+        "websiteUrl": "https://cis.cnrs.fr/",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:SUO-FI-cdb73989": {
+    "file": "bundle_53554f2d46492d6364623733393839.json",
+    "count": 10,
+    "category": "Sustainability + Futures",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Suomen Ilmastopaneeli",
+    "websiteUrl": "https://ilmastopaneeli.fi",
+    "variants": [
+      {
+        "id": "SUO-FI-cdb73989",
+        "name": "Suomen Ilmastopaneeli",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Sustainability + Futures",
+        "websiteUrl": "https://ilmastopaneeli.fi",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:KAN-FI-1262ed22": {
+    "file": "bundle_4b414e2d46492d3132363265643232.json",
+    "count": 12,
+    "category": "Cultural heritage",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Kansallisgalleria",
+    "websiteUrl": "https://kansallisgalleria.fi/",
+    "variants": [
+      {
+        "id": "KAN-FI-1262ed22",
+        "name": "Kansallisgalleria",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Cultural heritage",
+        "websiteUrl": "https://kansallisgalleria.fi/",
+        "original": true,
+        "count": 12
+      }
+    ]
+  },
+  "bundle:GLO-EN-b3df9ab8": {
+    "file": "bundle_474c4f2d454e2d6233646639616238.json",
+    "count": 10,
+    "category": "Digital policy + Rights",
+    "description": "",
+    "lang": "en",
+    "scope": "World",
+    "name": "Global Network of Internet and Society Centers NoC",
+    "websiteUrl": "https://networkofcenters.net",
+    "variants": [
+      {
+        "id": "GLO-EN-b3df9ab8",
+        "name": "Global Network of Internet and Society Centers NoC",
+        "lang": "en",
+        "scope": "World",
+        "category": "Digital policy + Rights",
+        "websiteUrl": "https://networkofcenters.net",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:FED-XX-7838273a": {
+    "file": "bundle_4645442d58582d3738333832373361.json",
+    "count": 10,
+    "category": "Digital policy + Rights",
+    "description": "Journal on internet regulation",
+    "lang": "en",
+    "scope": "Europe",
+    "name": "Internet Policy Review",
+    "websiteUrl": "https://policyreview.info/",
+    "variants": [
+      {
+        "id": "FED-XX-7838273a",
+        "name": "Internet Policy Review",
+        "lang": "en",
+        "scope": "Europe",
+        "category": "Digital policy + Rights",
+        "websiteUrl": "https://policyreview.info/",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:RES-XX-028f0823": {
+    "file": "bundle_5245532d58582d3032386630383233.json",
+    "count": 12,
+    "category": "Journalism + Perspectives",
+    "description": "A continuous stream of the latest articles published from Rest of World",
+    "lang": "en",
+    "scope": "World",
+    "name": "Rest of World",
+    "websiteUrl": "https://restofworld.org",
+    "variants": [
+      {
+        "id": "RES-XX-028f0823",
+        "name": "Rest of World",
+        "lang": "en",
+        "scope": "World",
+        "category": "Journalism + Perspectives",
+        "websiteUrl": "https://restofworld.org",
+        "original": true,
+        "count": 12
+      }
+    ]
+  },
+  "bundle:KAA-FI-474f1e56": {
+    "file": "bundle_4b41412d46492d3437346631653536.json",
+    "count": 20,
+    "category": "Science + Knowledge",
+    "description": "Hae opiskelemaan tulevaisuuden ammattiasi Kaakkois-Suomen Ammattikorkeakouluun, Xamkiin!",
+    "lang": "en",
+    "scope": "Finland",
+    "name": "South-Eastern Finland University of Applied Sciences Xamk",
+    "websiteUrl": "https://www.xamk.fi/en/",
+    "variants": [
+      {
+        "id": "SOU-EN-046fd2df",
+        "name": "South-Eastern Finland University of Applied Sciences Xamk",
+        "lang": "en",
+        "scope": "Finland",
+        "category": "Science + Knowledge",
+        "websiteUrl": "https://www.xamk.fi/en/",
+        "original": false,
+        "count": 10
+      },
+      {
+        "id": "KAA-FI-474f1e56",
+        "name": "Kaakkois-Suomen ammattikorkeakoulu Xamk",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Science + Knowledge",
+        "websiteUrl": "https://www.xamk.fi",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
   "bundle:NEX-EN-73329604": {
     "file": "bundle_4e45582d454e2d3733333239363034.json",
     "count": 10,
@@ -9170,89 +9072,209 @@
       }
     ]
   },
-  "bundle:AVA-FI-7a5afeba": {
-    "file": "bundle_4156412d46492d3761356166656261.json",
+  "bundle:GEO-EN-b3da2abd": {
+    "file": "bundle_47454f2d454e2d6233646132616264.json",
+    "count": 5,
+    "category": "Crisis + Peace",
+    "description": "Earth Observation for Humanitarian Action",
+    "lang": "en",
+    "scope": "Austria",
+    "name": "Geo-humanitarian Action GEOHUM at Christian Doppler Laboratory",
+    "websiteUrl": "https://geohum.eu",
+    "variants": [
+      {
+        "id": "GEO-EN-b3da2abd",
+        "name": "Geo-humanitarian Action GEOHUM at Christian Doppler Laboratory",
+        "lang": "en",
+        "scope": "Austria",
+        "category": "Crisis + Peace",
+        "websiteUrl": "https://geohum.eu",
+        "original": true,
+        "count": 5
+      }
+    ]
+  },
+  "bundle:DHL-EN-80b243b9": {
+    "file": "bundle_44484c2d454e2d3830623234336239.json",
+    "count": 11,
+    "category": "Cultural heritage",
+    "description": "where the digital humanities and librarianship meet",
+    "lang": "en",
+    "scope": "United States",
+    "name": "dh+lib",
+    "websiteUrl": "https://dhandlib.org",
+    "variants": [
+      {
+        "id": "DHL-EN-80b243b9",
+        "name": "dh+lib",
+        "lang": "en",
+        "scope": "United States",
+        "category": "Cultural heritage",
+        "websiteUrl": "https://dhandlib.org",
+        "original": true,
+        "count": 11
+      }
+    ]
+  },
+  "bundle:FIN-EN-66a5f575": {
+    "file": "bundle_46494e2d454e2d3636613566353735.json",
+    "count": 20,
+    "category": "Culture + Creative work",
+    "description": "",
+    "lang": "en",
+    "scope": "Belgium",
+    "name": "Finnish Cultural Institute for the Benelux",
+    "websiteUrl": "https://finncult.be",
+    "variants": [
+      {
+        "id": "FIN-EN-66a5f575",
+        "name": "Finnish Cultural Institute for the Benelux",
+        "lang": "en",
+        "scope": "Belgium",
+        "category": "Culture + Creative work",
+        "websiteUrl": "https://finncult.be",
+        "original": true,
+        "count": 10
+      },
+      {
+        "id": "SUO-FI-f988aaf4",
+        "name": "Suomen Benelux-instituutti",
+        "lang": "fi",
+        "scope": "Europe",
+        "category": "Culture + Creative work",
+        "websiteUrl": "https://finncult.be/fi/",
+        "original": false,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:SUO-FI-7152360f": {
+    "file": "bundle_53554f2d46492d3731353233363066.json",
     "count": 10,
     "category": "Culture + Creative work",
     "description": "",
     "lang": "fi",
     "scope": "Finland",
-    "name": "Avate Audiovisuaalisen alan tekijät ry",
-    "websiteUrl": "https://avate.fi",
+    "name": "Suomen kulttuuri- ja tiedeinstituutit",
+    "websiteUrl": "https://instituutit.fi",
     "variants": [
       {
-        "id": "AVA-FI-7a5afeba",
-        "name": "Avate Audiovisuaalisen alan tekijät ry",
+        "id": "SUO-FI-7152360f",
+        "name": "Suomen kulttuuri- ja tiedeinstituutit",
         "lang": "fi",
         "scope": "Finland",
         "category": "Culture + Creative work",
-        "websiteUrl": "https://avate.fi",
+        "websiteUrl": "https://instituutit.fi",
         "original": true,
         "count": 10
       }
     ]
   },
-  "bundle:ACM-XX-5cd5d444": {
-    "file": "bundle_41434d2d58582d3563643564343434.json",
-    "count": 7,
-    "category": "Democracy + Society",
-    "description": "Table of Contents for Digital Government: Research and Practice. List of articles from both the latest and ahead of print issues.",
-    "lang": "en",
-    "scope": "United States",
-    "name": "ACM: Digital Government: Research and Practice",
-    "websiteUrl": "https://dl.acm.org/loi/dgov?af=R",
+  "bundle:KUL-FI-ce9668c3": {
+    "file": "bundle_4b554c2d46492d6365393636386333.json",
+    "count": 12,
+    "category": "Culture + Creative work",
+    "description": "Kulttuuri- ja taidealan keskusjärjestö",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Kulta ry",
+    "websiteUrl": "https://kulttuurijataide.fi/",
     "variants": [
       {
-        "id": "ACM-XX-5cd5d444",
-        "name": "ACM: Digital Government: Research and Practice",
-        "lang": "en",
-        "scope": "United States",
-        "category": "Democracy + Society",
-        "websiteUrl": "https://dl.acm.org/loi/dgov?af=R",
+        "id": "KUL-FI-ce9668c3",
+        "name": "Kulta ry",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Culture + Creative work",
+        "websiteUrl": "https://kulttuurijataide.fi/",
         "original": true,
-        "count": 7
+        "count": 12
       }
     ]
   },
-  "bundle:ACM-XX-b3600cba": {
-    "file": "bundle_41434d2d58582d6233363030636261.json",
-    "count": 18,
-    "category": "Cultural heritage",
-    "description": "Table of Contents for Journal on Computing and Cultural Heritage . List of articles from both the latest and ahead of print issues.",
-    "lang": "en",
-    "scope": "United States",
-    "name": "ACM: Journal on Computing and Cultural Heritage",
-    "websiteUrl": "https://dl.acm.org/loi/jocch?af=R",
-    "variants": [
-      {
-        "id": "ACM-XX-b3600cba",
-        "name": "ACM: Journal on Computing and Cultural Heritage",
-        "lang": "en",
-        "scope": "United States",
-        "category": "Cultural heritage",
-        "websiteUrl": "https://dl.acm.org/loi/jocch?af=R",
-        "original": true,
-        "count": 18
-      }
-    ]
-  },
-  "bundle:BLU-EN-264d906d": {
-    "file": "bundle_424c552d454e2d3236346439303664.json",
+  "bundle:KUV-FI-30b4dda8": {
+    "file": "bundle_4b55562d46492d3330623464646138.json",
     "count": 10,
-    "category": "Cultural heritage",
-    "description": "Protecting Cultural Heritage",
-    "lang": "en",
-    "scope": "World",
-    "name": "Blue Shield National Committee News",
-    "websiteUrl": "https://theblueshield.org/category/national-committee-news/",
+    "category": "Digital policy + Rights",
+    "description": "Arvoa taiteelle",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Kuvasto",
+    "websiteUrl": "https://kuvasto.fi",
     "variants": [
       {
-        "id": "BLU-EN-264d906d",
-        "name": "Blue Shield National Committee News",
+        "id": "KUV-FI-30b4dda8",
+        "name": "Kuvasto",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Digital policy + Rights",
+        "websiteUrl": "https://kuvasto.fi",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:LUO-FI-8de680ba": {
+    "file": "bundle_4c554f2d46492d3864653638306261.json",
+    "count": 10,
+    "category": "Culture + Creative work",
+    "description": "Luovan työn tekijät ja yrittäjät, Luovat ry",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Luovat ry",
+    "websiteUrl": "https://luovat.org",
+    "variants": [
+      {
+        "id": "LUO-FI-8de680ba",
+        "name": "Luovat ry",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Culture + Creative work",
+        "websiteUrl": "https://luovat.org",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:NEX-EN-9f696c64": {
+    "file": "bundle_4e45582d454e2d3966363936633634.json",
+    "count": 10,
+    "category": "Digital policy + Rights",
+    "description": "Internet of humans",
+    "lang": "en",
+    "scope": "Europe",
+    "name": "Next Generation Internet",
+    "websiteUrl": "https://ngi.eu",
+    "variants": [
+      {
+        "id": "NEX-EN-9f696c64",
+        "name": "Next Generation Internet",
         "lang": "en",
-        "scope": "World",
-        "category": "Cultural heritage",
-        "websiteUrl": "https://theblueshield.org/category/national-committee-news/",
+        "scope": "Europe",
+        "category": "Digital policy + Rights",
+        "websiteUrl": "https://ngi.eu",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
+  "bundle:KUL-FI-bd817924": {
+    "file": "bundle_4b554c2d46492d6264383137393234.json",
+    "count": 10,
+    "category": "Culture + Creative work",
+    "description": "",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "Kulttilehdet",
+    "websiteUrl": "https://www.kulttilehdet.fi",
+    "variants": [
+      {
+        "id": "KUL-FI-bd817924",
+        "name": "Kulttilehdet",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Culture + Creative work",
+        "websiteUrl": "https://www.kulttilehdet.fi",
         "original": true,
         "count": 10
       }

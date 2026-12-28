@@ -1,109 +1,113 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-28T10:08:37.568Z
+**Generated:** 2026-12-28T21:07:40.226Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 43
-- **Fetch timestamp:** 2026-12-28T10:08:37.568Z
+- **Total errors reported:** 46
+- **Fetch timestamp:** 2026-12-28T21:07:40.226Z
 
 ## Errors by Type
 
 ### RSS
 
-- **AI Now Institute**
-  - Request failed with status code 403
-- **Avate Audiovisuaalisen alan tekijät ry**
-  - Request failed with status code 403
-- **Communications of the ACM**
-  - Request failed with status code 403
-- **CoP CC on Participatory and Deliberative Democracy**
-  - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
-- **Cultural Protection Fund | British Council**
-  - Request failed with status code 403
-- **ACM**
-  - Digital Government: Research and Practice: Request failed with status code 403
-  - Journal on Computing and Cultural Heritage: Request failed with status code 403
-- **Endangered Archives Programme**
-  - Feed response is empty or not text
-- **eOppimiskeskus**
-  - Request failed with status code 403
-- **EU AI Industrial Policy Monitor**
-  - Request failed with status code 403
-- **Euroopan unioni**
-  - Request failed with status code 429
 - **Forum Virium Helsinki**
   - Request failed with status code 403
-  - Request failed with status code 403
-- **FragDenStaat**
-  - read ECONNRESET
-- **Global Investigative Journalism Network**
-  - Request failed with status code 403
-- **Growing the Commons**
-  - Request failed with status code 403
-- **European Heritage Tribune**
-  - getaddrinfo ENOTFOUND heritagetribune.eu
-- **Internet Governance Forum (IGF)**
   - Request failed with status code 403
 - **The Finnish Institute in Rome**
   - timeout of 15000ms exceeded
 - **Suomen Rooman-instituutti**
   - timeout of 15000ms exceeded
+- **Digital Scholarship Leiden**
+  - timeout of 15000ms exceeded
+- **University of Copenhagen**
+  - Request failed with status code 404
+- **Villa Karo**
+  - Request failed with status code 404
+- **University of Helsinki**
+  - Request failed with status code 404
+- **Communications of the ACM**
+  - Request failed with status code 403
+- **Cultural Protection Fund | British Council**
+  - Request failed with status code 403
+- **eOppimiskeskus**
+  - Request failed with status code 403
+- **EU AI Industrial Policy Monitor**
+  - Request failed with status code 403
+- **Global Investigative Journalism Network**
+  - Request failed with status code 403
+- **Growing the Commons**
+  - Request failed with status code 403
+- **Internet Governance Forum (IGF)**
+  - Request failed with status code 403
 - **LIBER Europe**
   - Request failed with status code 403
 - **Mission Economics by Mariana Mazzucato**
   - Request failed with status code 403
-- **University of Copenhagen**
-  - Request failed with status code 404
-- **Oikeusministeriö | Tiedotteet ja uutiset**
-  - Request failed with status code 429
 - **Public Policy Archives — Association of Research Libraries**
   - Request failed with status code 403
 - **Division for Public Institutions and Digital Government (DPIDG) of the United Nations Department of Economic and Social Affairs (DESA)**
   - Request failed with status code 403
 - **Tech and Social Cohesion**
   - Request failed with status code 403
-- **Blue Shield National Committee News**
-  -  
-- **Villa Karo**
-  - Request failed with status code 404
-- **CIVICUS News**
-  - Request failed with status code 307
-- **CIVICUS Op-Eds**
-  - Request failed with status code 307
 - **Digime**
   - Request failed with status code 403
-- **Digital Scholarship Leiden**
-  - timeout of 15000ms exceeded
 - **European Heritage Hub**
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
-- **University of Helsinki**
-  - Request failed with status code 404
 - **International Council on Archives (ICA)**
   - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
 - **Kansalliskirjasto**
   - Request failed with status code 403
-- **European Cultural Parliament**
-  - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
 - **Technology – POLITICO**
   - Request failed with status code 403
 - **UN Women**
+  - Request failed with status code 403
+- **CIVICUS News**
+  - Request failed with status code 307
+- **CIVICUS Op-Eds**
+  - Request failed with status code 307
+- **FragDenStaat**
+  - read ECONNRESET
+- **European Cultural Parliament**
+  - Hostname/IP does not match certificate's altnames: Host: www.kulturparlament.com. is not in the cert
+- **European Heritage Tribune**
+  - getaddrinfo ENOTFOUND heritagetribune.eu
+- **Endangered Archives Programme**
+  - Feed response is empty or not text
+- **CoP CC on Participatory and Deliberative Democracy**
+  - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
+- **dh+lib**
+  - timeout of 15000ms exceeded
+- **Finnish Cultural Institute for the Benelux**
+  - timeout of 15000ms exceeded
+- **Suomen Benelux-instituutti**
+  - timeout of 15000ms exceeded
+- **Suomen kulttuuri- ja tiedeinstituutit**
+  - timeout of 15000ms exceeded
+- **Kulta ry**
+  - timeout of 15000ms exceeded
+- **Kuvasto**
+  - timeout of 15000ms exceeded
+- **Luovat ry**
+  - timeout of 15000ms exceeded
+- **Next Generation Internet**
+  - timeout of 15000ms exceeded
+- **Kulttilehdet**
+  - timeout of 15000ms exceeded
+- **AI Now Institute**
   - Request failed with status code 403
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
 
-- AI Now Institute
-- Avate Audiovisuaalisen alan tekijät ry
+- Forum Virium Helsinki
 - Communications of the ACM
 - Cultural Protection Fund | British Council
-- ACM
 - eOppimiskeskus
 - EU AI Industrial Policy Monitor
-- Forum Virium Helsinki
 - Global Investigative Journalism Network
 - Growing the Commons
 - Internet Governance Forum (IGF)
@@ -120,6 +124,7 @@
 - Kansalliskirjasto
 - Technology – POLITICO
 - UN Women
+- AI Now Institute
 
 ## 🔒 SSL Certificate Issues
 **Action:** May resolve automatically; monitor
