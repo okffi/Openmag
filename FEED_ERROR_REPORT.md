@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-28T21:07:40.226Z
+**Generated:** 2026-12-29T03:58:30.705Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 46
-- **Fetch timestamp:** 2026-12-28T21:07:40.226Z
+- **Total errors reported:** 39
+- **Fetch timestamp:** 2026-12-29T03:58:30.705Z
 
 ## Errors by Type
 
@@ -81,21 +81,7 @@
   - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
 - **dh+lib**
   - timeout of 15000ms exceeded
-- **Finnish Cultural Institute for the Benelux**
-  - timeout of 15000ms exceeded
-- **Suomen Benelux-instituutti**
-  - timeout of 15000ms exceeded
-- **Suomen kulttuuri- ja tiedeinstituutit**
-  - timeout of 15000ms exceeded
-- **Kulta ry**
-  - timeout of 15000ms exceeded
-- **Kuvasto**
-  - timeout of 15000ms exceeded
-- **Luovat ry**
-  - timeout of 15000ms exceeded
-- **Next Generation Internet**
-  - timeout of 15000ms exceeded
-- **Kulttilehdet**
+- **Source Code Exhibition**
   - timeout of 15000ms exceeded
 - **AI Now Institute**
   - Request failed with status code 403
