@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-29T21:03:03.300Z
+**Generated:** 2026-12-30T02:07:31.446Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 42
-- **Fetch timestamp:** 2026-12-29T21:03:03.300Z
+- **Total errors reported:** 37
+- **Fetch timestamp:** 2026-12-30T02:07:31.446Z
 
 ## Errors by Type
 
@@ -19,8 +19,6 @@
   - timeout of 15000ms exceeded
 - **Digital Scholarship Leiden**
   - timeout of 15000ms exceeded
-- **Euroopan unioni**
-  - Request failed with status code 429
 - **University of Copenhagen**
   - Request failed with status code 404
 - **Villa Karo**
@@ -55,6 +53,8 @@
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
+- **International Council on Archives (ICA)**
+  - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
 - **Kansalliskirjasto**
@@ -77,20 +77,10 @@
   - Feed response is empty or not text
 - **CoP CC on Participatory and Deliberative Democracy**
   - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
-- **Defend Democracy**
-  -  
-- **Suomen Kotiseutuliitto | Tiedotteet**
+- **Effekt**
   - timeout of 15000ms exceeded
-- **Suomen Kotiseutuliitto | Uutiset**
-  - timeout of 15000ms exceeded
-- **NORDIS**
-  -  
-- **Open By Default**
-  -  
 - **AI Now Institute**
   - Request failed with status code 403
-- **Centre for Media Pluralism and Media Freedom**
-  - Request failed with status code 500
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
@@ -110,6 +100,7 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
+- International Council on Archives (ICA)
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - Technology – POLITICO
