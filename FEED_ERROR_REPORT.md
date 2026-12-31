@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-31T06:58:56.480Z
+**Generated:** 2026-12-31T15:39:05.353Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 48
-- **Fetch timestamp:** 2026-12-31T06:58:56.480Z
+- **Total errors reported:** 38
+- **Fetch timestamp:** 2026-12-31T15:39:05.353Z
 
 ## Errors by Type
 
@@ -79,27 +79,7 @@
   - Feed response is empty or not text
 - **CoP CC on Participatory and Deliberative Democracy**
   - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
-- **FNG Research**
-  - timeout of 15000ms exceeded
-- **Informaatiotutkimus**
-  - timeout of 15000ms exceeded
-- **Kosmopolis**
-  - timeout of 15000ms exceeded
-- **Kulttuuripolitiikan tutkimuksen vuosikirja**
-  - timeout of 15000ms exceeded
-- **Kulttuurintutkimus**
-  - timeout of 15000ms exceeded
-- **Poliittinen talous**
-  - timeout of 15000ms exceeded
-- **Tiedepolitiikka**
-  - timeout of 15000ms exceeded
-- **Pelitutkimuksen vuosikirja**
-  - timeout of 15000ms exceeded
-- **Politiikasta**
-  - timeout of 15000ms exceeded
-- **Suomen muinaismuistoyhdistys**
-  - timeout of 15000ms exceeded
-- **Tiedonjulkistamisen neuvottelukunta**
+- **dh+lib**
   - timeout of 15000ms exceeded
 - **AI Now Institute**
   - Request failed with status code 403
