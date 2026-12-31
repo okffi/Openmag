@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-31T15:39:05.353Z
+**Generated:** 2026-12-31T22:11:45.554Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 38
-- **Fetch timestamp:** 2026-12-31T15:39:05.353Z
+- **Total errors reported:** 54
+- **Fetch timestamp:** 2026-12-31T22:11:45.554Z
 
 ## Errors by Type
 
@@ -19,6 +19,8 @@
   - timeout of 15000ms exceeded
 - **Digital Scholarship Leiden**
   - timeout of 15000ms exceeded
+- **Euroopan unioni**
+  - Request failed with status code 429
 - **University of Copenhagen**
   - Request failed with status code 404
 - **Villa Karo**
@@ -55,8 +57,6 @@
   - Request failed with status code 403
 - **Global Solutions Initiative**
   - Request failed with status code 403
-- **International Council on Archives (ICA)**
-  - Request failed with status code 403
 - **Ihmisoikeuskeskus**
   - Request failed with status code 403
 - **Kansalliskirjasto**
@@ -79,7 +79,38 @@
   - Feed response is empty or not text
 - **CoP CC on Participatory and Deliberative Democracy**
   - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
+- **Smithsonian Cultural Rescue Initiative**
+  - timeout of 15000ms exceeded
 - **dh+lib**
+  - timeout of 15000ms exceeded
+- **ACM**
+  - Digital Government: Research and Practice: Request failed with status code 403
+  - Journal on Computing and Cultural Heritage: Request failed with status code 403
+- **European Union**
+  - Request failed with status code 429
+- **FNG Research**
+  - timeout of 15000ms exceeded
+- **Informaatiotutkimus**
+  - timeout of 15000ms exceeded
+- **Kosmopolis**
+  - timeout of 15000ms exceeded
+- **Kulttuuripolitiikan tutkimuksen vuosikirja**
+  - timeout of 15000ms exceeded
+- **Kulttuurintutkimus**
+  - timeout of 15000ms exceeded
+- **Poliittinen talous**
+  - timeout of 15000ms exceeded
+- **Tiedepolitiikka**
+  - timeout of 15000ms exceeded
+- **Pelitutkimuksen vuosikirja**
+  - timeout of 15000ms exceeded
+- **Politiikasta**
+  - timeout of 15000ms exceeded
+- **Suomen Taiteilijaseura**
+  - timeout of 15000ms exceeded
+- **Suomen muinaismuistoyhdistys**
+  - timeout of 15000ms exceeded
+- **Tiedonjulkistamisen neuvottelukunta**
   - timeout of 15000ms exceeded
 - **AI Now Institute**
   - Request failed with status code 403
@@ -103,11 +134,11 @@
 - Digime
 - European Heritage Hub
 - Global Solutions Initiative
-- International Council on Archives (ICA)
 - Ihmisoikeuskeskus
 - Kansalliskirjasto
 - Technology – POLITICO
 - UN Women
+- ACM
 - AI Now Institute
 
 ## 🔒 SSL Certificate Issues
