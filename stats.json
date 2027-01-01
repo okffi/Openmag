@@ -1,6 +1,6 @@
 {
   "__meta": {
-    "last_updated": "1.1.2027 klo 13.22.25"
+    "last_updated": "1.1.2027 klo 21.59.46"
   },
   "bundle:EUR-EN-1c61d663": {
     "file": "bundle_4555522d454e2d3163363164363633.json",
@@ -1020,6 +1020,28 @@
       }
     ]
   },
+  "bundle:CSC-FI-ec6ae95b": {
+    "file": "bundle_4353432d46492d6563366165393562.json",
+    "count": 10,
+    "category": "Data + Technology",
+    "description": "ICT Solutions for Brilliant Minds",
+    "lang": "fi",
+    "scope": "Finland",
+    "name": "CSC",
+    "websiteUrl": "https://csc.fi",
+    "variants": [
+      {
+        "id": "CSC-FI-ec6ae95b",
+        "name": "CSC",
+        "lang": "fi",
+        "scope": "Finland",
+        "category": "Data + Technology",
+        "websiteUrl": "https://csc.fi",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
   "bundle:EUR-EN-3b331f96": {
     "file": "bundle_4555522d454e2d3362333331663936.json",
     "count": 10,
@@ -1171,28 +1193,6 @@
         "websiteUrl": "https://defenddemocracy.eu/",
         "original": true,
         "count": 10
-      }
-    ]
-  },
-  "bundle:DHL-EN-80b243b9": {
-    "file": "bundle_44484c2d454e2d3830623234336239.json",
-    "count": 11,
-    "category": "Cultural heritage",
-    "description": "where the digital humanities and librarianship meet",
-    "lang": "en",
-    "scope": "United States",
-    "name": "dh+lib",
-    "websiteUrl": "https://dhandlib.org",
-    "variants": [
-      {
-        "id": "DHL-EN-80b243b9",
-        "name": "dh+lib",
-        "lang": "en",
-        "scope": "United States",
-        "category": "Cultural heritage",
-        "websiteUrl": "https://dhandlib.org",
-        "original": true,
-        "count": 11
       }
     ]
   },
@@ -5750,7 +5750,7 @@
   },
   "bundle:DEM-EN-f952878e": {
     "file": "bundle_44454d2d454e2d6639353238373865.json",
-    "count": 27,
+    "count": 28,
     "category": "Democracy + Society",
     "description": "Democracy Now! is an independent daily TV & radio news program, hosted by award-winning journalists Amy Goodman and Juan González. We provide daily global news headlines, in-depth interviews and investigative reports without any advertisements or government funding. Our programming shines a spotlight on corporate and government abuses of power and lifts up the stories of ordinary people working to make change in extraordinary times. Democracy Now! is live weekdays at 8am ET and available 24/7 through our website and podcasts.",
     "lang": "en",
@@ -5766,7 +5766,7 @@
         "category": "Democracy + Society",
         "websiteUrl": "https://www.democracynow.org/",
         "original": true,
-        "count": 27
+        "count": 28
       }
     ]
   },
@@ -8874,28 +8874,6 @@
       }
     ]
   },
-  "bundle:CEN-FR-a59a790f": {
-    "file": "bundle_43454e2d46522d6135396137393066.json",
-    "count": 10,
-    "category": "Digital policy + Rights",
-    "description": "Le CIS est un centre de recherche du CNRS",
-    "lang": "fr",
-    "scope": "France",
-    "name": "Centre Internet et Société",
-    "websiteUrl": "https://cis.cnrs.fr/",
-    "variants": [
-      {
-        "id": "CEN-FR-a59a790f",
-        "name": "Centre Internet et Société",
-        "lang": "fr",
-        "scope": "France",
-        "category": "Digital policy + Rights",
-        "websiteUrl": "https://cis.cnrs.fr/",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
   "bundle:SUO-FI-cdb73989": {
     "file": "bundle_53554f2d46492d6364623733393839.json",
     "count": 10,
@@ -9236,6 +9214,50 @@
       }
     ]
   },
+  "bundle:DHL-EN-80b243b9": {
+    "file": "bundle_44484c2d454e2d3830623234336239.json",
+    "count": 11,
+    "category": "Cultural heritage",
+    "description": "where the digital humanities and librarianship meet",
+    "lang": "en",
+    "scope": "United States",
+    "name": "dh+lib",
+    "websiteUrl": "https://dhandlib.org",
+    "variants": [
+      {
+        "id": "DHL-EN-80b243b9",
+        "name": "dh+lib",
+        "lang": "en",
+        "scope": "United States",
+        "category": "Cultural heritage",
+        "websiteUrl": "https://dhandlib.org",
+        "original": true,
+        "count": 11
+      }
+    ]
+  },
+  "bundle:CEN-FR-a59a790f": {
+    "file": "bundle_43454e2d46522d6135396137393066.json",
+    "count": 10,
+    "category": "Digital policy + Rights",
+    "description": "Le CIS est un centre de recherche du CNRS",
+    "lang": "fr",
+    "scope": "France",
+    "name": "Centre Internet et Société",
+    "websiteUrl": "https://cis.cnrs.fr/",
+    "variants": [
+      {
+        "id": "CEN-FR-a59a790f",
+        "name": "Centre Internet et Société",
+        "lang": "fr",
+        "scope": "France",
+        "category": "Digital policy + Rights",
+        "websiteUrl": "https://cis.cnrs.fr/",
+        "original": true,
+        "count": 10
+      }
+    ]
+  },
   "bundle:GLO-EN-efb38515": {
     "file": "bundle_474c4f2d454e2d6566623338353135.json",
     "count": 10,
@@ -9253,28 +9275,6 @@
         "scope": "World",
         "category": "Digital policy + Rights",
         "websiteUrl": "https://advocacy.globalvoicesonline.org",
-        "original": true,
-        "count": 10
-      }
-    ]
-  },
-  "bundle:CSC-FI-ec6ae95b": {
-    "file": "bundle_4353432d46492d6563366165393562.json",
-    "count": 10,
-    "category": "Data + Technology",
-    "description": "ICT Solutions for Brilliant Minds",
-    "lang": "fi",
-    "scope": "Finland",
-    "name": "CSC",
-    "websiteUrl": "https://csc.fi",
-    "variants": [
-      {
-        "id": "CSC-FI-ec6ae95b",
-        "name": "CSC",
-        "lang": "fi",
-        "scope": "Finland",
-        "category": "Data + Technology",
-        "websiteUrl": "https://csc.fi",
         "original": true,
         "count": 10
       }

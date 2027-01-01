@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2027-01-01T11:33:35.462Z
+**Generated:** 2027-01-01T20:12:47.086Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 39
-- **Fetch timestamp:** 2027-01-01T11:33:35.462Z
+- **Total errors reported:** 40
+- **Fetch timestamp:** 2027-01-01T20:12:47.086Z
 
 ## Errors by Type
 
@@ -79,12 +79,14 @@
   - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
 - **Global Voices Advox**
   - timeout of 15000ms exceeded
-- **CSC**
-  - Request failed with status code 502
 - **Smithsonian Cultural Rescue Initiative**
-  - Request failed with status code 520
+  - Request failed with status code 403
+- **dh+lib**
+  - timeout of 15000ms exceeded
 - **AI Now Institute**
   - Request failed with status code 403
+- **Centre Internet et Société**
+  - timeout of 15000ms exceeded
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
@@ -109,6 +111,7 @@
 - Kansalliskirjasto
 - Technology – POLITICO
 - UN Women
+- Smithsonian Cultural Rescue Initiative
 - AI Now Institute
 
 ## 🔒 SSL Certificate Issues
