@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2027-01-01T03:03:24.112Z
+**Generated:** 2027-01-01T11:33:35.462Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 40
-- **Fetch timestamp:** 2027-01-01T03:03:24.112Z
+- **Total errors reported:** 39
+- **Fetch timestamp:** 2027-01-01T11:33:35.462Z
 
 ## Errors by Type
 
@@ -19,8 +19,6 @@
   - timeout of 15000ms exceeded
 - **Digital Scholarship Leiden**
   - timeout of 15000ms exceeded
-- **Euroopan unioni**
-  - Request failed with status code 429
 - **University of Copenhagen**
   - Request failed with status code 404
 - **Villa Karo**
@@ -79,12 +77,12 @@
   - Feed response is empty or not text
 - **CoP CC on Participatory and Deliberative Democracy**
   - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
-- **dh+lib**
+- **Global Voices Advox**
   - timeout of 15000ms exceeded
-- **Journalism Science Alliance**
-  - timeout of 15000ms exceeded
-- **Amnesty Suomi**
-  -  
+- **CSC**
+  - Request failed with status code 502
+- **Smithsonian Cultural Rescue Initiative**
+  - Request failed with status code 520
 - **AI Now Institute**
   - Request failed with status code 403
 
