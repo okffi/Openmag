@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2026-12-31T22:11:45.554Z
+**Generated:** 2027-01-01T03:03:24.112Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 54
-- **Fetch timestamp:** 2026-12-31T22:11:45.554Z
+- **Total errors reported:** 40
+- **Fetch timestamp:** 2027-01-01T03:03:24.112Z
 
 ## Errors by Type
 
@@ -79,39 +79,12 @@
   - Feed response is empty or not text
 - **CoP CC on Participatory and Deliberative Democracy**
   - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
-- **Smithsonian Cultural Rescue Initiative**
-  - timeout of 15000ms exceeded
 - **dh+lib**
   - timeout of 15000ms exceeded
-- **ACM**
-  - Digital Government: Research and Practice: Request failed with status code 403
-  - Journal on Computing and Cultural Heritage: Request failed with status code 403
-- **European Union**
-  - Request failed with status code 429
-- **FNG Research**
+- **Journalism Science Alliance**
   - timeout of 15000ms exceeded
-- **Informaatiotutkimus**
-  - timeout of 15000ms exceeded
-- **Kosmopolis**
-  - timeout of 15000ms exceeded
-- **Kulttuuripolitiikan tutkimuksen vuosikirja**
-  - timeout of 15000ms exceeded
-- **Kulttuurintutkimus**
-  - timeout of 15000ms exceeded
-- **Poliittinen talous**
-  - timeout of 15000ms exceeded
-- **Tiedepolitiikka**
-  - timeout of 15000ms exceeded
-- **Pelitutkimuksen vuosikirja**
-  - timeout of 15000ms exceeded
-- **Politiikasta**
-  - timeout of 15000ms exceeded
-- **Suomen Taiteilijaseura**
-  - timeout of 15000ms exceeded
-- **Suomen muinaismuistoyhdistys**
-  - timeout of 15000ms exceeded
-- **Tiedonjulkistamisen neuvottelukunta**
-  - timeout of 15000ms exceeded
+- **Amnesty Suomi**
+  -  
 - **AI Now Institute**
   - Request failed with status code 403
 
@@ -138,7 +111,6 @@
 - Kansalliskirjasto
 - Technology – POLITICO
 - UN Women
-- ACM
 - AI Now Institute
 
 ## 🔒 SSL Certificate Issues
