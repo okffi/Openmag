@@ -1,10 +1,10 @@
 # Openmag Feed Error Report
-**Generated:** 2027-01-01T20:12:47.086Z
+**Generated:** 2027-01-02T01:28:40.185Z
 **Purpose:** Track feed issues for manual deletion/updates
 
 ## Summary
-- **Total errors reported:** 40
-- **Fetch timestamp:** 2027-01-01T20:12:47.086Z
+- **Total errors reported:** 43
+- **Fetch timestamp:** 2027-01-02T01:28:40.185Z
 
 ## Errors by Type
 
@@ -77,16 +77,22 @@
   - Feed response is empty or not text
 - **CoP CC on Participatory and Deliberative Democracy**
   - Feed not recognized as RSS 1 or 2. (HTTP 200, content type: text/html, first element: html)
-- **Global Voices Advox**
-  - timeout of 15000ms exceeded
+- **Arktinen keskus**
+  - socket hang up
 - **Smithsonian Cultural Rescue Initiative**
   - Request failed with status code 403
-- **dh+lib**
-  - timeout of 15000ms exceeded
+- **Datafied Life Collaboratory**
+  - Request failed with status code 503
+- **Defend Democracy**
+  -  
+- **NORDIS**
+  -  
+- **Open By Default**
+  -  
 - **AI Now Institute**
   - Request failed with status code 403
-- **Centre Internet et Société**
-  - timeout of 15000ms exceeded
+- **Centre for Media Pluralism and Media Freedom**
+  - Request failed with status code 500
 
 ## 🔴 Access Denied (403, 404, 410)
 **Action:** Delete source
